@@ -1,5 +1,5 @@
 {
-  "rank": 949,
+  "rank": 633,
   "id": 175650201,
   "name": "SoloPi",
   "fullName": "alipay/SoloPi",
@@ -8,7 +8,7 @@
   "url": "https://github.com/alipay/SoloPi",
   "homepage": "https://www.solopi.cn/",
   "description": "SoloPi 自动化测试工具",
-  "summary": "SoloPi：自动化测试工具。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "summary": "SoloPi：自动化测试工具。适合在 Gemini CLI 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/alipay/SoloPi.git",
-  "language": "Java",
+  "installCommand": "cd solopi-desktop\nnpm ci\nnpm run dev",
+  "language": "Kotlin",
   "license": "Apache-2.0",
-  "stars": 6674,
-  "forks": 1273,
+  "stars": 6681,
+  "forks": 1272,
   "openIssues": 147,
-  "score": 114.8,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-20T06:07:02Z",
-  "updatedAt": "2026-11-27T12:57:15Z",
+  "score": 121.8,
+  "activity": "本周活跃",
+  "pushedAt": "2026-11-29T04:25:47Z",
+  "updatedAt": "2026-11-29T06:38:40Z",
   "createdAt": "2019-03-14T15:32:49Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -46,7 +46,7 @@
     "ui-testing"
   ],
   "platforms": [
-    "Agent Skills"
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -78,13 +78,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-28T07:59:58.392Z",
-    "sourceHash": "f39c26570ace36ee",
+    "generatedAt": "2026-11-29T07:39:49.793Z",
+    "sourceHash": "173eaf0ef6c88ba1",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "SoloPi：自动化测试工具。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "SoloPi：自动化测试工具。适合在 Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "SoloPi 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -102,7 +102,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

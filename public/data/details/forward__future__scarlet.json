@@ -1,68 +1,55 @@
 {
-  "rank": 1080,
-  "id": 1204316823,
-  "name": "remocn",
-  "fullName": "Remocn/remocn",
-  "owner": "Remocn",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/297389370?v=4",
-  "url": "https://github.com/Remocn/remocn",
-  "homepage": "https://remocn.dev",
-  "description": "Production-ready animations, transitions, backgrounds, and scenes for Remotion",
-  "summary": "remocn：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 1510,
+  "id": 1456871094,
+  "name": "scarlet",
+  "fullName": "Forward-Future/scarlet",
+  "owner": "Forward-Future",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/259970374?v=4",
+  "url": "https://github.com/Forward-Future/scarlet",
+  "homepage": "",
+  "description": "Scarlet is an AI video editor for macOS and Windows.",
+  "summary": "scarlet：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
   "categoryConfidence": "中",
-  "categoryReason": "illustration|storytelling|subtitle|voice|music|photogr",
+  "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
   "scenarios": [
     "内容生产",
     "视觉创作",
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Remocn/remocn.git",
+  "installCommand": "git clone https://github.com/Forward-Future/scarlet.git",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 1998,
-  "forks": 121,
+  "stars": 929,
+  "forks": 94,
   "openIssues": 6,
-  "score": 109.3,
+  "score": 101.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-27T09:51:09Z",
-  "updatedAt": "2026-11-28T07:47:22Z",
-  "createdAt": "2026-04-07T22:37:41Z",
+  "pushedAt": "2026-11-29T06:37:33Z",
+  "updatedAt": "2026-11-29T07:33:37Z",
+  "createdAt": "2026-11-13T17:02:31Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "ai-agents",
-    "claude-code",
-    "demo-video",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "motion-design",
-    "product-demo",
-    "react",
-    "remotion",
-    "shadcn",
-    "video"
-  ],
+  "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Remocn/remocn",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/Forward-Future/scarlet",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Remocn/remocn#readme",
-  "detailPath": "data/details/remocn__remocn.json",
+  "readmeUrl": "https://github.com/Forward-Future/scarlet#readme",
+  "detailPath": "data/details/forward__future__scarlet.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "remocn：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "scarlet：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -81,14 +68,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-28T07:59:58.392Z",
-    "sourceHash": "fc5680d405c218e4",
+    "generatedAt": "2026-11-29T07:39:49.793Z",
+    "sourceHash": "78081219dce06dd9",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "remocn：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "remocn 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "scarlet：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "scarlet 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -105,7 +92,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
