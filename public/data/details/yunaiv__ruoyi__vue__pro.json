@@ -1,47 +1,48 @@
 {
-  "rank": 1431,
-  "id": 1465322684,
-  "name": "songe",
-  "fullName": "sous-labs/songe",
-  "owner": "sous-labs",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/355131544?v=4",
-  "url": "https://github.com/sous-labs/songe",
-  "homepage": "https://souslabs.ai/songe",
-  "description": "A training engine for your local model, using your idle compute",
-  "summary": "songe：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 195,
+  "id": 332357698,
+  "name": "ruoyi-vue-pro",
+  "fullName": "YunaiV/ruoyi-vue-pro",
+  "owner": "YunaiV",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2015545?v=4",
+  "url": "https://github.com/YunaiV/ruoyi-vue-pro",
+  "homepage": "https://doc.iocoder.cn/",
+  "description": "🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力！",
+  "summary": "ruoyi-vue-pro：官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "frontend|backend|full.?stack|react|vue|angular|typescr",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/sous-labs/songe.git",
-  "language": "Python",
-  "license": "Apache-2.0",
-  "stars": 983,
-  "forks": 79,
-  "openIssues": 23,
-  "score": 101.9,
+  "installCommand": "git clone https://github.com/YunaiV/ruoyi-vue-pro.git",
+  "language": "Java",
+  "license": "MIT",
+  "stars": 40713,
+  "forks": 8729,
+  "openIssues": 1,
+  "score": 140.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-29T05:35:40Z",
-  "updatedAt": "2026-11-29T07:37:21Z",
-  "createdAt": "2026-11-20T11:01:20Z",
+  "pushedAt": "2026-11-30T05:29:27Z",
+  "updatedAt": "2026-11-30T07:57:14Z",
+  "createdAt": "2021-01-24T03:18:25Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "coding-agents",
-    "distillation",
-    "fine-tuning",
-    "llm",
-    "local-llm",
-    "lora",
-    "mlx"
+    "flowable",
+    "mybatis-plus",
+    "mysql",
+    "redis",
+    "redisson",
+    "spring-security",
+    "springboot",
+    "vue"
   ],
   "platforms": [
     "Agent Skills"
@@ -49,15 +50,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/sous-labs/songe",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/YunaiV/ruoyi-vue-pro",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/sous-labs/songe#readme",
-  "detailPath": "data/details/sous__labs__songe.json",
+  "readmeUrl": "https://github.com/YunaiV/ruoyi-vue-pro#readme",
+  "detailPath": "data/details/yunaiv__ruoyi__vue__pro.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "songe 聚焦软件开发、代码质量与工程交付。",
+    "summary": "官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -73,17 +74,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-29T07:39:49.793Z",
-    "sourceHash": "3c91416d715778d5",
+    "generatedAt": "2026-11-30T08:38:19.910Z",
+    "sourceHash": "bc9feb07ac8b6b5a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "songe：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "songe 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ruoyi-vue-pro：官方推荐 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "ruoyi-vue-pro 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。作者原始描述提到：🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable 工作流、三方登录、支付、短信、商城、CRM、ERP、MES、IM、AI 大模型、IoT 物联网等功能。你的 ⭐️ Star ⭐️，是作者生发的动力。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -123,7 +124,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

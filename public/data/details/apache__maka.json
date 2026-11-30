@@ -1,55 +1,70 @@
 {
-  "rank": 1653,
-  "id": 1302077273,
-  "name": "cue",
-  "fullName": "Blueturboguy07/cue",
-  "owner": "Blueturboguy07",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/114044325?v=4",
-  "url": "https://github.com/Blueturboguy07/cue",
+  "rank": 687,
+  "id": 1251460378,
+  "name": "maka",
+  "fullName": "apache/maka",
+  "owner": "apache",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47359?v=4",
+  "url": "https://github.com/apache/maka",
   "homepage": "",
-  "description": "Open-source macOS AI copilot that floats over your screen, sees/hears your meetings, and stays hidden from screen shares. Cluely alternative, bring-your-own-key.",
-  "summary": "cue：文档、表格、邮件、日历、笔记与个人生产力。适合在 GitHub Copilot 相关工作流里先做选型判断。",
+  "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+  "summary": "maka：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "待复核",
-  "categoryReason": "meeting|task management|personal knowledge|knowledge b",
+  "categoryConfidence": "中",
+  "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
     "邮件与日历",
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Blueturboguy07/cue.git",
-  "language": "JavaScript",
-  "license": "GPL-3.0",
-  "stars": 1566,
-  "forks": 360,
-  "openIssues": 19,
-  "score": 99.7,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-21T01:41:12Z",
-  "updatedAt": "2026-11-29T06:02:28Z",
-  "createdAt": "2026-07-15T22:17:25Z",
+  "installCommand": "git clone https://github.com/apache/maka.git\ncd maka\njust setup",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "stars": 6023,
+  "forks": 583,
+  "openIssues": 300,
+  "score": 120.7,
+  "activity": "本周活跃",
+  "pushedAt": "2026-11-30T08:36:05Z",
+  "updatedAt": "2026-11-30T06:36:10Z",
+  "createdAt": "2026-05-27T15:46:05Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "agent-runtime",
+    "ai",
+    "ai-agent",
+    "apache",
+    "cli",
+    "desktop",
+    "event-sourcing",
+    "incubator",
+    "llm",
+    "local-first",
+    "maka",
+    "rust",
+    "tool-use",
+    "tui"
+  ],
   "platforms": [
-    "GitHub Copilot"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Blueturboguy07/cue",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/apache/maka",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Blueturboguy07/cue#readme",
-  "detailPath": "data/details/blueturboguy07__cue.json",
+  "readmeUrl": "https://github.com/apache/maka#readme",
+  "detailPath": "data/details/apache__maka.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "cue：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "maka：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -65,17 +80,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-29T07:39:49.793Z",
-    "sourceHash": "baa04ec84a50f602",
+    "generatedAt": "2026-11-30T08:38:19.910Z",
+    "sourceHash": "3f8ba58d59a3b8b4",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "cue：文档、表格、邮件、日历、笔记与个人生产力。适合在 GitHub Copilot 相关工作流里先做选型判断。",
-    "whatItIs": "cue 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "maka：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "maka 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -92,7 +107,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 GitHub Copilot 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -115,7 +130,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

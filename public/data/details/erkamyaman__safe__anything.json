@@ -1,5 +1,5 @@
 {
-  "rank": 1602,
+  "rank": 1560,
   "id": 1467769720,
   "name": "safe-anything",
   "fullName": "erkamyaman/safe-anything",
@@ -7,28 +7,28 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/88717125?v=4",
   "url": "https://github.com/erkamyaman/safe-anything",
   "homepage": "",
-  "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-  "summary": "safe-anything：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-  "category": "安全",
-  "categoryDescription": "安全审计、漏洞研究、威胁分析与合规",
+  "description": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
+  "summary": "safe-anything：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "category": "Agent工具与平台",
+  "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "中",
-  "categoryReason": "cybersecurity|security audit|secure coding|vulnerab|pe",
+  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
   "scenarios": [
-    "代码审计",
-    "漏洞研究",
-    "安全合规"
+    "模型与客户端管理",
+    "Agent 编排",
+    "多平台协作"
   ],
-  "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+  "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
   "installCommand": "git clone https://github.com/erkamyaman/safe-anything.git",
   "language": "Rust",
   "license": "MIT",
-  "stars": 859,
-  "forks": 102,
-  "openIssues": 8,
-  "score": 100.5,
+  "stars": 895,
+  "forks": 109,
+  "openIssues": 9,
+  "score": 101,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-28T21:21:44Z",
-  "updatedAt": "2026-11-29T06:20:59Z",
+  "pushedAt": "2026-11-30T08:36:31Z",
+  "updatedAt": "2026-11-30T08:09:49Z",
   "createdAt": "2026-11-22T16:44:10Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -70,72 +70,72 @@
   "readmeUrl": "https://github.com/erkamyaman/safe-anything#readme",
   "detailPath": "data/details/erkamyaman__safe__anything.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "safe-anything 聚焦安全审计、漏洞检查与风险治理。",
+    "summary": "safe-anything 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
-      "代码审计",
-      "漏洞研究",
-      "安全合规"
+      "模型与客户端管理",
+      "Agent 编排",
+      "多平台协作"
     ],
     "expectedEffects": [
       "把重复工作沉淀成可复用能力",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要安全审计、漏洞研究、威胁分析与合规能力的用户",
+      "需要Agent 客户端、模型切换、网关、运行环境与编排平台能力的用户",
       "开发者和 AI 工具使用者"
     ],
-    "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+    "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-29T07:39:49.793Z",
-    "sourceHash": "89a1a720949165de",
+    "generatedAt": "2026-11-30T08:38:19.910Z",
+    "sourceHash": "67ebec673595eb7e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "safe-anything：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "safe-anything 可以先理解为一个「安全与风险检查项目」。它围绕「代码审计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "safe-anything：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "safe-anything 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
-      "代码、配置、依赖或 Agent 工具链里的风险不容易系统检查。",
-      "安全排查需要固定流程，不能只靠临时经验。",
-      "团队希望把安全审计能力前置到开发或使用阶段。",
-      "如果你的任务和「代码审计」有关，它能帮你先建立一个可试用的入口。"
+      "多个 Agent、模型、工具和配置之间切换成本高。",
+      "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
+      "模型、工具、记忆和权限散落在不同地方，不方便管理。",
+      "如果你的任务和「模型与客户端管理」有关，它能帮你先建立一个可试用的入口。"
     ],
     "coreCapabilities": [
-      "辅助安全审计、漏洞研究、权限检查、合规排查或威胁分析。",
-      "把安全检查步骤整理成可复用的 Agent 工作流。",
-      "帮助你判断它是否适合当前风险场景。",
+      "提供 Agent 客户端、模型路由、工具接入、任务编排或运行环境。",
+      "把模型、插件、工作流和配置集中管理。",
+      "帮助你判断它是否适合自己的 Agent 工具链。",
       "把仓库公开信息、平台和安装入口集中展示，减少你在 GitHub 来回翻找。"
     ],
     "bestFor": [
-      "开发者、安全研究员和需要做风险自查的团队。",
-      "想把安全检查嵌入 Agent 或开发流程的人。",
-      "需要快速筛查配置、依赖或代码风险的人。",
+      "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
+      "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
+      "想搭建个人或团队 Agent 工作台的人。",
       "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
-      "未经授权的攻击、绕过或滥用场景。",
-      "把工具输出当作最终安全结论而不做人工复核的人。"
+      "只需要一个简单聊天窗口、不想配置工具链的人。",
+      "不愿处理 API Key、权限、部署或本地环境的人。"
     ],
     "howItWorks": [
-      "通常通过规则、脚本、扫描器、Skill 或报告模板执行检查。",
-      "用户提供目标代码、配置或范围后，Agent 按流程分析并输出线索。",
-      "安全结论需要结合上下文和专业复核。",
+      "通常通过桌面端、CLI、Web 服务、MCP 或配置文件连接模型和工具。",
+      "用户配置模型服务、权限和项目后，在平台里发起任务。",
+      "稳定性取决于模型服务、插件生态和本地/云端配置。",
       "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
-      "先阅读许可和使用边界。",
-      "在你有授权的项目中试跑。",
-      "把发现的问题交给人工确认后再修复或披露。"
+      "先确认它支持你常用的模型和 Agent 客户端。",
+      "用低权限 API Key 或测试配置跑一个小任务。",
+      "确认日志、权限和密钥存储方式后再接入正式项目。"
     ],
     "expectedOutcome": [
-      "更早发现潜在风险。",
-      "安全检查过程更有结构。",
-      "团队可以复用固定审计流程。"
+      "多个 Agent 或模型配置更清楚。",
+      "任务编排和工具调用更集中。",
+      "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
       "许可证为 MIT，商用或二次分发前仍建议核对条款。",

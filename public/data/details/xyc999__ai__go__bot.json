@@ -1,14 +1,14 @@
 {
-  "rank": 1446,
-  "id": 1383677612,
-  "name": "baocode",
-  "fullName": "baocode-dev/baocode",
-  "owner": "baocode-dev",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/336388091?v=4",
-  "url": "https://github.com/baocode-dev/baocode",
+  "rank": 1551,
+  "id": 1459093480,
+  "name": "go-bot",
+  "fullName": "xyc999-ai/go-bot",
+  "owner": "xyc999-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/356815923?v=4",
+  "url": "https://github.com/xyc999-ai/go-bot",
   "homepage": "",
-  "description": "Open-Source Control Plane for Claude Code  https://baocode.dev ",
-  "summary": "baocode：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
+  "description": "Open-source alternative to Muse, Grok Bot and dots. Choose your own model.",
+  "summary": "go-bot：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,37 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/baocode-dev/baocode.git",
-  "language": "Dart",
-  "license": "GPL-3.0",
-  "stars": 970,
-  "forks": 136,
-  "openIssues": 136,
-  "score": 101.8,
+  "installCommand": "git clone https://github.com/xyc999-ai/go-bot.git",
+  "language": "Go",
+  "license": "MIT",
+  "stars": 905,
+  "forks": 31,
+  "openIssues": 2,
+  "score": 101.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-29T07:11:30Z",
-  "updatedAt": "2026-11-29T06:21:38Z",
-  "createdAt": "2026-09-23T15:05:50Z",
+  "pushedAt": "2026-11-29T05:32:35Z",
+  "updatedAt": "2026-11-30T07:53:13Z",
+  "createdAt": "2026-11-15T18:05:59Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/baocode-dev/baocode",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/xyc999-ai/go-bot",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/baocode-dev/baocode#readme",
-  "detailPath": "data/details/baocode__dev__baocode.json",
+  "readmeUrl": "https://github.com/xyc999-ai/go-bot#readme",
+  "detailPath": "data/details/xyc999__ai__go__bot.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "baocode：尚未归入主要类别的实用项目。",
+    "summary": "go-bot：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +65,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-29T07:39:49.793Z",
-    "sourceHash": "58b8e218d8b1945e",
+    "generatedAt": "2026-11-30T08:38:19.910Z",
+    "sourceHash": "9b1773a8f51c1656",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "baocode：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "baocode 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "go-bot：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "go-bot 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +92,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +115,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
