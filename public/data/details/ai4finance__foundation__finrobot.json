@@ -1,5 +1,5 @@
 {
-  "rank": 1086,
+  "rank": 540,
   "id": 763842651,
   "name": "FinRobot",
   "fullName": "AI4Finance-Foundation/FinRobot",
@@ -19,16 +19,16 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/AI4Finance-Foundation/FinRobot.git",
+  "installCommand": "cd finrobot_desktop\nuv sync                        # backend dependencies\n(cd desktop && npm install)    # frontend dependencies — one time",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 8495,
-  "forks": 1440,
+  "stars": 8501,
+  "forks": 1439,
   "openIssues": 84,
-  "score": 109.3,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-24T13:58:26Z",
-  "updatedAt": "2026-11-30T07:24:24Z",
+  "score": 124.3,
+  "activity": "本周活跃",
+  "pushedAt": "2026-11-30T19:23:29Z",
+  "updatedAt": "2026-12-01T10:29:23Z",
   "createdAt": "2024-02-27T02:30:30Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -51,7 +51,7 @@
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/AI4Finance-Foundation/FinRobot",
-    "videoUrl": ""
+    "videoUrl": "https://www.youtube.com/watch?v=ebgPiJINi-k"
   },
   "readmeUrl": "https://github.com/AI4Finance-Foundation/FinRobot#readme",
   "detailPath": "data/details/ai4finance__foundation__finrobot.json",
@@ -77,8 +77,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-30T08:38:19.910Z",
-    "sourceHash": "f49bab00160873db",
+    "generatedAt": "2026-12-01T16:15:55.721Z",
+    "sourceHash": "777ccb886369bcdf",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

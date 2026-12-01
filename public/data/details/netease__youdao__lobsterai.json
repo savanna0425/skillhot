@@ -1,5 +1,5 @@
 {
-  "rank": 671,
+  "rank": 669,
   "id": 1156137396,
   "name": "LobsterAI",
   "fullName": "netease-youdao/LobsterAI",
@@ -7,55 +7,51 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/3909232?v=4",
   "url": "https://github.com/netease-youdao/LobsterAI",
   "homepage": "https://lobsterai.youdao.com",
-  "description": "Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.",
-  "summary": "LobsterAI：开源桌面级 AI 代理，能完成真实工作——数据分析、幻灯片、文档、视频及网页研究。基于 OpenClaw 构建；在您的真实桌面运行工具，并通过微信、飞书、钉钉和 Telegram 接收来自您的手机指令。适合在 Gemini CLI、GitHub Copilot、OpenClaw 相关工作流里先做选型判断。",
-  "category": "内容创作",
-  "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
+  "description": "Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.",
+  "summary": "LobsterAI：用于自动化浏览器、工具集成或重复流程。适合在 Gemini CLI、OpenClaw 相关工作流里先做选型判断。",
+  "category": "自动化",
+  "categoryDescription": "浏览器、网页抓取、工具集成与重复流程自动化",
   "categoryConfidence": "中",
-  "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
+  "categoryReason": "browser automation|web automation|scrap|crawl|workflow",
   "scenarios": [
-    "内容生产",
-    "视觉创作",
-    "多媒体工作流"
+    "重复任务",
+    "浏览器操作",
+    "跨工具集成"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
   "installCommand": "git clone https://github.com/netease-youdao/LobsterAI.git\ncd LobsterAI\nnpm install",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 6227,
+  "stars": 6231,
   "forks": 987,
   "openIssues": 168,
   "score": 121.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-30T07:30:15Z",
-  "updatedAt": "2026-11-30T05:57:02Z",
+  "pushedAt": "2026-12-01T12:33:58Z",
+  "updatedAt": "2026-12-01T14:02:12Z",
   "createdAt": "2026-02-12T09:56:20Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent",
-    "ai-agent",
-    "ai-assistant",
-    "automation",
-    "autonomous-agents",
-    "chatbot",
-    "copilot",
-    "cross-platform",
-    "desktop-app",
-    "electron",
-    "llm",
-    "mcp",
-    "office-automation",
-    "openclaw",
-    "productivity",
-    "react",
-    "tyepscript"
+    "ai-agents",
+    "ai-assistants",
+    "automations",
+    "autonomous-agents-",
+    "browser-automation",
+    "computer-use",
+    "deepseek-harness",
+    "desktop-apps",
+    "dsh",
+    "llms",
+    "local-first",
+    "model-context-protocol",
+    "multi-agent",
+    "typescript"
   ],
   "platforms": [
     "Gemini CLI",
-    "GitHub Copilot",
     "OpenClaw"
   ],
   "skillCount": 1,
@@ -69,18 +65,18 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "开源桌面级 AI 代理，能完成真实工作——数据分析、幻灯片、文档、视频及网页研究。基于 OpenClaw 构建；在您的真实桌面运行工具，并通过微信、飞书、钉钉和 Telegram 接收来自您的手机指令",
+    "summary": "LobsterAI 用于自动化浏览器、工具集成或重复流程。",
     "useCases": [
-      "内容生产",
-      "视觉创作",
-      "多媒体工作流"
+      "重复任务",
+      "浏览器操作",
+      "跨工具集成"
     ],
     "expectedEffects": [
       "把重复工作沉淀成可复用能力",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要图片、视频、演示、写作、音频与社交内容生产能力的用户",
+      "需要浏览器、网页抓取、工具集成与重复流程自动化能力的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
@@ -88,51 +84,51 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-30T08:38:19.910Z",
-    "sourceHash": "ba726630e635879f",
+    "generatedAt": "2026-12-01T16:15:55.721Z",
+    "sourceHash": "37810fee998a9191",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "LobsterAI：开源桌面级 AI 代理，能完成真实工作——数据分析、幻灯片、文档、视频及网页研究。基于 OpenClaw 构建；在您的真实桌面运行工具，并通过微信、飞书、钉钉和 Telegram 接收来自您的手机指令。适合在 Gemini CLI、GitHub Copilot、OpenClaw 相关工作流里先做选型判断。",
-    "whatItIs": "LobsterAI 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "LobsterAI：用于自动化浏览器、工具集成或重复流程。适合在 Gemini CLI、OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "LobsterAI 可以先理解为一个「流程自动化项目」。它围绕「重复任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
-      "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
-      "同一套内容风格难以稳定复用。",
-      "创作任务需要把素材、脚本、生成和发布流程串起来。",
-      "如果你的任务和「内容生产」有关，它能帮你先建立一个可试用的入口。"
+      "网页操作、工具集成和重复流程经常需要人工一步步处理。",
+      "跨平台工作流缺少统一入口。",
+      "Agent 想执行真实操作时，需要可靠的工具连接方式。",
+      "如果你的任务和「重复任务」有关，它能帮你先建立一个可试用的入口。"
     ],
     "coreCapabilities": [
-      "辅助生成或整理图文、视频、演示、脚本、字幕、音频等内容。",
-      "把创作步骤、风格要求或发布流程沉淀成 Agent 可调用能力。",
-      "帮助你先判断它是否适合当前内容生产任务。",
+      "辅助自动化浏览器、网页抓取、工具调用、批处理或跨系统集成。",
+      "把重复任务封装成 Agent 可以触发的流程。",
+      "帮助你判断它是否适合当前自动化任务。",
       "把仓库公开信息、平台和安装入口集中展示，减少你在 GitHub 来回翻找。"
     ],
     "bestFor": [
-      "内容创作者、运营、设计师和需要频繁产出素材的人。",
-      "用 Agent 做短视频、PPT、封面、文案或图文的人。",
-      "想把固定内容流程模板化的小团队。",
-      "正在使用 Gemini CLI、GitHub Copilot、OpenClaw 等 Agent 工具链的人。"
+      "经常处理重复网页操作、数据搬运或工具联动的人。",
+      "想让 Agent 执行半自动流程的开发者和运营人员。",
+      "需要把日常任务脚本化的小团队。",
+      "正在使用 Gemini CLI、OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
-      "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
-      "只想要一键生成所有内容且不参与编辑的人。"
+      "涉及账号风控、违规抓取或平台禁止自动化的场景。",
+      "没有能力检查自动化结果和异常的人。"
     ],
     "howItWorks": [
-      "通常通过模板、提示词、脚本、Skill 或生成工具串联创作流程。",
-      "用户提供主题、素材或目标平台后，让 Agent 生成初稿或半成品。",
-      "最终发布前仍需要人工审稿、校对和版权检查。",
+      "通常通过浏览器控制、API、CLI、Webhook 或 Skill 执行任务。",
+      "用户配置目标工具后，让 Agent 按流程操作。",
+      "稳定性取决于目标网站、权限和异常处理。",
       "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
-      "先看 README 里的输入格式和示例输出。",
-      "用一条低风险内容试做，观察风格是否符合你的账号定位。",
-      "确认可编辑性和导出格式后再纳入正式流程。"
+      "先用测试账号或非关键任务验证。",
+      "确认它是否遵守目标平台规则。",
+      "把失败重试、日志和人工确认步骤补上后再扩大使用。"
     ],
     "expectedOutcome": [
-      "从选题到初稿的速度更快。",
-      "内容风格更容易保持一致。",
-      "重复性创作流程可以被复用。"
+      "重复操作耗时减少。",
+      "跨工具流程更顺。",
+      "Agent 可以承担更多可控的执行型任务。"
     ],
     "caveats": [
       "许可证为 MIT，商用或二次分发前仍建议核对条款。",

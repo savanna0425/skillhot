@@ -1,5 +1,5 @@
 {
-  "rank": 51,
+  "rank": 31,
   "id": 1179264259,
   "name": "gstack",
   "fullName": "garrytan/gstack",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/19957?v=4",
   "url": "https://github.com/garrytan/gstack",
   "homepage": "",
-  "description": "Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA",
-  "summary": "gstack：覆盖产品、设计、工程、发布与质量保障的完整 Claude Code 工作栈。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+  "summary": "gstack：覆盖产品、设计、工程、发布与质量保障的完整 Claude Code 工作栈。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "产品与商业",
   "categoryDescription": "产品管理、营销增长、销售、金融与商业工作流",
   "categoryConfidence": "人工复核",
@@ -19,31 +19,36 @@
     "端到端发布"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack\ncd ~/gstack && ./setup --host auto      # or: ./setup --host codex\n./setup --status                         # one row per install: host, tier, scope, version, path",
+  "installCommand": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 143064,
-  "forks": 21102,
-  "openIssues": 38,
-  "score": 153.7,
+  "stars": 143173,
+  "forks": 21114,
+  "openIssues": 42,
+  "score": 157.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-30T07:17:13Z",
-  "updatedAt": "2026-11-30T08:33:38Z",
+  "pushedAt": "2026-12-01T16:12:26Z",
+  "updatedAt": "2026-12-01T16:10:34Z",
   "createdAt": "2026-03-11T21:22:45Z",
-  "sourceTopics": [],
+  "sourceTopics": [
+    "agent-skills"
+  ],
   "discoveredBy": [
+    "GitHub Topics",
     "GitHub 搜索",
     "GitHub 高星活跃搜索",
     "精选来源"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "code-review",
+    "codex"
+  ],
   "platforms": [
     "Claude",
-    "Codex",
-    "Cursor",
-    "Gemini CLI",
-    "GitHub Copilot",
-    "OpenClaw"
+    "Codex"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -75,13 +80,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-30T08:38:19.910Z",
-    "sourceHash": "4c6a82cd2896f748",
+    "generatedAt": "2026-12-01T16:15:55.721Z",
+    "sourceHash": "ffd0af8c99bfbc1b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "gstack：覆盖产品、设计、工程、发布与质量保障的完整 Claude Code 工作栈。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "gstack：覆盖产品、设计、工程、发布与质量保障的完整 Claude Code 工作栈。适合在 Claude、Codex 相关工作流里先做选型判断。",
     "whatItIs": "gstack 可以先理解为一个「产品与商业工作流项目」。它围绕「产品开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "产品、营销、销售、增长或商业分析任务经常依赖大量模板和重复调研。",
@@ -99,7 +104,7 @@
       "产品经理、创业者、运营、市场和销售团队。",
       "想用 Agent 做用户研究、竞品分析或增长方案的人。",
       "需要把业务流程模板化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作法律、财务或投资建议的人。",

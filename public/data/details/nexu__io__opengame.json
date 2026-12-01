@@ -1,5 +1,5 @@
 {
-  "rank": 879,
+  "rank": 792,
   "id": 1471624301,
   "name": "opengame",
   "fullName": "nexu-io/opengame",
@@ -8,7 +8,7 @@
   "url": "https://github.com/nexu-io/opengame",
   "homepage": "",
   "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-  "summary": "opengame：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "summary": "opengame：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "高",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/nexu-io/opengame.git",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 3872,
-  "forks": 588,
-  "openIssues": 83,
-  "score": 116.1,
+  "stars": 4457,
+  "forks": 687,
+  "openIssues": 98,
+  "score": 117.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-30T08:35:28Z",
-  "updatedAt": "2026-11-30T08:37:13Z",
+  "pushedAt": "2026-12-01T16:07:47Z",
+  "updatedAt": "2026-12-01T16:14:19Z",
   "createdAt": "2026-11-25T10:35:45Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -58,7 +58,11 @@
   ],
   "platforms": [
     "Claude",
-    "Codex"
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -69,7 +73,7 @@
   "readmeUrl": "https://github.com/nexu-io/opengame#readme",
   "detailPath": "data/details/nexu__io__opengame.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "opengame 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
@@ -90,13 +94,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-11-30T08:38:19.910Z",
-    "sourceHash": "7a16a14ffa9541bc",
+    "generatedAt": "2026-12-01T16:15:55.721Z",
+    "sourceHash": "80bc4446d7d2a4fa",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "opengame：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex 相关工作流里先做选型判断。",
+    "plainIntro": "opengame：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
     "whatItIs": "opengame 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -114,7 +118,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude、Codex 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
