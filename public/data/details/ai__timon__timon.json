@@ -1,77 +1,72 @@
 {
-  "rank": 1444,
-  "id": 1415870680,
-  "name": "gpt-with-taste",
-  "fullName": "NB-Corp/gpt-with-taste",
-  "owner": "NB-Corp",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/320855961?v=4",
-  "url": "https://github.com/NB-Corp/gpt-with-taste",
-  "homepage": "https://nb-corp.github.io/gpt-with-taste/",
-  "description": "Make GPT-6.2 (Sol & Astra) speak plain human language and ship tasteful code — standing prompt + runtime Steer hooks for Codex, Cursor, Claude Code, Grok Build, Kiki & 7 more harnesses.",
-  "summary": "gpt-with-taste：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1603,
+  "id": 1448553198,
+  "name": "timon",
+  "fullName": "ai-timon/timon",
+  "owner": "ai-timon",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/353464626?v=4",
+  "url": "https://github.com/ai-timon/timon",
+  "homepage": "https://timon-ai.com",
+  "description": "Timon is an Agentic Workstation who let you orchestrates all your AI agents in the same place",
+  "summary": "timon：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "中",
-  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/NB-Corp/gpt-with-taste.git",
-  "language": "JavaScript",
-  "license": "MIT",
-  "stars": 981,
-  "forks": 55,
-  "openIssues": 0,
-  "score": 101.9,
+  "installCommand": "git clone https://github.com/ai-timon/timon.git",
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "stars": 864,
+  "forks": 102,
+  "openIssues": 91,
+  "score": 100.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-29T18:47:25Z",
-  "updatedAt": "2026-12-01T16:00:32Z",
-  "createdAt": "2026-10-12T16:40:29Z",
+  "pushedAt": "2026-12-02T18:20:12Z",
+  "updatedAt": "2026-12-02T21:33:52Z",
+  "createdAt": "2026-11-06T17:30:24Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-harness",
-    "agents-md",
     "ai-agents",
-    "ai-coding",
-    "anti-slop",
     "claude-code",
     "codex",
-    "codex-cli",
-    "coding-agents",
-    "cursor-rules",
-    "developer-tools",
-    "gpt",
-    "gpt-6-2",
-    "grok-build",
-    "llm-evaluation",
-    "openai-codex",
-    "plain-language",
-    "prompt-engineering",
-    "system-prompt"
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "harness",
+    "hermes",
+    "hermes-agent",
+    "hermes-plugin",
+    "kimi",
+    "openclaw",
+    "orchestrator",
+    "timon"
   ],
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor"
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/NB-Corp/gpt-with-taste",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/ai-timon/timon",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/NB-Corp/gpt-with-taste#readme",
-  "detailPath": "data/details/nb__corp__gpt__with__taste.json",
+  "readmeUrl": "https://github.com/ai-timon/timon#readme",
+  "detailPath": "data/details/ai__timon__timon.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "gpt-with-taste 是用于运行、管理或编排 AI Agent 的开源工具。",
+    "summary": "timon 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -87,17 +82,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "bfa66a1e69421a24",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "3d4807bc05eed915",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "gpt-with-taste：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "gpt-with-taste 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "timon：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "timon 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -114,7 +109,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -137,7 +132,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

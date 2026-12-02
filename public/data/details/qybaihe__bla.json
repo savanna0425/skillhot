@@ -1,5 +1,5 @@
 {
-  "rank": 601,
+  "rank": 609,
   "id": 1432859403,
   "name": "bla",
   "fullName": "qybaihe/bla",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npx bla-agents harden .            # writes a partial mirror to .bla-hardened/ — nothing ships yet\nnpx bla-agents harden . --apply    # ship it: replace the build output with the hardened files\nnpx bla-agents harden . --restore  # undo: put the original build output back",
+  "installCommand": "npx -y bla-agents@3.7.0 harden . --dry-run",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 7421,
-  "forks": 933,
-  "openIssues": 7,
-  "score": 122.9,
+  "stars": 7500,
+  "forks": 941,
+  "openIssues": 14,
+  "score": 123,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-30T18:42:22Z",
-  "updatedAt": "2026-12-01T15:46:56Z",
+  "pushedAt": "2026-12-02T05:10:01Z",
+  "updatedAt": "2026-12-02T21:43:38Z",
   "createdAt": "2026-10-25T05:25:45Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -58,10 +58,7 @@
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor",
-    "Gemini CLI",
-    "GitHub Copilot",
-    "OpenCode"
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -93,8 +90,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "93badce7281594ed",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "7925656f89344036",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

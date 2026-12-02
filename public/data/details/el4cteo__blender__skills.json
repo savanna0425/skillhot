@@ -1,5 +1,5 @@
 {
-  "rank": 430,
+  "rank": 408,
   "id": 1419708427,
   "name": "blender-skills",
   "fullName": "EL4CTEO/blender-skills",
@@ -19,16 +19,16 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/EL4CTEO/blender-skills\n./blender-skills/install/install.sh        # macOS / Linux\n.\\blender-skills\\install\\install.ps1       # Windows",
+  "installCommand": "npx @el4cteo/blender-skills                      # Claude Code + ~/.agents/skills\nnpx @el4cteo/blender-skills --agent all          # every agent below\nnpx @el4cteo/blender-skills --project . --skills blender-core,blender-asset-qa",
   "language": "Python",
   "license": "MIT",
-  "stars": 3868,
-  "forks": 359,
+  "stars": 4404,
+  "forks": 423,
   "openIssues": 2,
-  "score": 128.1,
+  "score": 129.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-27T19:06:54Z",
-  "updatedAt": "2026-12-01T16:12:31Z",
+  "pushedAt": "2026-12-01T18:34:37Z",
+  "updatedAt": "2026-12-02T21:33:32Z",
   "createdAt": "2026-10-14T19:08:14Z",
   "sourceTopics": [
     "claude-skills"
@@ -95,8 +95,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "33c5d7e389628c71",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "30475810785e2b1e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

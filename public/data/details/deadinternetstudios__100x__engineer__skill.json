@@ -1,14 +1,14 @@
 {
-  "rank": 1195,
-  "id": 1129468677,
-  "name": "legal-skills",
-  "fullName": "cat-xierluo/legal-skills",
-  "owner": "cat-xierluo",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/66555304?v=4",
-  "url": "https://github.com/cat-xierluo/legal-skills",
-  "homepage": "https://cat-xierluo.github.io/legal-skills/",
-  "description": "面向法律人的 Skills 集合。",
-  "summary": "legal-skills：面向法律人的 Skills 集合。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 585,
+  "id": 1468649172,
+  "name": "100x-engineer-skill",
+  "fullName": "DeadInternetStudios/100x-engineer-skill",
+  "owner": "DeadInternetStudios",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/132347856?v=4",
+  "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+  "homepage": "",
+  "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+  "summary": "100x-engineer-skill：尚未归入主要类别的实用项目。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,46 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/cat-xierluo/legal-skills.git",
-  "language": "Python",
-  "license": "",
-  "stars": 848,
-  "forks": 120,
-  "openIssues": 2,
-  "score": 108.4,
+  "installCommand": "npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g\n100x install",
+  "language": "JavaScript",
+  "license": "MIT",
+  "stars": 3607,
+  "forks": 378,
+  "openIssues": 0,
+  "score": 123.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-01T12:15:58Z",
-  "updatedAt": "2026-12-01T10:36:56Z",
-  "createdAt": "2026-01-07T06:13:43Z",
+  "pushedAt": "2026-12-02T14:07:01Z",
+  "updatedAt": "2026-12-02T21:38:31Z",
+  "createdAt": "2026-11-23T11:06:07Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "cursor",
+    "formal-verification"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/cat-xierluo/legal-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/DeadInternetStudios/100x-engineer-skill",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/cat-xierluo/legal-skills#readme",
-  "detailPath": "data/details/cat__xierluo__legal__skills.json",
+  "readmeUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill#readme",
+  "detailPath": "data/details/deadinternetstudios__100x__engineer__skill.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "面向法律人的 Skills 集合。",
+    "summary": "100x-engineer-skill：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +74,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "dcd4e315ac3a1af1",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "75df5c1c07a1f054",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "legal-skills：面向法律人的 Skills 集合。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "legal-skills 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "100x-engineer-skill：尚未归入主要类别的实用项目。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "100x-engineer-skill 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +101,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +124,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "rank": 1910,
+  "rank": 1707,
   "id": 1171056549,
   "name": "symfony-ux-skills",
   "fullName": "smnandre/symfony-ux-skills",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/1359581?v=4",
   "url": "https://github.com/smnandre/symfony-ux-skills",
   "homepage": "https://ux.symfony.com",
-  "description": "Symfony UX skills for Claude, Gemini, Codex, ... Live Component, Twig Component, Turbo, Stimulus",
-  "summary": "symfony-ux-skills：Symfony UX 技能：Claude、Gemini、Codex 等，Live Component、Twig Component、Turbo、Stimulus。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "description": "Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps",
+  "summary": "symfony-ux-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "UI设计",
   "categoryDescription": "界面、体验、设计系统与视觉质量工作流",
   "categoryConfidence": "高",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/smnandre/symfony-ux-skills.git",
   "language": "",
   "license": "MIT",
-  "stars": 190,
+  "stars": 191,
   "forks": 15,
-  "openIssues": 8,
-  "score": 90.2,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-22T17:11:32Z",
-  "updatedAt": "2026-11-29T19:35:15Z",
+  "openIssues": 0,
+  "score": 97.3,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-02T03:34:06Z",
+  "updatedAt": "2026-12-02T10:12:44Z",
   "createdAt": "2026-03-02T20:34:22Z",
   "sourceTopics": [
     "codex-skills"
@@ -37,24 +37,26 @@
     "GitHub Topics"
   ],
   "repoTopics": [
+    "agent-skill",
+    "agent-skills",
     "claude",
+    "claude-code-plugin",
     "claude-plugin",
     "claude-skills",
     "codex",
+    "codex-plugin",
     "codex-skills",
     "components",
     "gemini",
-    "gemini-cli-extension",
     "gemini-extension",
     "gemini-skills",
     "skill",
     "skills",
     "symfony",
+    "symfony-skill",
     "symfony-ux",
     "ux",
-    "ux-agent",
-    "ux-icons",
-    "ux-map"
+    "ux-icons"
   ],
   "platforms": [
     "Claude",
@@ -72,7 +74,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "Symfony UX 技能：Claude、Gemini、Codex 等，Live Component、Twig Component、Turbo、Stimulus",
+    "summary": "symfony-ux-skills 帮助改进界面设计、用户体验与视觉质量。",
     "useCases": [
       "界面设计",
       "设计系统",
@@ -91,13 +93,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "466fb872492ab731",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "c311d4cebf4e318d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "symfony-ux-skills：Symfony UX 技能：Claude、Gemini、Codex 等，Live Component、Twig Component、Turbo、Stimulus。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "symfony-ux-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "symfony-ux-skills 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "让 Agent 做出来的页面缺少设计感，细节经常显得粗糙。",

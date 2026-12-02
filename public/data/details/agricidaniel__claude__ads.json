@@ -1,5 +1,5 @@
 {
-  "rank": 282,
+  "rank": 152,
   "id": 1155383451,
   "name": "claude-ads",
   "fullName": "AgriciDaniel/claude-ads",
@@ -8,7 +8,7 @@
   "url": "https://github.com/AgriciDaniel/claude-ads",
   "homepage": "skool.com/ai-marketing-hub-pro",
   "description": "Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.",
-  "summary": "claude-ads：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "summary": "claude-ads：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "产品与商业",
   "categoryDescription": "产品管理、营销增长、销售、金融与商业工作流",
   "categoryConfidence": "待复核",
@@ -19,23 +19,24 @@
     "商业决策"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "python3.12 -m venv .venv\n.venv/bin/python -m pip install --no-deps -e .\n.venv/bin/python -m pip install --require-hashes --only-binary=:all: -r requirements.lock",
+  "installCommand": "If you already added this marketplace, run `claude plugin marketplace update ai-marketing-hub-claude-ads` first (see [Quickstart](#quickstart-one-step-claude-code-install)).\nPlugin users who also want the local hash-locked Python `.venv` (for `claude-ads-core`, guarded `fetch_page.py`, and PDF/screenshot helpers) can provision dependencies without touching s",
   "language": "Python",
   "license": "MIT",
-  "stars": 11466,
-  "forks": 1645,
-  "openIssues": 5,
-  "score": 136.4,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-01T21:08:14Z",
-  "updatedAt": "2026-12-01T15:38:00Z",
+  "stars": 11498,
+  "forks": 1650,
+  "openIssues": 2,
+  "score": 143.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-02T00:01:44Z",
+  "updatedAt": "2026-12-02T20:46:54Z",
   "createdAt": "2026-02-11T13:01:49Z",
   "sourceTopics": [
     "agent-skills",
     "claude-code-skill"
   ],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub Topics",
+    "GitHub 搜索"
   ],
   "repoTopics": [
     "agent-skills",
@@ -52,9 +53,7 @@
   ],
   "platforms": [
     "Claude",
-    "Codex",
-    "Cursor",
-    "Gemini CLI"
+    "Codex"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -86,13 +85,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "34cf590236997b2e",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "97b81d2990479df8",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "claude-ads：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "claude-ads：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Codex 相关工作流里先做选型判断。",
     "whatItIs": "claude-ads 可以先理解为一个「产品与商业工作流项目」。它围绕「产品管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "产品、营销、销售、增长或商业分析任务经常依赖大量模板和重复调研。",
@@ -110,7 +109,7 @@
       "产品经理、创业者、运营、市场和销售团队。",
       "想用 Agent 做用户研究、竞品分析或增长方案的人。",
       "需要把业务流程模板化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作法律、财务或投资建议的人。",

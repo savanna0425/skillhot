@@ -1,5 +1,5 @@
 {
-  "rank": 242,
+  "rank": 228,
   "id": 1135847870,
   "name": "stitch-skills",
   "fullName": "google-labs-code/stitch-skills",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npx plugins add google-labs-code/stitch-skills --scope project --target claude-code",
+  "installCommand": "> [!TIP]\n> Swap `(globally)` for `(in this workspace only)` if you want project-scoped installation, or ask for a specific plugin bundle (`stitch-design`, `stitch-build`, or `stitch-utilities`).\nThis repository packages 16 skills into 3 skill-only plugins (`stitch-design`, `stitch-build`, `stitch-utilities`). Choose whichever cross-platform installer fits yo",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 15149,
-  "forks": 1816,
-  "openIssues": 33,
-  "score": 138.3,
+  "stars": 15658,
+  "forks": 1855,
+  "openIssues": 19,
+  "score": 138.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-01T01:46:15Z",
-  "updatedAt": "2026-12-01T16:03:29Z",
+  "pushedAt": "2026-12-01T18:35:50Z",
+  "updatedAt": "2026-12-02T21:36:18Z",
   "createdAt": "2026-01-16T17:17:17Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -40,10 +40,10 @@
     "Codex",
     "Cursor",
     "Gemini CLI",
-    "OpenCode",
-    "Antigravity"
+    "GitHub Copilot",
+    "OpenCode"
   ],
-  "skillCount": 1,
+  "skillCount": 16,
   "isCollection": true,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/google-labs-code/stitch-skills",
@@ -73,8 +73,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-01T16:15:55.721Z",
-    "sourceHash": "995755238dce3494",
+    "generatedAt": "2026-12-02T21:44:25.091Z",
+    "sourceHash": "08881e89a3db2fc2",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -107,7 +107,7 @@
       "通常通过 Skill、脚本、CLI、模板或工作流说明接入开发环境。",
       "Agent 会根据仓库提供的方法处理具体开发任务。",
       "最终质量仍需要你用测试、构建和代码评审来确认。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 16+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先读 README 的安装步骤和示例任务。",
