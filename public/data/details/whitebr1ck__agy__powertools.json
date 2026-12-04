@@ -1,5 +1,5 @@
 {
-  "rank": 864,
+  "rank": 808,
   "id": 1460598165,
   "name": "agy-powertools",
   "fullName": "WhiteBr1ck/agy-powertools",
@@ -8,7 +8,7 @@
   "url": "https://github.com/WhiteBr1ck/agy-powertools",
   "homepage": "",
   "description": "Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板",
-  "summary": "agy-powertools：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板。适合在 Codex、Antigravity 相关工作流里先做选型判断。",
+  "summary": "agy-powertools：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板。适合在 Codex、Gemini CLI、Antigravity 相关工作流里先做选型判断。",
   "category": "UI设计",
   "categoryDescription": "界面、体验、设计系统与视觉质量工作流",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/WhiteBr1ck/agy-powertools.git",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 3998,
-  "forks": 178,
-  "openIssues": 19,
-  "score": 116.5,
+  "stars": 4322,
+  "forks": 202,
+  "openIssues": 18,
+  "score": 117.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-02T13:00:19Z",
-  "updatedAt": "2026-12-02T21:35:43Z",
+  "pushedAt": "2026-12-03T14:25:54Z",
+  "updatedAt": "2026-12-04T01:09:44Z",
   "createdAt": "2026-11-16T21:35:31Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -43,6 +43,7 @@
   ],
   "platforms": [
     "Codex",
+    "Gemini CLI",
     "Antigravity"
   ],
   "skillCount": 1,
@@ -75,13 +76,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-02T21:44:25.091Z",
-    "sourceHash": "da77b444533a19a0",
+    "generatedAt": "2026-12-04T01:13:00.260Z",
+    "sourceHash": "d787c2117b73c1b5",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agy-powertools：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板。适合在 Codex、Antigravity 相关工作流里先做选型判断。",
+    "plainIntro": "agy-powertools：Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板。适合在 Codex、Gemini CLI、Antigravity 相关工作流里先做选型判断。",
     "whatItIs": "agy-powertools 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "让 Agent 做出来的页面缺少设计感，细节经常显得粗糙。",
@@ -99,7 +100,7 @@
       "用 Agent 做网页、App 原型或视觉材料的人。",
       "希望提高前端页面完成度的开发者。",
       "需要把设计规范沉淀为可复用流程的小团队。",
-      "正在使用 Codex、Antigravity 等 Agent 工具链的人。"
+      "正在使用 Codex、Gemini CLI、Antigravity 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想下载现成 UI 模板、不打算接入 Agent 工作流的人。",

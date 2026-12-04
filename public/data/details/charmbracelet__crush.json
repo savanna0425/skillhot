@@ -1,14 +1,14 @@
 {
-  "rank": 266,
+  "rank": 264,
   "id": 987670088,
   "name": "crush",
   "fullName": "charmbracelet/crush",
   "owner": "charmbracelet",
   "avatarUrl": "https://avatars.githubusercontent.com/u/57376114?v=4",
   "url": "https://github.com/charmbracelet/crush",
-  "homepage": "",
+  "homepage": "https://crush.charm.land/",
   "description": "Glamourous agentic coding for all 💘",
-  "summary": "crush：流光般的具身编码，适用于所有。适合在 Claude、Gemini CLI、OpenCode 相关工作流里先做选型判断。",
+  "summary": "crush：流光般的具身编码，适用于所有。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "中",
@@ -22,17 +22,16 @@
   "installCommand": "brew install charmbracelet/tap/crush\nnpm install -g @charmland/crush\nyay -S crush",
   "language": "Go",
   "license": "NOASSERTION",
-  "stars": 29268,
-  "forks": 2417,
-  "openIssues": 593,
+  "stars": 29269,
+  "forks": 2422,
+  "openIssues": 590,
   "score": 137.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-02T20:34:42Z",
-  "updatedAt": "2026-12-02T18:32:04Z",
+  "pushedAt": "2026-12-04T01:07:20Z",
+  "updatedAt": "2026-12-04T01:02:18Z",
   "createdAt": "2025-05-21T12:14:57Z",
   "sourceTopics": [],
   "discoveredBy": [
-    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
@@ -43,8 +42,7 @@
   ],
   "platforms": [
     "Claude",
-    "Gemini CLI",
-    "OpenCode"
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -76,13 +74,13 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-02T21:44:25.091Z",
-    "sourceHash": "79c0fa10e338ee71",
+    "generatedAt": "2026-12-04T01:13:00.260Z",
+    "sourceHash": "7db01ea53cf9cfd1",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "crush：流光般的具身编码，适用于所有。适合在 Claude、Gemini CLI、OpenCode 相关工作流里先做选型判断。",
+    "plainIntro": "crush：流光般的具身编码，适用于所有。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "crush 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -100,7 +98,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude、Gemini CLI、OpenCode 等 Agent 工具链的人。"
+      "正在使用 Claude、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

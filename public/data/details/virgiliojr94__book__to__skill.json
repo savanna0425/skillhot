@@ -1,5 +1,5 @@
 {
-  "rank": 64,
+  "rank": 62,
   "id": 1226123343,
   "name": "book-to-skill",
   "fullName": "virgiliojr94/book-to-skill",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/23645449?v=4",
   "url": "https://github.com/virgiliojr94/book-to-skill",
   "homepage": "",
-  "description": "Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.",
-  "summary": "book-to-skill：将任何技术类书籍 PDF 转换为 Claude Code 技能——在工作和学习时随时查阅与使用。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
+  "description": "Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents.",
+  "summary": "book-to-skill：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "Plus analyze-only, generate-from-analysis, and update/fold-in workflows. After a conversion, the converter can publish the generated skill to GitHub (`--private` by default) so any host installs it with `npx skills add`.\n▶️ **All modes and examples → [docs/usage.md](docs/usage.md)**\n💬 **In practice → [use cases](https://github.com/virgiliojr94/book-to-skill",
   "language": "Python",
   "license": "MIT",
-  "stars": 39554,
-  "forks": 4227,
-  "openIssues": 31,
-  "score": 152.3,
+  "stars": 39645,
+  "forks": 4246,
+  "openIssues": 27,
+  "score": 152.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-02T20:32:20Z",
-  "updatedAt": "2026-12-02T21:04:02Z",
+  "pushedAt": "2026-12-03T23:53:10Z",
+  "updatedAt": "2026-12-04T01:04:33Z",
   "createdAt": "2026-05-01T02:09:39Z",
   "sourceTopics": [
     "agent-skills"
@@ -71,7 +71,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "将任何技术类书籍 PDF 转换为 Claude Code 技能——在工作和学习时随时查阅与使用",
+    "summary": "book-to-skill：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -90,13 +90,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-02T21:44:25.091Z",
-    "sourceHash": "945ff5fa76605fe2",
+    "generatedAt": "2026-12-04T01:13:00.260Z",
+    "sourceHash": "0bbf1db89ac66087",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "book-to-skill：将任何技术类书籍 PDF 转换为 Claude Code 技能——在工作和学习时随时查阅与使用。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
+    "plainIntro": "book-to-skill：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
     "whatItIs": "book-to-skill 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",

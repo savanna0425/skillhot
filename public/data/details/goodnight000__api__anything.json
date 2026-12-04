@@ -1,5 +1,5 @@
 {
-  "rank": 831,
+  "rank": 818,
   "id": 1390721556,
   "name": "api-anything",
   "fullName": "goodnight000/api-anything",
@@ -11,7 +11,7 @@
   "summary": "api-anything：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "待复核",
+  "categoryConfidence": "中",
   "categoryReason": "frontend|backend|full.?stack|react|vue|angular|typescr",
   "scenarios": [
     "软件开发",
@@ -22,19 +22,35 @@
   "installCommand": "npx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 4192,
-  "forks": 528,
-  "openIssues": 2,
+  "stars": 4219,
+  "forks": 536,
+  "openIssues": 0,
   "score": 117,
   "activity": "本周活跃",
-  "pushedAt": "2026-11-29T21:10:22Z",
-  "updatedAt": "2026-12-02T21:26:31Z",
+  "pushedAt": "2026-12-03T11:38:30Z",
+  "updatedAt": "2026-12-04T00:38:00Z",
   "createdAt": "2026-09-27T11:44:26Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "agent-tools",
+    "ai-agents",
+    "api",
+    "browser-automation",
+    "claude-code",
+    "cli",
+    "codex",
+    "cursor",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "reverse-engineering",
+    "self-healing",
+    "typescript",
+    "web-scraping"
+  ],
   "platforms": [
     "Claude",
     "Codex",
@@ -71,8 +87,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-02T21:44:25.091Z",
-    "sourceHash": "cd228d8a5633e397",
+    "generatedAt": "2026-12-04T01:13:00.260Z",
+    "sourceHash": "efc6d7e84590ec8f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
