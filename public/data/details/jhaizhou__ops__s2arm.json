@@ -1,5 +1,5 @@
 {
-  "rank": 811,
+  "rank": 809,
   "id": 1450012790,
   "name": "S2Arm",
   "fullName": "jhaizhou-ops/S2Arm",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/258432107?v=4",
   "url": "https://github.com/jhaizhou-ops/S2Arm",
   "homepage": "https://s2arm.com",
-  "description": "Run your own Switch games natively on iPhone, iPad and Mac: game code rewritten to ARM64, graphics direct to Metal, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。",
+  "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
   "summary": "S2Arm 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
@@ -22,19 +22,20 @@
   "installCommand": "git clone https://github.com/jhaizhou-ops/S2Arm.git",
   "language": "C#",
   "license": "Apache-2.0",
-  "stars": 4290,
-  "forks": 704,
-  "openIssues": 888,
-  "score": 117.2,
+  "stars": 4356,
+  "forks": 708,
+  "openIssues": 905,
+  "score": 117.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-04T00:50:08Z",
-  "updatedAt": "2026-12-04T01:09:06Z",
+  "pushedAt": "2026-12-05T07:54:02Z",
+  "updatedAt": "2026-12-05T07:57:40Z",
   "createdAt": "2026-11-08T05:49:46Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
+    "android",
     "apple-silicon",
     "arm64",
     "game-porting",
@@ -44,7 +45,8 @@
     "metal",
     "s2arm",
     "static-recompilation",
-    "switch"
+    "switch",
+    "vulkan"
   ],
   "platforms": [
     "Agent Skills"
@@ -60,7 +62,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac。",
+    "summary": "把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -79,8 +81,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-04T01:13:00.260Z",
-    "sourceHash": "d83f75967c8848fa",
+    "generatedAt": "2026-12-05T07:59:33.921Z",
+    "sourceHash": "30158073df422a02",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

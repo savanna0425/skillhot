@@ -1,5 +1,5 @@
 {
-  "rank": 930,
+  "rank": 635,
   "id": 1170326509,
   "name": "agent-master-skills",
   "fullName": "LeoYeAI/agent-master-skills",
@@ -19,16 +19,16 @@
     "构建个人技能库"
   ],
   "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-  "installCommand": "git clone https://github.com/LeoYeAI/agent-master-skills.git",
+  "installCommand": "git clone https://github.com/LeoYeAI/agent-master-skills.git\ncp -r agent-master-skills/skills/<skill-name> ~/.claude/skills/\ncp -r agent-master-skills/skills/<skill-name> ~/.agents/skills/",
   "language": "Python",
   "license": "MIT",
-  "stars": 2236,
+  "stars": 2239,
   "forks": 341,
   "openIssues": 44,
-  "score": 115.4,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-22T02:01:03Z",
-  "updatedAt": "2026-12-03T18:26:58Z",
+  "score": 122.4,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-04T02:01:06Z",
+  "updatedAt": "2026-12-04T23:20:45Z",
   "createdAt": "2026-03-02T02:02:25Z",
   "sourceTopics": [
     "anthropic-skills"
@@ -59,9 +59,10 @@
     "Codex",
     "Cursor",
     "Gemini CLI",
+    "GitHub Copilot",
     "OpenClaw"
   ],
-  "skillCount": 1,
+  "skillCount": 3234,
   "isCollection": true,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/LeoYeAI/agent-master-skills",
@@ -91,8 +92,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-04T01:13:00.260Z",
-    "sourceHash": "4252316180714e23",
+    "generatedAt": "2026-12-05T07:59:33.921Z",
+    "sourceHash": "1432522dacd576f7",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -125,7 +126,7 @@
       "通常以 README、目录结构或清单形式维护资源。",
       "用户从目录里选择具体项目，再进入对应仓库安装或试用。",
       "质量取决于维护者更新频率和收录标准。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 3234+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先看目录是否按平台、领域或用途分类。",

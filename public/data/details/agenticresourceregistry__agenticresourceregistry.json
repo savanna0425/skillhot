@@ -1,5 +1,5 @@
 {
-  "rank": 986,
+  "rank": 697,
   "id": 1196352488,
   "name": "AgenticResourceRegistry",
   "fullName": "AgenticResourceRegistry/AgenticResourceRegistry",
@@ -19,16 +19,16 @@
     "构建个人技能库"
   ],
   "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-  "installCommand": "git clone https://github.com/AgenticResourceRegistry/AgenticResourceRegistry.git",
+  "installCommand": "git clone https://github.com/AgenticResourceRegistry/AgenticResourceRegistry.git && cd AgenticResourceRegistry\ncp .env.example .env\nmake up",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 4164,
+  "stars": 4165,
   "forks": 1162,
   "openIssues": 286,
-  "score": 113.9,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-15T06:55:34Z",
-  "updatedAt": "2026-12-03T15:18:39Z",
+  "score": 120.9,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-05T07:10:12Z",
+  "updatedAt": "2026-12-04T08:40:49Z",
   "createdAt": "2026-03-30T16:05:36Z",
   "sourceTopics": [
     "skills"
@@ -61,6 +61,8 @@
     "Claude",
     "Codex",
     "Cursor",
+    "GitHub Copilot",
+    "OpenCode",
     "Antigravity"
   ],
   "skillCount": 1,
@@ -93,8 +95,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-04T01:13:00.260Z",
-    "sourceHash": "7037e9d5cb8d8182",
+    "generatedAt": "2026-12-05T07:59:33.921Z",
+    "sourceHash": "6cd08cf00ea5936d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
