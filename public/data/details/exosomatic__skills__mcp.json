@@ -1,14 +1,14 @@
 {
-  "rank": 474,
-  "id": 1260288940,
-  "name": "computer",
-  "fullName": "cloudflare/computer",
-  "owner": "cloudflare",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/314135?v=4",
-  "url": "https://github.com/cloudflare/computer",
-  "homepage": "",
-  "description": "Give your agent a computer 👾",
-  "summary": "computer：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2281,
+  "id": 1484744982,
+  "name": "skills-mcp",
+  "fullName": "exosomatic/skills-mcp",
+  "owner": "exosomatic",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/331742801?v=4",
+  "url": "https://github.com/exosomatic/skills-mcp",
+  "homepage": "https://exosomatic.github.io/skills-mcp/",
+  "description": "",
+  "summary": "skills-mcp：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,46 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/cloudflare/computer.git",
-  "language": "TypeScript",
-  "license": "MIT",
-  "stars": 9997,
-  "forks": 605,
-  "openIssues": 20,
-  "score": 126,
+  "installCommand": "git clone https://github.com/exosomatic/skills-mcp.git",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "stars": 1,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 67,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-04T15:13:13Z",
-  "updatedAt": "2026-12-05T01:20:41Z",
-  "createdAt": "2026-06-05T10:38:15Z",
-  "sourceTopics": [],
-  "discoveredBy": [
-    "GitHub 高星活跃搜索"
+  "pushedAt": "2026-12-05T14:56:53Z",
+  "updatedAt": "2026-12-05T14:38:21Z",
+  "createdAt": "2026-12-05T14:08:00Z",
+  "sourceTopics": [
+    "mcp-skills"
   ],
-  "repoTopics": [],
+  "discoveredBy": [
+    "GitHub Topics"
+  ],
+  "repoTopics": [
+    "agent",
+    "agent-skill",
+    "agent-skills",
+    "mcp",
+    "mcp-skills",
+    "skills"
+  ],
   "platforms": [
     "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/cloudflare/computer",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/exosomatic/skills-mcp",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/cloudflare/computer#readme",
-  "detailPath": "data/details/cloudflare__computer.json",
+  "readmeUrl": "https://github.com/exosomatic/skills-mcp#readme",
+  "detailPath": "data/details/exosomatic__skills__mcp.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "computer：尚未归入主要类别的实用项目。",
+    "summary": "skills-mcp：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +74,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-05T07:59:33.921Z",
-    "sourceHash": "4add4eedca538f8e",
+    "generatedAt": "2026-12-06T07:45:42.559Z",
+    "sourceHash": "887e2fa0c99db678",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "computer：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "computer 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "skills-mcp：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "skills-mcp 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -115,7 +124,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

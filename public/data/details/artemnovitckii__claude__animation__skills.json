@@ -1,5 +1,5 @@
 {
-  "rank": 1058,
+  "rank": 663,
   "id": 1441434221,
   "name": "claude-animation-skills",
   "fullName": "artemnovitckii/claude-animation-skills",
@@ -19,20 +19,22 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/artemnovitckii/claude-animation-skills.git",
+  "installCommand": "brew install ffmpeg node        # if you don't have them\ngit clone https://github.com/artemnovitckii/claude-animation-skills.git ~/claude-animation-skills\ncd ~/claude-animation-skills && ./install.sh",
   "language": "JavaScript",
-  "license": "NOASSERTION",
-  "stars": 1998,
-  "forks": 282,
-  "openIssues": 13,
-  "score": 110.3,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-17T10:15:03Z",
-  "updatedAt": "2026-12-05T07:55:26Z",
+  "license": "MIT",
+  "stars": 2049,
+  "forks": 292,
+  "openIssues": 1,
+  "score": 121.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-06T06:23:11Z",
+  "updatedAt": "2026-12-06T07:43:32Z",
   "createdAt": "2026-11-01T02:53:31Z",
-  "sourceTopics": [],
+  "sourceTopics": [
+    "claude-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
     "animation",
@@ -75,11 +77,11 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-05T07:59:33.921Z",
-    "sourceHash": "5e5812324913e5e7",
+    "generatedAt": "2026-12-06T07:45:42.559Z",
+    "sourceHash": "526e8a1d371a8642",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -125,7 +127,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
