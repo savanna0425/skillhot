@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/334477137?v=4",
   "url": "https://github.com/xiaodou-official/xiaodou-open-platform",
   "homepage": "https://xdfair.cn/",
-  "description": "个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
-  "summary": "xiaodou-open-platform：个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment AP。适合在 Claude 相关工作流里先做选型判断。",
+  "description": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment API: Alipay + WeChat Pay.",
+  "summary": "xiaodou-open-platform：个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook。适合在 Claude 相关工作流里先做选型判断。",
   "category": "自动化",
   "categoryDescription": "浏览器、网页抓取、工具集成与重复流程自动化",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/xiaodou-official/xiaodou-open-platform.git",
   "language": "",
   "license": "NOASSERTION",
-  "stars": 830,
+  "stars": 831,
   "forks": 10,
   "openIssues": 1,
   "score": 104.2,
   "activity": "本周活跃",
   "pushedAt": "2026-12-02T13:39:34Z",
-  "updatedAt": "2026-12-05T15:59:55Z",
+  "updatedAt": "2026-12-07T02:46:41Z",
   "createdAt": "2026-09-27T12:05:21Z",
   "sourceTopics": [
     "claude-skill"
@@ -72,7 +72,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment AP",
+    "summary": "个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook ",
     "useCases": [
       "重复任务",
       "浏览器操作",
@@ -91,13 +91,13 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "a4f6d282cefd27df",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "abfde84ab780e6be",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "xiaodou-open-platform：个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment AP。适合在 Claude 相关工作流里先做选型判断。",
+    "plainIntro": "xiaodou-open-platform：个人支付接口：小豆支付开放平台——个人支付接口无需营业执照，身份证+银行卡即可接入支付宝、微信支付接口；兼容易支付协议插件零代码迁移，支持聚合收款与分账，已兼容 Sub2API、New API（源码级核对）。RSA2 签名、webhook。适合在 Claude 相关工作流里先做选型判断。",
     "whatItIs": "xiaodou-open-platform 可以先理解为一个「流程自动化项目」。它围绕「重复任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "网页操作、工具集成和重复流程经常需要人工一步步处理。",

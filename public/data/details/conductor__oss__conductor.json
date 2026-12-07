@@ -1,5 +1,5 @@
 {
-  "rank": 243,
+  "rank": 244,
   "id": 728981719,
   "name": "conductor",
   "fullName": "conductor-oss/conductor",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/153258413?v=4",
   "url": "https://github.com/conductor-oss/conductor",
   "homepage": "https://docs.conductor-oss.org/",
-  "description": "Conductor is an event driven agentic workflow engine providing durable and highly resilient execution engine for applications and AI Agents",
-  "summary": "conductor：是一个事件驱动的代理工作流引擎，为应用和 AI 代理提供持久且高度容错的执行引擎。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
+  "description": "Durable workflow and agent orchestration. Open-source durable execution for workflows, microservices, and AI agents. Created at Netflix.",
+  "summary": "conductor：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "高",
@@ -22,22 +22,24 @@
   "installCommand": "npm install -g @conductor-oss/conductor-cli\nconductor server start",
   "language": "Java",
   "license": "Apache-2.0",
-  "stars": 32534,
-  "forks": 1098,
-  "openIssues": 300,
+  "stars": 32540,
+  "forks": 1100,
+  "openIssues": 297,
   "score": 138.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T06:41:37Z",
-  "updatedAt": "2026-12-06T07:30:31Z",
+  "pushedAt": "2026-12-07T07:54:20Z",
+  "updatedAt": "2026-12-07T07:10:25Z",
   "createdAt": "2023-12-08T06:06:09Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
+    "agent-framework",
+    "agent-orchestration",
+    "agentic-workflow",
     "distributed-systems",
     "durable-execution",
-    "grpc",
     "java",
     "javascript",
     "microservice-orchestration",
@@ -45,7 +47,6 @@
     "orchestrator",
     "reactjs",
     "spring-boot",
-    "workflow-automation",
     "workflow-engine",
     "workflow-management",
     "workflows"
@@ -58,14 +59,14 @@
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/conductor-oss/conductor",
-    "videoUrl": "https://youtu.be/4azDdDlx27M"
+    "videoUrl": ""
   },
   "readmeUrl": "https://github.com/conductor-oss/conductor#readme",
   "detailPath": "data/details/conductor__oss__conductor.json",
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "Conductor 是一个事件驱动的代理工作流引擎，为应用和 AI 代理提供持久且高度容错的执行引擎",
+    "summary": "conductor 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -84,13 +85,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "e1815ccecee67784",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "ec4fdac0920dc9c6",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "conductor：是一个事件驱动的代理工作流引擎，为应用和 AI 代理提供持久且高度容错的执行引擎。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "conductor：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "conductor 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",

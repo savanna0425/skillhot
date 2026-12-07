@@ -1,76 +1,73 @@
 {
-  "rank": 66,
-  "id": 1206390571,
-  "name": "VoiceStudio",
-  "fullName": "debpalash/VoiceStudio",
-  "owner": "debpalash",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/4178343?v=4",
-  "url": "https://github.com/debpalash/VoiceStudio",
-  "homepage": "https://voicestudio.sh",
-  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-  "summary": "VoiceStudio：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1117,
+  "id": 1216810108,
+  "name": "qu-ai-wei",
+  "fullName": "LifelongLazyLearner/qu-ai-wei",
+  "owner": "LifelongLazyLearner",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/278728700?v=4",
+  "url": "https://github.com/LifelongLazyLearner/qu-ai-wei",
+  "homepage": "",
+  "description": "去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill",
+  "summary": "qu-ai-wei：去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "高",
-  "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "内容生产",
     "视觉创作",
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "brew tap debpalash/tap\nbrew trust --cask debpalash/tap/voicestudio\nbrew install --cask debpalash/tap/voicestudio",
+  "installCommand": "git clone https://github.com/LifelongLazyLearner/qu-ai-wei.git",
   "language": "Python",
-  "license": "AGPL-3.0",
-  "stars": 123677,
-  "forks": 13865,
-  "openIssues": 13,
-  "score": 152.2,
+  "license": "MIT",
+  "stars": 919,
+  "forks": 59,
+  "openIssues": 3,
+  "score": 109.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T07:44:03Z",
-  "updatedAt": "2026-12-06T07:43:25Z",
-  "createdAt": "2026-04-09T21:40:26Z",
+  "pushedAt": "2026-11-30T09:19:21Z",
+  "updatedAt": "2026-12-07T08:26:34Z",
+  "createdAt": "2026-04-21T08:55:49Z",
   "sourceTopics": [],
   "discoveredBy": [
-    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai",
-    "audiobook",
-    "cuda",
-    "dubbing",
-    "elevenlabs-alternative",
-    "huggingface",
-    "local-first",
-    "mlx",
-    "omnivoice-studio",
-    "speech-to-text",
-    "text-to-speech",
-    "transcription",
-    "translate",
-    "tts",
-    "voice-ai",
-    "voice-cloning",
-    "voice-generation",
-    "voicestudio",
-    "workflow"
+    "agent-skills",
+    "ai-writing",
+    "chinese",
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "cursor",
+    "humanizer",
+    "kimi-code",
+    "opencode",
+    "qu-ai-wei",
+    "simplified-chinese",
+    "writing",
+    "writing-tool"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/debpalash/VoiceStudio",
-    "videoUrl": "https://www.youtube.com/watch?v=I-u-A-oisIU&amp;utm_source=github&amp;utm_medium=readme&amp;utm_campaign=community_tutorials"
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/LifelongLazyLearner/qu-ai-wei",
+    "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/debpalash/VoiceStudio#readme",
-  "detailPath": "data/details/debpalash__voicestudio.json",
+  "readmeUrl": "https://github.com/LifelongLazyLearner/qu-ai-wei#readme",
+  "detailPath": "data/details/lifelonglazylearner__qu__ai__wei.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "VoiceStudio：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -86,17 +83,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "6a085bf957ca3781",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "44a104002c0aa69d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "VoiceStudio：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "VoiceStudio 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "qu-ai-wei：去 AI 味：去除简体中文 AI 写作痕迹 / Chinese humanizer skill。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "qu-ai-wei 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -113,7 +110,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -136,7 +133,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

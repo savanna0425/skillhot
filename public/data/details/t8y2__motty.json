@@ -1,14 +1,14 @@
 {
-  "rank": 1811,
-  "id": 1321436547,
-  "name": "female-outfit-director",
-  "fullName": "liyue-aigc/female-outfit-director",
-  "owner": "liyue-aigc",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/34064819?v=4",
-  "url": "https://github.com/liyue-aigc/female-outfit-director",
-  "homepage": "",
-  "description": "女性多套穿搭拼贴首帧与卡点换装视频导演 Skill",
-  "summary": "female-outfit-director：女性多套穿搭拼贴首帧与卡点换装视频导演 Skill。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 953,
+  "id": 1429553852,
+  "name": "motty",
+  "fullName": "t8y2/motty",
+  "owner": "t8y2",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/77960507?v=4",
+  "url": "https://github.com/t8y2/motty",
+  "homepage": "https://motty.page",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
+  "summary": "motty：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,49 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/liyue-aigc/female-outfit-director.git",
-  "language": "",
-  "license": "MIT",
-  "stars": 903,
-  "forks": 140,
-  "openIssues": 1,
-  "score": 94.1,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-07T04:48:53Z",
-  "updatedAt": "2026-12-06T07:04:43Z",
-  "createdAt": "2026-08-03T08:08:20Z",
+  "installCommand": "git clone https://github.com/t8y2/motty.git",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "stars": 3519,
+  "forks": 299,
+  "openIssues": 501,
+  "score": 115.1,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-07T08:24:57Z",
+  "updatedAt": "2026-12-07T08:23:02Z",
+  "createdAt": "2026-10-22T09:56:24Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "ai-assistant",
+    "golang",
+    "native",
+    "port-forwarding",
+    "rdp",
+    "sftp",
+    "ssh",
+    "ssh-client",
+    "terminal",
+    "viva",
+    "vnc"
+  ],
   "platforms": [
     "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/liyue-aigc/female-outfit-director",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/t8y2/motty",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/liyue-aigc/female-outfit-director#readme",
-  "detailPath": "data/details/liyue__aigc__female__outfit__director.json",
+  "readmeUrl": "https://github.com/t8y2/motty#readme",
+  "detailPath": "data/details/t8y2__motty.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "女性多套穿搭拼贴首帧与卡点换装视频导演 Skill",
+    "summary": "motty：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +77,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "2c9d46feeb511a99",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "b2928de18b6cb41b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "female-outfit-director：女性多套穿搭拼贴首帧与卡点换装视频导演 Skill。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "female-outfit-director 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "motty：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "motty 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -115,7 +127,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

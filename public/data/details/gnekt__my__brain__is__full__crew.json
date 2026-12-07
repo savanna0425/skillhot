@@ -1,17 +1,17 @@
 {
-  "rank": 1441,
-  "id": 1370660373,
-  "name": "techo5",
-  "fullName": "HuskerMinion/techo5",
-  "owner": "HuskerMinion",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/28571744?v=4",
-  "url": "https://github.com/HuskerMinion/techo5",
+  "rank": 550,
+  "id": 1187817252,
+  "name": "My-Brain-Is-Full-Crew",
+  "fullName": "gnekt/My-Brain-Is-Full-Crew",
+  "owner": "gnekt",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/39567665?v=4",
+  "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
   "homepage": "",
-  "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
-  "summary": "techo5：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+  "summary": "My-Brain-Is-Full-Crew：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、OpenCode 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
@@ -19,55 +19,61 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/HuskerMinion/techo5.git",
-  "language": "Go",
-  "license": "MIT",
-  "stars": 996,
-  "forks": 177,
-  "openIssues": 36,
-  "score": 102.1,
+  "installCommand": "cd /path/to/your-vault\ngit clone https://github.com/gnekt/My-Brain-Is-Full-Crew.git\ncd My-Brain-Is-Full-Crew",
+  "language": "Shell",
+  "license": "NOASSERTION",
+  "stars": 3943,
+  "forks": 367,
+  "openIssues": 7,
+  "score": 124.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T00:51:00Z",
-  "updatedAt": "2026-12-06T06:26:02Z",
-  "createdAt": "2026-09-14T23:30:01Z",
+  "pushedAt": "2026-12-07T06:19:48Z",
+  "updatedAt": "2026-12-07T08:06:54Z",
+  "createdAt": "2026-03-21T07:52:53Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "alexa-alternative",
-    "alpine-linux",
-    "checkers",
-    "cronos",
-    "echo-show",
-    "echo-show-5",
-    "esphome",
-    "firmware",
-    "home-assistant",
-    "linux",
-    "local-first",
-    "microwakeword",
-    "mt8163",
-    "ota-updates",
-    "privacy",
-    "voice-assistant",
-    "wake-word"
+    "adhd",
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "brain-dump",
+    "claude-code",
+    "codex-cli",
+    "knowledge-management",
+    "llm-agents",
+    "markdown",
+    "mcp",
+    "multi-agent",
+    "obsidian",
+    "opencode",
+    "para-method",
+    "personal-knowledge-management",
+    "pkm",
+    "productivity",
+    "second-brain",
+    "zettelkasten"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "OpenCode",
+    "Antigravity"
   ],
-  "skillCount": 1,
+  "skillCount": 14,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/HuskerMinion/techo5",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/gnekt/My-Brain-Is-Full-Crew",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/HuskerMinion/techo5#readme",
-  "detailPath": "data/details/huskerminion__techo5.json",
+  "readmeUrl": "https://github.com/gnekt/My-Brain-Is-Full-Crew#readme",
+  "detailPath": "data/details/gnekt__my__brain__is__full__crew.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "techo5：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "My-Brain-Is-Full-Crew：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -83,17 +89,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "e075db4714be824e",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "e81c726e432a3b8c",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "techo5：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "techo5 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "My-Brain-Is-Full-Crew：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、OpenCode 相关工作流里先做选型判断。",
+    "whatItIs": "My-Brain-Is-Full-Crew 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -110,7 +116,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、OpenCode 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -120,7 +126,7 @@
       "通常通过 API、CLI、插件或 Skill 与办公工具连接。",
       "用户授权或配置后，让 Agent 执行整理、生成、查询或同步任务。",
       "涉及个人数据时，需要自己确认权限和隐私设置。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 14+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先确认它支持你正在用的办公平台。",
@@ -133,7 +139,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,17 +1,17 @@
 {
-  "rank": 1438,
-  "id": 680027364,
-  "name": "reverse-engineering-assistant",
-  "fullName": "cyberkaida/reverse-engineering-assistant",
-  "owner": "cyberkaida",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/118712366?v=4",
-  "url": "https://github.com/cyberkaida/reverse-engineering-assistant",
+  "rank": 857,
+  "id": 1041176052,
+  "name": "morph-code",
+  "fullName": "anymorph-ai/morph-code",
+  "owner": "anymorph-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/226973753?v=4",
+  "url": "https://github.com/anymorph-ai/morph-code",
   "homepage": "",
-  "description": "MCP server for reverse engineering tasks in Ghidra 👩‍💻",
-  "summary": "reverse-engineering-assistant：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "Native macOS SwiftUI + pure-Go coding agent studio with built-in Live Web Preview, Git worktrees, PTY terminal, and Antigravity (agy) / Claude Code / Codex / OpenAI-compatible support.",
+  "summary": "morph-code：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -19,45 +19,58 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/cyberkaida/reverse-engineering-assistant.git",
-  "language": "Java",
-  "license": "Apache-2.0",
-  "stars": 998,
-  "forks": 102,
-  "openIssues": 18,
-  "score": 102.1,
+  "installCommand": "git clone https://github.com/anymorph-ai/morph-code.git",
+  "language": "Swift",
+  "license": "MIT",
+  "stars": 4053,
+  "forks": 618,
+  "openIssues": 27,
+  "score": 116.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-01T06:44:34Z",
-  "updatedAt": "2026-12-05T13:23:33Z",
-  "createdAt": "2023-08-18T07:03:15Z",
+  "pushedAt": "2026-12-06T13:55:23Z",
+  "updatedAt": "2026-12-07T03:14:54Z",
+  "createdAt": "2025-08-20T05:15:16Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "assistant",
-    "binaryninja",
-    "ghidra",
-    "llm",
+    "agent",
+    "ai-coding",
+    "claude",
+    "claude-code",
+    "codex",
+    "codingagent",
+    "free",
+    "gemini",
+    "golang",
+    "local",
+    "lovable",
+    "macos",
     "mcp",
-    "mcp-server",
-    "reverse-engineering"
+    "morph-code",
+    "qwen",
+    "swiftui",
+    "web-builder"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Gemini CLI",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/cyberkaida/reverse-engineering-assistant",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/anymorph-ai/morph-code",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/cyberkaida/reverse-engineering-assistant#readme",
-  "detailPath": "data/details/cyberkaida__reverse__engineering__assistant.json",
+  "readmeUrl": "https://github.com/anymorph-ai/morph-code#readme",
+  "detailPath": "data/details/anymorph__ai__morph__code.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "reverse-engineering-assistant 聚焦软件开发、代码质量与工程交付。",
+    "summary": "morph-code 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -73,17 +86,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "c694a9b4cac361c7",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "b5e77ad067b0173b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "reverse-engineering-assistant：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "reverse-engineering-assistant 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "morph-code：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "morph-code 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -100,7 +113,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -123,7 +136,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

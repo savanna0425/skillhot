@@ -1,78 +1,63 @@
 {
-  "rank": 1094,
-  "id": 1391814933,
-  "name": "squadra",
-  "fullName": "dagoSte/squadra",
-  "owner": "dagoSte",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/244702029?v=4",
-  "url": "https://github.com/dagoSte/squadra",
-  "homepage": "",
-  "description": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits.",
-  "summary": "squadra：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 489,
+  "id": 1148615527,
+  "name": "ironclaw",
+  "fullName": "nearai/ironclaw",
+  "owner": "nearai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/29134221?v=4",
+  "url": "https://github.com/nearai/ironclaw",
+  "homepage": "https://www.ironclaw.com",
+  "description": "IronClaw is an Agent OS focused on privacy, security and extensibility",
+  "summary": "ironclaw：是一款专注于隐私、安全与可扩展性的代理操作系统。适合在 OpenClaw 相关工作流里先做选型判断。",
   "category": "安全",
   "categoryDescription": "安全审计、漏洞研究、威胁分析与合规",
-  "categoryConfidence": "中",
-  "categoryReason": "cybersecurity|security audit|secure coding|vulnerab|pe",
+  "categoryConfidence": "待复核",
+  "categoryReason": "privacy|secret scan|supply chain security|risk assessm",
   "scenarios": [
     "代码审计",
     "漏洞研究",
     "安全合规"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/dagoSte/squadra.git",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 944,
-  "forks": 91,
-  "openIssues": 1,
-  "score": 109.5,
-  "activity": "本周活跃",
-  "pushedAt": "2026-11-29T12:52:57Z",
-  "updatedAt": "2026-12-05T23:43:29Z",
-  "createdAt": "2026-09-28T04:44:21Z",
-  "sourceTopics": [],
+  "installCommand": "git clone https://github.com/nearai/ironclaw.git",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "stars": 12722,
+  "forks": 1491,
+  "openIssues": 1576,
+  "score": 125.5,
+  "activity": "本月活跃",
+  "pushedAt": "2026-11-09T17:36:48Z",
+  "updatedAt": "2026-12-07T08:20:15Z",
+  "createdAt": "2026-02-03T06:57:10Z",
+  "sourceTopics": [
+    "openclaw"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent-orchestration",
-    "agent-skills",
-    "agentic-coding",
-    "ai-agents",
-    "ai-coding",
-    "claude",
-    "claude-code",
-    "claude-skills",
-    "code-review",
-    "codex",
-    "cursor",
-    "developer-tools",
-    "llm",
-    "mcp",
-    "model-context-protocol",
-    "multi-agent",
-    "multi-agent-systems",
-    "python",
-    "token-usage",
-    "vibe-coding"
+    "codeact",
+    "openclaw",
+    "rlm",
+    "rust",
+    "wasm"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor"
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/dagoSte/squadra",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/nearai/ironclaw",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/dagoSte/squadra#readme",
-  "detailPath": "data/details/dagoste__squadra.json",
+  "readmeUrl": "https://github.com/nearai/ironclaw#readme",
+  "detailPath": "data/details/nearai__ironclaw.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "squadra 聚焦安全审计、漏洞检查与风险治理。",
+    "summary": "IronClaw 是一款专注于隐私、安全与可扩展性的代理操作系统",
     "useCases": [
       "代码审计",
       "漏洞研究",
@@ -88,17 +73,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "d69f5fb2abec0fcb",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "c8f920d8a0911e90",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "squadra：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "squadra 可以先理解为一个「安全与风险检查项目」。它围绕「代码审计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ironclaw：是一款专注于隐私、安全与可扩展性的代理操作系统。适合在 OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "ironclaw 可以先理解为一个「安全与风险检查项目」。它围绕「代码审计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "代码、配置、依赖或 Agent 工具链里的风险不容易系统检查。",
       "安全排查需要固定流程，不能只靠临时经验。",
@@ -115,7 +100,7 @@
       "开发者、安全研究员和需要做风险自查的团队。",
       "想把安全检查嵌入 Agent 或开发流程的人。",
       "需要快速筛查配置、依赖或代码风险的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "未经授权的攻击、绕过或滥用场景。",
@@ -138,7 +123,7 @@
       "团队可以复用固定审计流程。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

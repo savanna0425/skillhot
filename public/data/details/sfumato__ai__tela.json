@@ -1,14 +1,14 @@
 {
-  "rank": 1310,
-  "id": 1460716130,
-  "name": "nekodrop",
-  "fullName": "zheznanohana/nekodrop",
-  "owner": "zheznanohana",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
-  "url": "https://github.com/zheznanohana/nekodrop",
-  "homepage": "",
-  "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
-  "summary": "nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1571,
+  "id": 1477035918,
+  "name": "tela",
+  "fullName": "sfumato-ai/tela",
+  "owner": "sfumato-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/357903575?v=4",
+  "url": "https://github.com/sfumato-ai/tela",
+  "homepage": "https://huggingface.co/sfumato-ai/MiniMax-H3-INT4",
+  "description": "Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming, native 4–16 MP stills, FL2VA & decoder-free pi-H3 1.5",
+  "summary": "tela：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,45 +19,37 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/zheznanohana/nekodrop.git",
-  "language": "C#",
-  "license": "GPL-2.0",
-  "stars": 1628,
-  "forks": 117,
-  "openIssues": 48,
-  "score": 107.1,
+  "installCommand": "git clone https://github.com/sfumato-ai/tela.git",
+  "language": "C++",
+  "license": "NOASSERTION",
+  "stars": 908,
+  "forks": 109,
+  "openIssues": 19,
+  "score": 101.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T06:54:03Z",
-  "updatedAt": "2026-12-06T07:43:44Z",
-  "createdAt": "2026-11-17T00:12:03Z",
+  "pushedAt": "2026-12-07T07:30:33Z",
+  "updatedAt": "2026-12-07T08:27:26Z",
+  "createdAt": "2026-11-29T20:33:26Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "airdrop",
-    "awdl",
-    "cpp20",
-    "csharp",
-    "iwlwifi",
-    "wifi",
-    "windows"
-  ],
+  "repoTopics": [],
   "platforms": [
     "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/zheznanohana/nekodrop",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/sfumato-ai/tela",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/zheznanohana/nekodrop#readme",
-  "detailPath": "data/details/zheznanohana__nekodrop.json",
+  "readmeUrl": "https://github.com/sfumato-ai/tela#readme",
+  "detailPath": "data/details/sfumato__ai__tela.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi",
+    "summary": "tela：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -73,17 +65,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 GPL-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "88f6d99770fce14d",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "c1779e241e3a70bc",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "nekodrop 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "tela：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "tela 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -123,7 +115,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 GPL-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

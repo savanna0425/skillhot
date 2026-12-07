@@ -1,5 +1,5 @@
 {
-  "rank": 738,
+  "rank": 1019,
   "id": 1452450730,
   "name": "line-art-animation",
   "fullName": "JDhruv14/line-art-animation",
@@ -8,7 +8,7 @@
   "url": "https://github.com/JDhruv14/line-art-animation",
   "homepage": "",
   "description": "A Claude skill and TypeScript library for animated line-art SVG components: ink figures that walk and react, scenes with a day/night cycle.",
-  "summary": "line-art-animation 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "summary": "line-art-animation 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "中",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npm install\nnpm run dev        # http://localhost:5173",
+  "installCommand": "git clone https://github.com/JDhruv14/line-art-animation.git",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 1543,
-  "forks": 208,
+  "stars": 1553,
+  "forks": 209,
   "openIssues": 1,
-  "score": 118.6,
-  "activity": "本周活跃",
+  "score": 111.7,
+  "activity": "本月活跃",
   "pushedAt": "2026-11-28T12:02:52Z",
-  "updatedAt": "2026-12-06T07:32:47Z",
+  "updatedAt": "2026-12-07T03:57:05Z",
   "createdAt": "2026-11-10T09:25:25Z",
   "sourceTopics": [
     "claude-skill"
@@ -43,11 +43,7 @@
     "typescript"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor",
-    "Gemini CLI",
-    "GitHub Copilot"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": true,
@@ -79,13 +75,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-06T07:45:42.559Z",
-    "sourceHash": "4341cfc8e70bef26",
+    "generatedAt": "2026-12-07T08:29:17.668Z",
+    "sourceHash": "224f4ff3b62bea0a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "line-art-animation 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "plainIntro": "line-art-animation 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
     "whatItIs": "line-art-animation 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -103,7 +99,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
