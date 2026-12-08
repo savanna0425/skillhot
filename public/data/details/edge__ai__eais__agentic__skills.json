@@ -1,71 +1,72 @@
 {
-  "rank": 702,
-  "id": 572302993,
-  "name": "60s",
-  "fullName": "vikiboss/60s",
-  "owner": "vikiboss",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/53367348?v=4",
-  "url": "https://github.com/vikiboss/60s",
-  "homepage": "https://docs.60s-api.viki.moe",
-  "description": "⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署",
-  "summary": "60s：⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署。适合在 Gemini CLI 相关工作流里先做选型判断。",
+  "rank": 2230,
+  "id": 1405475968,
+  "name": "eais-agentic-skills",
+  "fullName": "edge-ai/eais-agentic-skills",
+  "owner": "edge-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54868615?v=4",
+  "url": "https://github.com/edge-ai/eais-agentic-skills",
+  "homepage": "",
+  "description": "AI coding-agent skills for Edgematrix EdgeAI Station OS: build AI Processors with DeepStream/Triton, wire Node-RED flows, and create Vue/UIBuilder dashboards.",
+  "summary": "eais-agentic-skills：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "高",
+  "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "deno install && deno run -A deno.ts\nbun install && bun run bun.ts\nnpm install && node --experimental-strip-types node.ts",
-  "language": "TypeScript",
-  "license": "MIT",
-  "stars": 5995,
-  "forks": 1159,
-  "openIssues": 5,
-  "score": 120.7,
+  "installCommand": "git clone https://github.com/edge-ai/eais-agentic-skills.git",
+  "language": "JavaScript",
+  "license": "NOASSERTION",
+  "stars": 6,
+  "forks": 0,
+  "openIssues": 1,
+  "score": 70.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-07T04:58:12Z",
-  "updatedAt": "2026-12-06T13:08:25Z",
-  "createdAt": "2022-11-30T01:19:43Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-07T13:16:59Z",
+  "updatedAt": "2026-11-25T05:34:23Z",
+  "createdAt": "2026-10-05T09:12:28Z",
+  "sourceTopics": [
+    "agentic-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "60s",
-    "api",
-    "bilibili",
-    "bing",
-    "bun",
-    "cloudflare-workers",
-    "deno",
-    "docker",
-    "entertainment",
-    "fun",
-    "news",
-    "today-in-history",
-    "typescript",
-    "weibo",
-    "youdao"
+    "agentic-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "computer-vision",
+    "edge-ai",
+    "github-copilot",
+    "node-red",
+    "nvidia-deepstream",
+    "triton-inference-server",
+    "uibuilder",
+    "vue3"
   ],
   "platforms": [
-    "Gemini CLI"
+    "Claude",
+    "Codex",
+    "GitHub Copilot"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/vikiboss/60s",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/edge-ai/eais-agentic-skills",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/vikiboss/60s#readme",
-  "detailPath": "data/details/vikiboss__60s.json",
+  "readmeUrl": "https://github.com/edge-ai/eais-agentic-skills#readme",
+  "detailPath": "data/details/edge__ai__eais__agentic__skills.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署",
+    "summary": "eais-agentic-skills 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -81,17 +82,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "047680de22fa0d6d",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "44dc6d3bd3720351",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "60s：⏰ 60s API 免费接口。每天 60 秒看世界、奥运奖牌榜、小红书/B站/微博/抖音/知乎热搜、金价、油价、天气、翻译、壁纸、Epic 游戏、二维码、猫眼票房｜一系列 高质量、开源、可靠、全球 CDN 加速 的开放 API 集合，支持 Docker / Deno / Bun / Cloudflare Workers / Node.js 部署。适合在 Gemini CLI 相关工作流里先做选型判断。",
-    "whatItIs": "60s 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "eais-agentic-skills：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、GitHub Copilot 相关工作流里先做选型判断。",
+    "whatItIs": "eais-agentic-skills 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -108,7 +109,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Gemini CLI 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、GitHub Copilot 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -131,7 +132,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

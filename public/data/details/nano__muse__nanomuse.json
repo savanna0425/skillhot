@@ -1,5 +1,5 @@
 {
-  "rank": 849,
+  "rank": 842,
   "id": 1382865521,
   "name": "nanoMuse",
   "fullName": "nano-muse/nanoMuse",
@@ -8,7 +8,7 @@
   "url": "https://github.com/nano-muse/nanoMuse",
   "homepage": "https://nanomuse.cn/",
   "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
-  "summary": "nanoMuse：提供记忆、上下文管理或知识检索能力。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "summary": "nanoMuse：提供记忆、上下文管理或知识检索能力。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/nano-muse/nanoMuse.git",
   "language": "Kotlin",
   "license": "GPL-3.0",
-  "stars": 4087,
-  "forks": 513,
-  "openIssues": 192,
-  "score": 116.7,
+  "stars": 4170,
+  "forks": 524,
+  "openIssues": 196,
+  "score": 116.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-07T01:13:00Z",
-  "updatedAt": "2026-12-07T07:54:16Z",
+  "pushedAt": "2026-12-07T12:38:27Z",
+  "updatedAt": "2026-12-08T09:52:23Z",
   "createdAt": "2026-09-23T06:13:06Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -55,7 +55,8 @@
     "personal-agent"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -87,13 +88,13 @@
       "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "af67467b98a0173a",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "607e03ef49684d1e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "nanoMuse：提供记忆、上下文管理或知识检索能力。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "nanoMuse：提供记忆、上下文管理或知识检索能力。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "nanoMuse 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",
@@ -111,7 +112,7 @@
       "长期使用 Agent 做项目的人。",
       "需要跨会话续接、知识库检索或团队记忆的人。",
       "代码库、文档库或资料库较大的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只做一次性短任务、不需要保存上下文的人。",

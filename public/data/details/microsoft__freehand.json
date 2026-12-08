@@ -1,5 +1,5 @@
 {
-  "rank": 846,
+  "rank": 630,
   "id": 1461163610,
   "name": "FreeHand",
   "fullName": "microsoft/FreeHand",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/6154722?v=4",
   "url": "https://github.com/microsoft/FreeHand",
   "homepage": "https://microsoft.github.io/FreeHand/",
-  "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
+  "description": "An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.",
   "summary": "FreeHand：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
@@ -22,13 +22,13 @@
   "installCommand": "pip install freehand-ai",
   "language": "Python",
   "license": "MIT",
-  "stars": 4104,
-  "forks": 295,
-  "openIssues": 107,
-  "score": 116.7,
+  "stars": 7008,
+  "forks": 488,
+  "openIssues": 195,
+  "score": 122.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T20:22:24Z",
-  "updatedAt": "2026-12-07T08:26:39Z",
+  "pushedAt": "2026-12-07T20:13:06Z",
+  "updatedAt": "2026-12-08T11:01:48Z",
   "createdAt": "2026-11-17T09:07:41Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -47,7 +47,6 @@
     "Claude",
     "Codex",
     "Gemini CLI",
-    "GitHub Copilot",
     "OpenCode"
   ],
   "skillCount": 1,
@@ -59,7 +58,7 @@
   "readmeUrl": "https://github.com/microsoft/FreeHand#readme",
   "detailPath": "data/details/microsoft__freehand.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "FreeHand 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
@@ -80,8 +79,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "1f67b2c61d1a6cfa",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "5b6563e6c95965d0",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

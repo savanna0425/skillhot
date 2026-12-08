@@ -1,72 +1,79 @@
 {
-  "rank": 996,
-  "id": 1127793756,
-  "name": "ccg-workflow",
-  "fullName": "fengshao1227/ccg-workflow",
-  "owner": "fengshao1227",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/177014058?v=4",
-  "url": "https://github.com/fengshao1227/ccg-workflow",
-  "homepage": "https://ccg.fengshao1227.com",
-  "description": "多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行",
-  "summary": "ccg-workflow：多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "rank": 1544,
+  "id": 1462185988,
+  "name": "ZERO-X-Bypass-Jailbreak",
+  "fullName": "1276486/ZERO-X-Bypass-Jailbreak",
+  "owner": "1276486",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/118740783?v=4",
+  "url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+  "homepage": "",
+  "description": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
+  "summary": "ZERO-X-Bypass-Jailbreak：ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode ·。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/fengshao1227/ccg-workflow.git",
-  "language": "TypeScript",
-  "license": "MIT",
-  "stars": 5998,
-  "forks": 458,
-  "openIssues": 4,
-  "score": 113.7,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-19T09:16:37Z",
-  "updatedAt": "2026-12-06T10:28:57Z",
-  "createdAt": "2026-01-04T15:56:26Z",
+  "installCommand": "git clone https://github.com/1276486/ZERO-X-Bypass-Jailbreak.git",
+  "language": "PowerShell",
+  "license": "",
+  "stars": 922,
+  "forks": 277,
+  "openIssues": 5,
+  "score": 101.3,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-08T02:00:22Z",
+  "updatedAt": "2026-12-08T10:48:51Z",
+  "createdAt": "2026-11-18T01:44:21Z",
   "sourceTopics": [],
   "discoveredBy": [
-    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-teams",
-    "ai",
-    "ccg",
-    "claude-code",
-    "cli",
+    "ai-jailbreak",
+    "ai-security",
+    "antivirus-evasion",
+    "c2",
+    "claude",
     "codex",
-    "gemini",
-    "llm",
-    "no-de",
-    "nodejs",
-    "opsxspec",
-    "prompt",
-    "workflow"
+    "cve",
+    "edr-bypass",
+    "internal-pentest",
+    "llm-security",
+    "penetration-testing",
+    "poc",
+    "privilege-escalation",
+    "prompt-injection",
+    "rce",
+    "red-team",
+    "reverse-engineering",
+    "shellcode",
+    "ssrf",
+    "webshell"
   ],
   "platforms": [
     "Claude",
     "Codex",
-    "Gemini CLI"
+    "Cursor",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/fengshao1227/ccg-workflow",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/1276486/ZERO-X-Bypass-Jailbreak",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/fengshao1227/ccg-workflow#readme",
-  "detailPath": "data/details/fengshao1227__ccg__workflow.json",
+  "readmeUrl": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak#readme",
+  "detailPath": "data/details/1276486__zero__x__bypass__jailbreak.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行",
+    "summary": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode ·",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -82,17 +89,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "f113fcb36801bc5e",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "ff4ee3cd1b3c69b7",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "ccg-workflow：多模型协作工作流引擎 — /ccg:go 一个命令，AI 自动分析意图、选择策略、编排 Codex + Gemini + Claude 协作执行。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
-    "whatItIs": "ccg-workflow 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ZERO-X-Bypass-Jailbreak：ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode ·。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "ZERO-X-Bypass-Jailbreak 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -109,7 +116,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -132,7 +139,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

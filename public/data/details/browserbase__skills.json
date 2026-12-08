@@ -1,5 +1,5 @@
 {
-  "rank": 844,
+  "rank": 853,
   "id": 1074669117,
   "name": "skills",
   "fullName": "browserbase/skills",
@@ -8,7 +8,7 @@
   "url": "https://github.com/browserbase/skills",
   "homepage": "https://www.browserbase.com/SKILL.md",
   "description": "Browserbase's official collection of agent skills to access the web.",
-  "summary": "skills 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "summary": "skills 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "技能合集",
   "categoryDescription": "官方或社区维护的 Skills、插件与资源目录",
   "categoryConfidence": "高",
@@ -19,7 +19,7 @@
     "构建个人技能库"
   ],
   "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-  "installCommand": "$ npx skills add browserbase/skills",
+  "installCommand": "git clone https://github.com/browserbase/skills.git",
   "language": "JavaScript",
   "license": "",
   "stars": 3760,
@@ -28,7 +28,7 @@
   "score": 116.8,
   "activity": "本月活跃",
   "pushedAt": "2026-11-17T01:20:31Z",
-  "updatedAt": "2026-12-07T06:49:51Z",
+  "updatedAt": "2026-12-07T20:09:44Z",
   "createdAt": "2025-10-12T08:44:05Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -36,7 +36,7 @@
   ],
   "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": true,
@@ -68,13 +68,13 @@
       "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "4419778adb131732",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "df1c3747b8bd0c9b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "skills 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "plainIntro": "skills 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
     "whatItIs": "skills 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "相关 Skills 分散在 GitHub、文档和社区里，逐个搜索很费时间。",
@@ -92,7 +92,7 @@
       "正在为 Claude、Codex、Cursor、OpenCode 等工具找技能的人。",
       "想快速了解某个生态有哪些资源的人。",
       "需要给团队建立候选清单的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "想要一个单一成品工具、马上解决具体业务问题的人。",

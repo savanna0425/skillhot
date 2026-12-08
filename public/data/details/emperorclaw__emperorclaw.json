@@ -1,94 +1,87 @@
 {
-  "rank": 1469,
-  "id": 1425507661,
-  "name": "StashDock",
-  "fullName": "StashDock/StashDock",
-  "owner": "StashDock",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/349828462?v=4",
-  "url": "https://github.com/StashDock/StashDock",
-  "homepage": "https://stashdock.app",
-  "description": "A local, visual context library for AI. Collect links, files and prompts/rules; reuse them with Desktop, ChatGPT and DeepSeek Harness. MCP + Chrome extension.",
-  "summary": "StashDock 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "rank": 1620,
+  "id": 1169897190,
+  "name": "emperorclaw",
+  "fullName": "emperorclaw/emperorclaw",
+  "owner": "emperorclaw",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/306450659?v=4",
+  "url": "https://github.com/emperorclaw/emperorclaw",
+  "homepage": "https://emperorclaw.com",
+  "description": "Introduce AI to your company workspace.",
+  "summary": "emperorclaw：文档、表格、邮件、日历、笔记与个人生产力。适合在 OpenClaw 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
     "邮件与日历",
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/StashDock/StashDock.git",
-  "language": "HTML",
-  "license": "AGPL-3.0",
-  "stars": 976,
-  "forks": 57,
-  "openIssues": 0,
-  "score": 101.9,
+  "installCommand": "git clone https://github.com/emperorclaw/emperorclaw.git",
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "stars": 869,
+  "forks": 45,
+  "openIssues": 3,
+  "score": 100.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-01T07:21:56Z",
-  "updatedAt": "2026-12-07T07:53:52Z",
-  "createdAt": "2026-10-19T11:22:38Z",
+  "pushedAt": "2026-12-08T01:53:00Z",
+  "updatedAt": "2026-12-07T22:59:43Z",
+  "createdAt": "2026-03-01T11:50:40Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai",
-    "bookmark-manager",
-    "chatgpt",
-    "chrome-extension",
-    "context-library",
-    "context-management",
-    "deepseek",
-    "local-first",
-    "mcp",
-    "mcp-server",
-    "note-taking",
-    "productivity"
+    "ai-agents",
+    "hermes-agent",
+    "jose-zuma",
+    "mission-control",
+    "openclaw"
   ],
   "platforms": [
-    "Agent Skills"
+    "OpenClaw"
   ],
   "skillCount": 1,
-  "isCollection": true,
+  "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/StashDock/StashDock",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/emperorclaw/emperorclaw",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/StashDock/StashDock#readme",
-  "detailPath": "data/details/stashdock__stashdock.json",
+  "readmeUrl": "https://github.com/emperorclaw/emperorclaw#readme",
+  "detailPath": "data/details/emperorclaw__emperorclaw.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "StashDock：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "emperorclaw：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
       "个人生产力"
     ],
     "expectedEffects": [
-      "减少逐个搜索同类项目的时间",
+      "把重复工作沉淀成可复用能力",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "想集中发现和比较 Skills 的用户",
+      "需要文档、表格、邮件、日历、笔记与个人生产力能力的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-07T08:29:17.668Z",
-    "sourceHash": "ac1e9cf920684c1c",
+    "generatedAt": "2026-12-08T11:02:35.711Z",
+    "sourceHash": "90b6977ba734dae6",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "StashDock 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-    "whatItIs": "StashDock 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
+    "plainIntro": "emperorclaw：文档、表格、邮件、日历、笔记与个人生产力。适合在 OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "emperorclaw 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -105,7 +98,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -128,7 +121,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
