@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/shinyobjectz/raea && cd raea\ncargo build --release -p raea-cli --no-default-features\nfor d in sdk/raea sdk/react/js sdk/react/tw; do (cd $d && bun install); done",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "stars": 6152,
+  "stars": 6151,
   "forks": 486,
-  "openIssues": 5,
+  "openIssues": 4,
   "score": 121,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T11:02:44Z",
-  "updatedAt": "2026-12-09T11:11:04Z",
+  "pushedAt": "2026-12-09T11:22:37Z",
+  "updatedAt": "2026-12-09T11:33:53Z",
   "createdAt": "2026-10-18T18:08:48Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -88,8 +88,8 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:12:10.274Z",
-    "sourceHash": "bd4d793d47057c45",
+    "generatedAt": "2026-12-09T11:38:42.278Z",
+    "sourceHash": "692af063439bdcba",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
