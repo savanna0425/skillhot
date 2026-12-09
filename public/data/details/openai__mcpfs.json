@@ -1,14 +1,14 @@
 {
-  "rank": 2336,
-  "id": 1452528853,
-  "name": "abap-clean-core-successors",
-  "fullName": "KorhanKara/abap-clean-core-successors",
-  "owner": "KorhanKara",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/106732459?v=4",
-  "url": "https://github.com/KorhanKara/abap-clean-core-successors",
+  "rank": 971,
+  "id": 1479971891,
+  "name": "mcpfs",
+  "fullName": "openai/mcpfs",
+  "owner": "openai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/14957082?v=4",
+  "url": "https://github.com/openai/mcpfs",
   "homepage": "",
-  "description": "Clean core helper for SAP S/4HANA: find the released successor of a classic object and map table fields to released CDS view fields (MARA-MATKL → I_PRODUCT.ProductGroup). ABAP report and AI agent skill, read from your own system.",
-  "summary": "abap-clean-core-successors：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
+  "description": "MCP Filesystem Tools",
+  "summary": "mcpfs：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,51 +19,37 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/KorhanKara/abap-clean-core-successors.git",
-  "language": "ABAP",
-  "license": "MIT",
-  "stars": 2,
-  "forks": 2,
-  "openIssues": 0,
-  "score": 60.9,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-16T11:39:27Z",
-  "updatedAt": "2026-11-19T13:37:02Z",
-  "createdAt": "2026-11-10T10:44:08Z",
-  "sourceTopics": [
-    "ai-agent-skills"
-  ],
+  "installCommand": "git clone https://github.com/openai/mcpfs.git",
+  "language": "Rust",
+  "license": "Apache-2.0",
+  "stars": 3460,
+  "forks": 190,
+  "openIssues": 52,
+  "score": 115,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-01T22:52:24Z",
+  "updatedAt": "2026-12-09T11:10:52Z",
+  "createdAt": "2026-12-01T22:52:12Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "abap",
-    "abap-cloud",
-    "abapgit",
-    "ai-agent-skills",
-    "atc",
-    "cds-views",
-    "claude-code",
-    "clean-core",
-    "released-apis",
-    "s4hana",
-    "sap"
-  ],
+  "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/KorhanKara/abap-clean-core-successors",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/openai/mcpfs",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/KorhanKara/abap-clean-core-successors#readme",
-  "detailPath": "data/details/korhankara__abap__clean__core__successors.json",
+  "readmeUrl": "https://github.com/openai/mcpfs#readme",
+  "detailPath": "data/details/openai__mcpfs.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "abap-clean-core-successors：尚未归入主要类别的实用项目。",
+    "summary": "mcpfs：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -79,17 +65,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-08T11:02:35.711Z",
-    "sourceHash": "5de73a9d8e3a49c6",
+    "generatedAt": "2026-12-09T11:12:10.274Z",
+    "sourceHash": "b04fd674440ce47a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "abap-clean-core-successors：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "abap-clean-core-successors 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "mcpfs：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "mcpfs 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -106,7 +92,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -129,7 +115,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

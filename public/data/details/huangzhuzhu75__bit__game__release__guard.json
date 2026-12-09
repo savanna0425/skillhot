@@ -1,55 +1,60 @@
 {
-  "rank": 1338,
-  "id": 147803317,
-  "name": "TornadoVM",
-  "fullName": "beehive-lab/TornadoVM",
-  "owner": "beehive-lab",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/17144146?v=4",
-  "url": "https://github.com/beehive-lab/TornadoVM",
-  "homepage": "https://www.tornadovm.org",
-  "description": "Write Java. Run on GPUs. Fast.",
-  "summary": "TornadoVM：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2040,
+  "id": 1471497755,
+  "name": "game-release-guard",
+  "fullName": "huangzhuzhu75-bit/game-release-guard",
+  "owner": "huangzhuzhu75-bit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/335940549?v=4",
+  "url": "https://github.com/huangzhuzhu75-bit/game-release-guard",
+  "homepage": "",
+  "description": "Zero-Python 7-8 MB offline CLI & 13-tool MCP for Unity 6, Unreal 5, Godot 4, Cocos & GameMaker. Stop 10-second one-click unpacking & reverse engineering with zero game bloat.",
+  "summary": "game-release-guard：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
-  "categoryReason": "frontend|backend|full.?stack|react|vue|angular|typescr",
+  "categoryConfidence": "高",
+  "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/beehive-lab/TornadoVM.git",
-  "language": "Java",
-  "license": "Apache-2.0",
-  "stars": 1579,
-  "forks": 154,
-  "openIssues": 66,
-  "score": 106.8,
+  "installCommand": "git clone https://github.com/huangzhuzhu75-bit/game-release-guard.git",
+  "language": "Python",
+  "license": "MIT",
+  "stars": 129,
+  "forks": 9,
+  "openIssues": 1,
+  "score": 85.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-03T14:44:00Z",
-  "updatedAt": "2026-12-08T05:12:31Z",
-  "createdAt": "2018-09-07T09:37:44Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-08T20:12:53Z",
+  "updatedAt": "2026-12-09T10:57:42Z",
+  "createdAt": "2026-11-25T08:42:10Z",
+  "sourceTopics": [
+    "ai-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "ai",
-    "cuda",
-    "cuda-programming",
-    "gpu-acceleration",
-    "gpu-computing",
-    "gpus",
-    "hip",
-    "java",
-    "jllm",
-    "multi-core",
-    "nvidia",
-    "opencl",
-    "parallel-computing",
-    "parallel-programming",
-    "rocm"
+    "ai-skills",
+    "anti-tamper",
+    "asset-protection",
+    "cocos-creator",
+    "game-security",
+    "gamemaker",
+    "godot",
+    "golang",
+    "indie-gamedev",
+    "mcp",
+    "mcp-server",
+    "obfuscation",
+    "offline-first",
+    "reverse-engineering",
+    "single-binary",
+    "steam",
+    "unity",
+    "unreal-engine"
   ],
   "platforms": [
     "Agent Skills"
@@ -57,15 +62,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/beehive-lab/TornadoVM",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/huangzhuzhu75-bit/game-release-guard",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/beehive-lab/TornadoVM#readme",
-  "detailPath": "data/details/beehive__lab__tornadovm.json",
+  "readmeUrl": "https://github.com/huangzhuzhu75-bit/game-release-guard#readme",
+  "detailPath": "data/details/huangzhuzhu75__bit__game__release__guard.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "TornadoVM 聚焦软件开发、代码质量与工程交付。",
+    "summary": "game-release-guard 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -81,17 +86,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-08T11:02:35.711Z",
-    "sourceHash": "f82581bea1aa4619",
+    "generatedAt": "2026-12-09T11:12:10.274Z",
+    "sourceHash": "288aa5742c7e6bb0",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "TornadoVM：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "TornadoVM 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "game-release-guard：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "game-release-guard 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -131,7 +136,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

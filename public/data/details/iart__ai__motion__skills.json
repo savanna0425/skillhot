@@ -1,5 +1,5 @@
 {
-  "rank": 522,
+  "rank": 514,
   "id": 1276940779,
   "name": "motion-skills",
   "fullName": "iart-ai/motion-skills",
@@ -19,16 +19,16 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npx skills add iart-ai/tiktok-video-skills\nnpx skills add iart-ai/data-animation-skills",
-  "language": "HTML",
+  "installCommand": "npx skills add iart-ai/motion-skills",
+  "language": "JavaScript",
   "license": "MIT",
-  "stars": 2777,
-  "forks": 313,
-  "openIssues": 3,
-  "score": 124.7,
+  "stars": 2825,
+  "forks": 327,
+  "openIssues": 1,
+  "score": 124.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-08T07:55:42Z",
-  "updatedAt": "2026-12-08T10:50:31Z",
+  "pushedAt": "2026-12-09T00:18:51Z",
+  "updatedAt": "2026-12-09T10:49:07Z",
   "createdAt": "2026-06-22T12:40:08Z",
   "sourceTopics": [
     "claude-skills"
@@ -64,7 +64,7 @@
     "Cursor",
     "Gemini CLI"
   ],
-  "skillCount": 1,
+  "skillCount": 56,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/iart-ai/motion-skills",
@@ -94,8 +94,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-08T11:02:35.711Z",
-    "sourceHash": "78486b409737fbec",
+    "generatedAt": "2026-12-09T11:12:10.274Z",
+    "sourceHash": "990622997fbacfef",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -128,7 +128,7 @@
       "通常通过模板、提示词、脚本、Skill 或生成工具串联创作流程。",
       "用户提供主题、素材或目标平台后，让 Agent 生成初稿或半成品。",
       "最终发布前仍需要人工审稿、校对和版权检查。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 56+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先看 README 里的输入格式和示例输出。",

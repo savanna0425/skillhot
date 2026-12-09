@@ -1,14 +1,14 @@
 {
-  "rank": 2267,
-  "id": 1170614423,
-  "name": "thesis-skills",
-  "fullName": "quzhiii/thesis-skills",
-  "owner": "quzhiii",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/47746633?v=4",
-  "url": "https://github.com/quzhiii/thesis-skills",
-  "homepage": "https://quzhiii.github.io/thesis-skills/",
-  "description": "面向 Word→LaTeX 迁移、引用完整性、中文语言规范、格式验证与高校规则包的确定性论文工作流仓库。",
-  "summary": "thesis-skills：面向 Word→LaTeX 迁移、引用完整性、中文语言规范、格式验证与高校规则包的确定性论文工作流仓库。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
+  "rank": 1287,
+  "id": 1409660690,
+  "name": "WinShun",
+  "fullName": "LingCore/WinShun",
+  "owner": "LingCore",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53141949?v=4",
+  "url": "https://github.com/LingCore/WinShun",
+  "homepage": "",
+  "description": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything/Listary alternative.",
+  "summary": "WinShun：Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows sear。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
   "categoryConfidence": "中",
@@ -19,50 +19,56 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/quzhiii/thesis-skills.git",
-  "language": "Python",
+  "installCommand": "git clone https://github.com/LingCore/WinShun.git",
+  "language": "C++",
   "license": "MIT",
-  "stars": 98,
-  "forks": 9,
-  "openIssues": 0,
-  "score": 67.8,
-  "activity": "活跃",
-  "pushedAt": "2026-08-26T10:18:13Z",
-  "updatedAt": "2026-12-01T07:56:39Z",
-  "createdAt": "2026-03-02T10:18:06Z",
-  "sourceTopics": [
-    "codex-skills"
-  ],
+  "stars": 1675,
+  "forks": 109,
+  "openIssues": 17,
+  "score": 107.4,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-09T09:39:56Z",
+  "updatedAt": "2026-12-09T10:47:49Z",
+  "createdAt": "2026-10-08T03:18:00Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "claude-code",
-    "claude-skills",
-    "codex-skills",
-    "latex",
-    "openclaw",
-    "opencode-skills",
-    "skills"
+    "chinese",
+    "clipboard-history",
+    "clipboard-manager",
+    "cpp",
+    "everything",
+    "file-search",
+    "full-text-search",
+    "launcher",
+    "listary",
+    "mcp",
+    "mcp-server",
+    "ntfs",
+    "ocr",
+    "pinyin",
+    "productivity",
+    "qt6",
+    "search",
+    "windows"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "OpenClaw",
-    "OpenCode"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/quzhiii/thesis-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/LingCore/WinShun",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/quzhiii/thesis-skills#readme",
-  "detailPath": "data/details/quzhiii__thesis__skills.json",
+  "readmeUrl": "https://github.com/LingCore/WinShun#readme",
+  "detailPath": "data/details/lingcore__winshun.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "面向 Word→LaTeX 迁移、引用完整性、中文语言规范、格式验证与高校规则包的确定性论文工作流仓库。",
+    "summary": "Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows sear",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -81,14 +87,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-08T11:02:35.711Z",
-    "sourceHash": "2a32d915a3415260",
+    "generatedAt": "2026-12-09T11:12:10.274Z",
+    "sourceHash": "64a51635e67e17c2",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "thesis-skills：面向 Word→LaTeX 迁移、引用完整性、中文语言规范、格式验证与高校规则包的确定性论文工作流仓库。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
-    "whatItIs": "thesis-skills 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "WinShun：Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word/Excel/PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows sear。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "WinShun 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -105,7 +111,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Claude、Codex、OpenClaw 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",

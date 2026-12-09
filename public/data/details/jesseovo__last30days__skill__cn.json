@@ -1,5 +1,5 @@
 {
-  "rank": 603,
+  "rank": 905,
   "id": 1196982492,
   "name": "last30days-skill-cn",
   "fullName": "Jesseovo/last30days-skill-cn",
@@ -8,7 +8,7 @@
   "url": "https://github.com/Jesseovo/last30days-skill-cn",
   "homepage": "https://jesseovo.github.io/last30days-skill-cn/",
   "description": "给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。",
-  "summary": "last30days-skill-cn：给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "summary": "last30days-skill-cn：给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/Jesseovo/last30days-skill-cn.git",
   "language": "Python",
   "license": "NOASSERTION",
-  "stars": 2359,
+  "stars": 2368,
   "forks": 234,
   "openIssues": 5,
-  "score": 123,
-  "activity": "本周活跃",
+  "score": 116,
+  "activity": "本月活跃",
   "pushedAt": "2026-12-01T10:45:24Z",
-  "updatedAt": "2026-12-08T10:52:15Z",
+  "updatedAt": "2026-12-09T10:35:49Z",
   "createdAt": "2026-03-31T08:13:20Z",
   "sourceTopics": [
     "openclaw-skills"
@@ -58,8 +58,6 @@
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor",
-    "Gemini CLI",
     "OpenClaw"
   ],
   "skillCount": 1,
@@ -92,13 +90,13 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-08T11:02:35.711Z",
-    "sourceHash": "32023c2daf7c6acf",
+    "generatedAt": "2026-12-09T11:12:10.274Z",
+    "sourceHash": "b0ba3a8c397651ee",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "last30days-skill-cn：给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "last30days-skill-cn：给 AI Agent 的中文互联网研究 Skill：检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜。支持 Claude Code、Codex、OpenClaw。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
     "whatItIs": "last30days-skill-cn 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
@@ -116,7 +114,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
