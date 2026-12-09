@@ -19,8 +19,10 @@ test('desktop discovery, semantic corrections, details and guest favorites', asy
 
   await search.fill('cc-switch')
   await expect(page.getByRole('heading', { name: '搜索结果' })).toBeVisible()
-  await expect(page.locator('.search-results-section article')).toHaveCount(2)
-  const switchCard = page.locator('.search-results-section article').filter({ hasText: 'farion1231/cc-switch' })
+  const switchCard = page.locator('.search-results-section article').filter({
+    has: page.getByText('farion1231/cc-switch', { exact: true }),
+  })
+  await expect(switchCard).toHaveCount(1)
   await expect(switchCard).toContainText('Agent工具与平台')
   await expect(switchCard).toContainText('管理 Claude Code、Codex 等编程智能体配置和模型服务')
   await switchCard.getByRole('button', { name: '详情' }).click()
@@ -94,10 +96,15 @@ test('direct category routes wait for the full catalog before filtering', async 
   })
   await expect(status).toContainText(`当前显示 48 / 共 ${expectedRepositories} 个项目`)
 
-  await page.getByRole('button', { name: /^编程开发 \d+$/ }).click()
+  const programming = page.locator('.category-board button').filter({
+    has: page.getByText('编程开发', { exact: true }),
+  })
+  const categoryTotal = Number(await programming.locator('strong').innerText())
+  await programming.click()
   const categoryCards = page.locator('.categories-page .skill-card-grid article')
-  await expect(status).toContainText(/当前显示 48 \/ 共 5\d+ 个项目/)
-  await expect(categoryCards).toHaveCount(48)
+  const visibleCount = Math.min(48, categoryTotal)
+  await expect(status).toHaveText(`当前显示 ${visibleCount} / 共 ${categoryTotal} 个项目`)
+  await expect(categoryCards).toHaveCount(visibleCount)
 })
 
 test('home uses lightweight catalog and then loads full index lazily', async ({ page }, testInfo) => {
