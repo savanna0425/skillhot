@@ -1,14 +1,14 @@
 {
-  "rank": 482,
-  "id": 997390194,
-  "name": "Decepticon",
-  "fullName": "BitterSecurity/Decepticon",
-  "owner": "BitterSecurity",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/211282590?v=4",
-  "url": "https://github.com/BitterSecurity/Decepticon",
-  "homepage": "https://decepticon.red",
-  "description": "Autonomous Hacking Agent for Red Team",
-  "summary": "Decepticon：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "rank": 1834,
+  "id": 1208341360,
+  "name": "cyber-neo",
+  "fullName": "soyenriquerocha/cyber-neo",
+  "owner": "soyenriquerocha",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/121574818?v=4",
+  "url": "https://github.com/soyenriquerocha/cyber-neo",
+  "homepage": "https://tododeia.com",
+  "description": "Open-source cybersecurity analysis agent for Claude Code. Scans projects for vulnerabilities across all OWASP 2025 Top 10 and CWE Top 25 categories. 11 security domains, 60+ secret patterns, parallel subagent analysis, professional report generation. Built by tododeia.com",
+  "summary": "cyber-neo：聚焦安全审计、漏洞检查与风险治理。适合在 Claude 相关工作流里先做选型判断。",
   "category": "安全",
   "categoryDescription": "安全审计、漏洞研究、威胁分析与合规",
   "categoryConfidence": "高",
@@ -19,51 +19,55 @@
     "安全合规"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pip install decepticon              # core SDK\npip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools",
+  "installCommand": "git clone https://github.com/soyenriquerocha/cyber-neo.git",
   "language": "Python",
-  "license": "Apache-2.0",
-  "stars": 9482,
-  "forks": 1858,
-  "openIssues": 25,
-  "score": 125.5,
+  "license": "MIT",
+  "stars": 304,
+  "forks": 35,
+  "openIssues": 3,
+  "score": 93.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T07:36:23Z",
-  "updatedAt": "2026-12-09T11:35:37Z",
-  "createdAt": "2025-06-06T12:55:02Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-10T06:15:38Z",
+  "updatedAt": "2026-12-06T02:55:15Z",
+  "createdAt": "2026-04-12T06:20:48Z",
+  "sourceTopics": [
+    "claude-code-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent",
-    "ai",
-    "ai-penetration-testing",
-    "autonomous-exploit-testing",
+    "ai-agent",
+    "application-security",
+    "claude-code",
+    "claude-code-skill",
+    "cwe",
     "cybersecurity",
-    "generative-ai",
-    "hacking",
-    "langchain",
-    "langgraph",
-    "llm",
-    "pentest",
-    "pentesting"
+    "devsecops",
+    "open-source",
+    "owasp",
+    "sast",
+    "secret-detection",
+    "security",
+    "security-audit",
+    "supply-chain-security",
+    "vulnerability-scanner"
   ],
   "platforms": [
-    "Claude",
-    "Codex"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/BitterSecurity/Decepticon",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/soyenriquerocha/cyber-neo",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/BitterSecurity/Decepticon#readme",
-  "detailPath": "data/details/bittersecurity__decepticon.json",
+  "readmeUrl": "https://github.com/soyenriquerocha/cyber-neo#readme",
+  "detailPath": "data/details/soyenriquerocha__cyber__neo.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "Decepticon 聚焦安全审计、漏洞检查与风险治理。",
+    "summary": "cyber-neo 聚焦安全审计、漏洞检查与风险治理。",
     "useCases": [
       "代码审计",
       "漏洞研究",
@@ -79,17 +83,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "da8619f6a277e522",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "d84b8fc91305472f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "Decepticon：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "Decepticon 可以先理解为一个「安全与风险检查项目」。它围绕「代码审计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "cyber-neo：聚焦安全审计、漏洞检查与风险治理。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "cyber-neo 可以先理解为一个「安全与风险检查项目」。它围绕「代码审计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "代码、配置、依赖或 Agent 工具链里的风险不容易系统检查。",
       "安全排查需要固定流程，不能只靠临时经验。",
@@ -106,7 +110,7 @@
       "开发者、安全研究员和需要做风险自查的团队。",
       "想把安全检查嵌入 Agent 或开发流程的人。",
       "需要快速筛查配置、依赖或代码风险的人。",
-      "正在使用 Claude、Codex 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "未经授权的攻击、绕过或滥用场景。",
@@ -129,7 +133,7 @@
       "团队可以复用固定审计流程。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

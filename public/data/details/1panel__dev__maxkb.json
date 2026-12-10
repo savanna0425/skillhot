@@ -1,74 +1,70 @@
 {
-  "rank": 183,
-  "id": 868173144,
-  "name": "CompanyOS",
-  "fullName": "kortix-ai/CompanyOS",
-  "owner": "kortix-ai",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/170767358?v=4",
-  "url": "https://github.com/kortix-ai/CompanyOS",
-  "homepage": "https://kortix.com",
-  "description": "Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.",
-  "summary": "CompanyOS：提供记忆、上下文管理或知识检索能力。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 319,
+  "id": 691347156,
+  "name": "MaxKB",
+  "fullName": "1Panel-dev/MaxKB",
+  "owner": "1Panel-dev",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/109613420?v=4",
+  "url": "https://github.com/1Panel-dev/MaxKB",
+  "homepage": "https://maxkb.cn",
+  "description": "🔥 MaxKB is an open-source platform for building enterprise-grade agents.  强大易用的开源企业级智能体平台。",
+  "summary": "MaxKB：is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
   "categoryConfidence": "待复核",
-  "categoryReason": "vector database|semantic search|context layer|remember",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "长期任务",
     "跨会话续接",
     "上下文管理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pnpm install\npnpm dev            # web + API (scripts/dev-local.sh)\npnpm dev:web        # web app only",
-  "language": "TypeScript",
-  "license": "NOASSERTION",
-  "stars": 20880,
-  "forks": 3486,
-  "openIssues": 76,
-  "score": 141.7,
+  "installCommand": "git clone https://github.com/1Panel-dev/MaxKB.git",
+  "language": "Python",
+  "license": "GPL-3.0",
+  "stars": 23295,
+  "forks": 3249,
+  "openIssues": 29,
+  "score": 134.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T11:34:21Z",
-  "updatedAt": "2026-12-09T10:05:32Z",
-  "createdAt": "2024-10-05T17:01:01Z",
+  "pushedAt": "2026-12-10T08:40:26Z",
+  "updatedAt": "2026-12-10T14:17:34Z",
+  "createdAt": "2023-09-14T02:05:12Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-orchestration",
-    "agent-platform",
+    "agent",
     "agentic-ai",
-    "ai",
-    "ai-agents",
-    "ai-assistant",
-    "ai-workspace",
-    "company-as-code",
-    "company-operating-system",
-    "company-os",
-    "companyos",
-    "enterprise-ai",
+    "chatbot",
+    "deepseek-r1",
+    "knowledgebase",
+    "langchain",
+    "llama3",
     "llm",
-    "mcp",
-    "multi-agent",
-    "open-source",
-    "self-hosted",
-    "self-hosted-ai"
+    "maxkb",
+    "mcp-server",
+    "ollama",
+    "pgvector",
+    "qwen3",
+    "rag"
   ],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/kortix-ai/CompanyOS",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/1Panel-dev/MaxKB",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/kortix-ai/CompanyOS#readme",
-  "detailPath": "data/details/kortix__ai__companyos.json",
+  "readmeUrl": "https://github.com/1Panel-dev/MaxKB#readme",
+  "detailPath": "data/details/1panel__dev__maxkb.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "CompanyOS 提供记忆、上下文管理或知识检索能力。",
+    "summary": "MaxKB is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。",
     "useCases": [
       "长期任务",
       "跨会话续接",
@@ -84,17 +80,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
+      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "2b6c6b551a99df7a",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "a9903fc25c82e04d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "CompanyOS：提供记忆、上下文管理或知识检索能力。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "CompanyOS 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "MaxKB：is an open-source platform for building enterprise-grade agents. 强大易用的开源企业级智能体平台。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "MaxKB 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",
       "资料、代码和决策分散，下一次会话很难续接。",
@@ -111,7 +107,7 @@
       "长期使用 Agent 做项目的人。",
       "需要跨会话续接、知识库检索或团队记忆的人。",
       "代码库、文档库或资料库较大的团队。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只做一次性短任务、不需要保存上下文的人。",
@@ -134,7 +130,7 @@
       "长任务的上下文管理成本下降。"
     ],
     "caveats": [
-      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
+      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

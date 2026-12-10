@@ -1,5 +1,5 @@
 {
-  "rank": 606,
+  "rank": 602,
   "id": 1119210021,
   "name": "smolvm",
   "fullName": "smol-machines/smolvm",
@@ -8,7 +8,7 @@
   "url": "https://github.com/smol-machines/smolvm",
   "homepage": "https://smolmachines.com",
   "description": "An embeddable, portable, branchable virtual machine to safely run Agents locally.",
-  "summary": "smolvm：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "summary": "smolvm：聚焦软件开发、代码质量与工程交付。适合在 OpenClaw 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "brew install smol-machines/tap/smolvm                  # macOS (Homebrew)\ncurl -sSL https://smolmachines.com/install.sh | bash   # macOS + Linux",
   "language": "Rust",
   "license": "Apache-2.0",
-  "stars": 7336,
-  "forks": 398,
-  "openIssues": 91,
+  "stars": 7344,
+  "forks": 399,
+  "openIssues": 92,
   "score": 122.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T10:52:26Z",
-  "updatedAt": "2026-12-09T11:17:28Z",
+  "pushedAt": "2026-12-10T12:38:03Z",
+  "updatedAt": "2026-12-10T10:27:46Z",
   "createdAt": "2025-12-18T23:25:15Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -49,7 +49,7 @@
     "virtualization"
   ],
   "platforms": [
-    "Agent Skills"
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -81,13 +81,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "2450e6ff66fd294b",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "2fb1bdbab0fedf88",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "smolvm：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "smolvm：聚焦软件开发、代码质量与工程交付。适合在 OpenClaw 相关工作流里先做选型判断。",
     "whatItIs": "smolvm 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -105,7 +105,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

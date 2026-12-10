@@ -1,92 +1,93 @@
 {
-  "rank": 1890,
-  "id": 200275124,
-  "name": "dicio-android",
-  "fullName": "DicioTeam/dicio-android",
-  "owner": "DicioTeam",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/278598733?v=4",
-  "url": "https://github.com/DicioTeam/dicio-android",
-  "homepage": "",
-  "description": "Dicio assistant app for Android",
-  "summary": "dicio-android：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1627,
+  "id": 1403317270,
+  "name": "NeoRead",
+  "fullName": "cynicalight/NeoRead",
+  "owner": "cynicalight",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/62256044?v=4",
+  "url": "https://github.com/cynicalight/NeoRead",
+  "homepage": "https://neoread.app",
+  "description": "Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.",
+  "summary": "NeoRead 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
     "邮件与日历",
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/DicioTeam/dicio-android.git",
-  "language": "Kotlin",
-  "license": "GPL-3.0",
-  "stars": 1579,
-  "forks": 214,
-  "openIssues": 155,
-  "score": 91.8,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-23T19:03:32Z",
-  "updatedAt": "2026-12-08T22:34:40Z",
-  "createdAt": "2019-08-02T17:43:01Z",
+  "installCommand": "git clone https://github.com/cynicalight/NeoRead.git",
+  "language": "TypeScript",
+  "license": "",
+  "stars": 864,
+  "forks": 72,
+  "openIssues": 67,
+  "score": 100.6,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-10T10:12:43Z",
+  "updatedAt": "2026-12-10T14:23:29Z",
+  "createdAt": "2026-10-03T15:00:08Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "android",
-    "assistant",
-    "dicio",
-    "personal-assistant",
-    "skills",
-    "stt",
-    "tts",
-    "voice-assistant",
-    "vosk",
-    "wakeword"
+    "academic",
+    "codex",
+    "ebook-reader",
+    "electron",
+    "epub",
+    "epub-reader",
+    "local-first",
+    "pdf-reader",
+    "reader",
+    "reading",
+    "typescript"
   ],
   "platforms": [
-    "Agent Skills"
+    "Codex"
   ],
   "skillCount": 1,
-  "isCollection": false,
+  "isCollection": true,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/DicioTeam/dicio-android",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/cynicalight/NeoRead",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/DicioTeam/dicio-android#readme",
-  "detailPath": "data/details/dicioteam__dicio__android.json",
+  "readmeUrl": "https://github.com/cynicalight/NeoRead#readme",
+  "detailPath": "data/details/cynicalight__neoread.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "dicio-android：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "NeoRead：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
       "个人生产力"
     ],
     "expectedEffects": [
-      "把重复工作沉淀成可复用能力",
+      "减少逐个搜索同类项目的时间",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要文档、表格、邮件、日历、笔记与个人生产力能力的用户",
+      "想集中发现和比较 Skills 的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "d02a631f5d5d1a68",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "b1d2cd93ab0d46c5",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "dicio-android：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "dicio-android 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "NeoRead 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "NeoRead 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -103,7 +104,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -126,7 +127,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "rank": 695,
+  "rank": 686,
   "id": 1424671157,
   "name": "raea",
   "fullName": "shinyobjectz/raea",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/shinyobjectz/raea && cd raea\ncargo build --release -p raea-cli --no-default-features\nfor d in sdk/raea sdk/react/js sdk/react/tw; do (cd $d && bun install); done",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "stars": 6151,
-  "forks": 486,
+  "stars": 6226,
+  "forks": 488,
   "openIssues": 4,
-  "score": 121,
+  "score": 121.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T11:22:37Z",
-  "updatedAt": "2026-12-09T11:33:53Z",
+  "pushedAt": "2026-12-10T05:19:43Z",
+  "updatedAt": "2026-12-10T14:17:19Z",
   "createdAt": "2026-10-18T18:08:48Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -88,8 +88,8 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "692af063439bdcba",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "8e8d65ae18d2c777",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

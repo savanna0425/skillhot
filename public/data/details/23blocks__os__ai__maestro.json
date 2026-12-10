@@ -1,5 +1,5 @@
 {
-  "rank": 1012,
+  "rank": 1364,
   "id": 1073323930,
   "name": "ai-maestro",
   "fullName": "23blocks-OS/ai-maestro",
@@ -7,12 +7,12 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/65089489?v=4",
   "url": "https://github.com/23blocks-OS/ai-maestro",
   "homepage": "https://getaimaestro.com",
-  "description": "AI Agent Orchestrator with Skills System - Give AI Agents superpowers: memory search, code graph queries, agent-to-agent messaging. Manage Claude Code, Codex, Grok Build or any AI Agent from one dashboard. Move Agents between computers and locations",
+  "description": "Run a company of AI agents and people, from anywhere. Agents with memory, an inbox and a schedule, across your computers and your phone. Claude Code, Codex, Grok Build or any terminal agent.",
   "summary": "ai-maestro：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "高",
-  "categoryReason": "agent platform|agent framework|agent harness|agent wor",
+  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/23blocks-OS/ai-maestro.git",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 870,
+  "stars": 871,
   "forks": 117,
-  "openIssues": 33,
-  "score": 112.7,
+  "openIssues": 24,
+  "score": 104.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T07:37:27Z",
-  "updatedAt": "2026-12-07T21:40:02Z",
+  "pushedAt": "2026-12-10T08:24:12Z",
+  "updatedAt": "2026-12-09T23:40:11Z",
   "createdAt": "2025-10-10T00:17:03Z",
   "sourceTopics": [
     "claude-code-skills"
@@ -94,8 +94,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "b6432fa2429a4d31",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "9a41e624ab81d2e8",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

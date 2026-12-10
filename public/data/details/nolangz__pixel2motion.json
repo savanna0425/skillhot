@@ -1,5 +1,5 @@
 {
-  "rank": 1357,
+  "rank": 429,
   "id": 1266923310,
   "name": "pixel2motion",
   "fullName": "nolangz/pixel2motion",
@@ -19,16 +19,16 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/nolangz/pixel2motion.git",
+  "installCommand": "python3 -m venv .venv\n.venv/bin/pip install pillow numpy playwright\n.venv/bin/python -m playwright install chromium",
   "language": "Python",
   "license": "MIT",
-  "stars": 2781,
-  "forks": 222,
+  "stars": 2783,
+  "forks": 223,
   "openIssues": 6,
-  "score": 105.7,
-  "activity": "活跃",
-  "pushedAt": "2026-08-21T12:06:57Z",
-  "updatedAt": "2026-12-09T03:51:29Z",
+  "score": 128.7,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-10T08:52:37Z",
+  "updatedAt": "2026-12-10T11:24:58Z",
   "createdAt": "2026-06-12T04:25:17Z",
   "sourceTopics": [
     "claude-skill",
@@ -93,8 +93,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "c8da7144c3653879",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "3f64007baf9a6360",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

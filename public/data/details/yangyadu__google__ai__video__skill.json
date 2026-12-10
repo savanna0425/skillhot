@@ -1,66 +1,66 @@
 {
-  "rank": 892,
-  "id": 1485412935,
-  "name": "Game-Anything",
-  "fullName": "HKUDS/Game-Anything",
-  "owner": "HKUDS",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/118165258?v=4",
-  "url": "https://github.com/HKUDS/Game-Anything",
-  "homepage": "https://agx.cool",
-  "description": "Game-Anything: Play Games. Learn Anything",
-  "summary": "Game-Anything：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2353,
+  "id": 1475779774,
+  "name": "google-ai-video-skill",
+  "fullName": "yangyaDu/google-ai-video-skill",
+  "owner": "yangyaDu",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/151339346?v=4",
+  "url": "https://github.com/yangyaDu/google-ai-video-skill",
+  "homepage": "",
+  "description": "Universal AI video production agent skill for Google AI subscribers (Gemini Deep Research, Flow, Colab, ffmpeg)",
+  "summary": "google-ai-video-skill：支持资料研究、知识检索或学习任务。适合在 Gemini CLI 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "research|scientific|academic|paper|literature|citation",
   "scenarios": [
     "资料调研",
     "知识检索",
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/HKUDS/Game-Anything.git",
-  "language": "JavaScript",
+  "installCommand": "git clone https://github.com/yangyaDu/google-ai-video-skill.git",
+  "language": "Shell",
   "license": "MIT",
-  "stars": 3920,
-  "forks": 412,
-  "openIssues": 5,
-  "score": 116.3,
-  "activity": "本周活跃",
-  "pushedAt": "2026-12-09T06:41:24Z",
-  "updatedAt": "2026-12-09T11:37:50Z",
-  "createdAt": "2026-12-06T05:12:35Z",
-  "sourceTopics": [],
+  "stars": 1,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 60,
+  "activity": "本月活跃",
+  "pushedAt": "2026-11-28T16:49:32Z",
+  "updatedAt": "2026-12-09T14:49:55Z",
+  "createdAt": "2026-11-28T16:32:45Z",
+  "sourceTopics": [
+    "anthropic-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agentic-ai",
-    "ai-agents",
-    "browser-games",
-    "edtech",
-    "game-based-learning",
-    "game-development",
-    "game-generation",
-    "llm",
-    "reinforcement-learning",
-    "rl-environment"
+    "agent-skills",
+    "anthropic-skills",
+    "colab",
+    "ffmpeg",
+    "gemini",
+    "google-ai",
+    "google-flow",
+    "video-production"
   ],
   "platforms": [
-    "Agent Skills"
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/HKUDS/Game-Anything",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/yangyaDu/google-ai-video-skill",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/HKUDS/Game-Anything#readme",
-  "detailPath": "data/details/hkuds__game__anything.json",
+  "readmeUrl": "https://github.com/yangyaDu/google-ai-video-skill#readme",
+  "detailPath": "data/details/yangyadu__google__ai__video__skill.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "Game-Anything 支持资料研究、知识检索或学习任务。",
+    "summary": "google-ai-video-skill 支持资料研究、知识检索或学习任务。",
     "useCases": [
       "资料调研",
       "知识检索",
@@ -79,14 +79,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "c39e032a1d746e5b",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "87495d87962dd096",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "Game-Anything：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "Game-Anything 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "google-ai-video-skill：支持资料研究、知识检索或学习任务。适合在 Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "google-ai-video-skill 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
       "Agent 做研究任务时容易缺少来源意识和结构化步骤。",
@@ -103,7 +103,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",

@@ -1,14 +1,14 @@
 {
-  "rank": 2137,
-  "id": 1373145136,
-  "name": "hwb-math-modeling-skills",
-  "fullName": "xieyouxixi/hwb-math-modeling-skills",
-  "owner": "xieyouxixi",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/210883310?v=4",
-  "url": "https://github.com/xieyouxixi/hwb-math-modeling-skills",
+  "rank": 1948,
+  "id": 1477281741,
+  "name": "wifi-optimizer",
+  "fullName": "zemul/wifi-optimizer",
+  "owner": "zemul",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/43405321?v=4",
+  "url": "https://github.com/zemul/wifi-optimizer",
   "homepage": "",
-  "description": "华为杯研究生数学建模竞赛全套AI-skills",
-  "summary": "hwb-math-modeling-skills：华为杯研究生数学建模竞赛全套AI-skills。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "AI agent skill for deep Wi-Fi troubleshooting on macOS/Windows: read-only diagnostics, root-cause channel/width/AWDL/VPN issues, minimal fixes with before/after retest. Wi-Fi 深度排查与优化 Skill",
+  "summary": "wifi-optimizer：深度排查与优化 Skill。适合在 Claude 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,48 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/xieyouxixi/hwb-math-modeling-skills.git",
-  "language": "Python",
-  "license": "",
-  "stars": 193,
-  "forks": 7,
+  "installCommand": "git clone https://github.com/zemul/wifi-optimizer.git",
+  "language": "",
+  "license": "MIT",
+  "stars": 164,
+  "forks": 6,
   "openIssues": 0,
-  "score": 78.4,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-20T13:03:29Z",
-  "updatedAt": "2026-11-30T07:38:04Z",
-  "createdAt": "2026-09-16T14:18:33Z",
-  "sourceTopics": [],
-  "discoveredBy": [
-    "GitHub 搜索"
+  "score": 88.8,
+  "activity": "本月活跃",
+  "pushedAt": "2026-11-30T13:41:55Z",
+  "updatedAt": "2026-12-10T14:04:58Z",
+  "createdAt": "2026-11-30T02:42:28Z",
+  "sourceTopics": [
+    "claude-code-skill"
   ],
-  "repoTopics": [],
+  "discoveredBy": [
+    "GitHub Topics"
+  ],
+  "repoTopics": [
+    "agent-skills",
+    "claude-code-skill",
+    "diagnostics",
+    "macos",
+    "network",
+    "troubleshooting",
+    "wifi",
+    "windows"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/xieyouxixi/hwb-math-modeling-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/zemul/wifi-optimizer",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/xieyouxixi/hwb-math-modeling-skills#readme",
-  "detailPath": "data/details/xieyouxixi__hwb__math__modeling__skills.json",
+  "readmeUrl": "https://github.com/zemul/wifi-optimizer#readme",
+  "detailPath": "data/details/zemul__wifi__optimizer.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "华为杯研究生数学建模竞赛全套AI-skills",
+    "summary": "深度排查与优化 Skill",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +76,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-09T11:38:42.278Z",
-    "sourceHash": "82b65244a8516824",
+    "generatedAt": "2026-12-10T14:35:50.255Z",
+    "sourceHash": "5a9e09764875ccd1",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "hwb-math-modeling-skills：华为杯研究生数学建模竞赛全套AI-skills。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "hwb-math-modeling-skills 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "wifi-optimizer：深度排查与优化 Skill。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "wifi-optimizer 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +103,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +126,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
