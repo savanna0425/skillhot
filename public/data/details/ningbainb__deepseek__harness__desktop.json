@@ -1,34 +1,34 @@
 {
-  "rank": 1073,
+  "rank": 1444,
   "id": 1333486649,
   "name": "deepseek-harness-desktop",
   "fullName": "ningbainb/deepseek-harness-desktop",
   "owner": "ningbainb",
   "avatarUrl": "https://avatars.githubusercontent.com/u/53441521?v=4",
   "url": "https://github.com/ningbainb/deepseek-harness-desktop",
-  "homepage": "https://ningbainb.github.io/deepseek-harness-desktop/",
-  "description": "Open-source Windows desktop client and GUI for DeepSeek Harness — zero-setup installer with Codex, plugins, skills, SSH, mobile remote access, and 11 skins.",
-  "summary": "deepseek-harness-desktop：用于创建、验证、安装或管理 Agent Skills。适合在 Codex 相关工作流里先做选型判断。",
-  "category": "技能开发",
-  "categoryDescription": "创建、验证、安装、管理与分发 Skills 的基础设施",
+  "homepage": "https://1521003.xyz/",
+  "description": "Open-source AI desktop workspace built on DeepSeek Harness, with local memory, Pilot workflows, and project automation. Windows, macOS, and Linux.",
+  "summary": "deepseek-harness-desktop：文档、表格、邮件、日历、笔记与个人生产力。适合在 Codex 相关工作流里先做选型判断。",
+  "category": "办公效率",
+  "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
   "categoryConfidence": "中",
-  "categoryReason": "(?:create|generate|convert|build|validate|package|inst",
+  "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
-    "创建技能",
-    "组织工作流",
-    "扩展 Agent 能力"
+    "文档与表格",
+    "邮件与日历",
+    "个人生产力"
   ],
-  "howToUse": "按 README 安装工具或 CLI，使用其命令创建、验证、安装或管理 Skills。",
+  "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
   "installCommand": "git clone https://github.com/ningbainb/deepseek-harness-desktop.git",
   "language": "JavaScript",
   "license": "BSD-3-Clause",
-  "stars": 990,
+  "stars": 993,
   "forks": 33,
   "openIssues": 15,
-  "score": 110,
+  "score": 102,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-10T13:50:14Z",
-  "updatedAt": "2026-12-10T14:13:58Z",
+  "pushedAt": "2026-12-10T19:21:18Z",
+  "updatedAt": "2026-12-11T12:45:56Z",
   "createdAt": "2026-08-13T19:50:01Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -69,70 +69,70 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "deepseek-harness-desktop 用于创建、验证、安装或管理 Agent Skills。",
+    "summary": "deepseek-harness-desktop：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
-      "创建技能",
-      "组织工作流",
-      "扩展 Agent 能力"
+      "文档与表格",
+      "邮件与日历",
+      "个人生产力"
     ],
     "expectedEffects": [
       "把重复工作沉淀成可复用能力",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要创建、验证、安装、管理与分发 Skills 的基础设施能力的用户",
+      "需要文档、表格、邮件、日历、笔记与个人生产力能力的用户",
       "开发者和 AI 工具使用者"
     ],
-    "gettingStarted": "按 README 安装工具或 CLI，使用其命令创建、验证、安装或管理 Skills。",
+    "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
       "许可证为 BSD-3-Clause，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-10T14:35:50.255Z",
-    "sourceHash": "f5657a617a2bd810",
+    "generatedAt": "2026-12-11T15:20:10.769Z",
+    "sourceHash": "3ec5c664d11a8e24",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "deepseek-harness-desktop：用于创建、验证、安装或管理 Agent Skills。适合在 Codex 相关工作流里先做选型判断。",
-    "whatItIs": "deepseek-harness-desktop 可以先理解为一个「Skills 创建与管理工具」。它围绕「创建技能」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "deepseek-harness-desktop：文档、表格、邮件、日历、笔记与个人生产力。适合在 Codex 相关工作流里先做选型判断。",
+    "whatItIs": "deepseek-harness-desktop 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
-      "想创建 Skill，但不知道结构、规范、安装和验证流程。",
-      "团队内部 skills 越来越多，缺少管理、复用和分发方式。",
-      "把现有知识转成 Agent 可调用能力时容易不成体系。",
-      "如果你的任务和「创建技能」有关，它能帮你先建立一个可试用的入口。"
+      "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
+      "不同办公工具之间的信息流转需要手动复制、整理和检查。",
+      "用户想把个人工作流交给 Agent 承接，但缺少现成入口。",
+      "如果你的任务和「文档与表格」有关，它能帮你先建立一个可试用的入口。"
     ],
     "coreCapabilities": [
-      "辅助创建、生成、验证、安装、管理或分发 Agent Skills。",
-      "把技能文件、说明文档和触发方式组织起来。",
-      "帮助你判断它是否适合搭建自己的技能库。",
+      "辅助处理文档、表格、邮件、笔记、PDF 或日程相关任务。",
+      "把常见办公流程封装成更容易调用的 Agent 能力。",
+      "帮助你判断它是否能接入自己的日常工具链。",
       "把仓库公开信息、平台和安装入口集中展示，减少你在 GitHub 来回翻找。"
     ],
     "bestFor": [
-      "准备写自定义 Agent Skills 的开发者。",
-      "需要维护团队技能库或插件库的人。",
-      "想把文档、流程或经验产品化为 Skill 的团队。",
+      "经常处理文档、知识库、邮件或会议资料的人。",
+      "希望用 Agent 降低重复办公成本的个人或团队。",
+      "需要把资料整理流程标准化的人。",
       "正在使用 Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
-      "只想直接使用现成工具、不打算创建或维护 Skill 的人。",
-      "没有明确技能场景，只想批量生成空壳的人。"
+      "需要严格企业级权限审计但尚未核对安全边界的场景。",
+      "只想找传统办公软件替代品、不打算使用 Agent 的人。"
     ],
     "howItWorks": [
-      "通常通过 CLI、模板、规范检查或生成器创建 Skill 文件。",
-      "用户输入领域说明或现有材料后，工具生成可安装结构。",
-      "生成后仍需要在真实 Agent 环境里测试。",
+      "通常通过 API、CLI、插件或 Skill 与办公工具连接。",
+      "用户授权或配置后，让 Agent 执行整理、生成、查询或同步任务。",
+      "涉及个人数据时，需要自己确认权限和隐私设置。",
       "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
-      "先阅读它支持的 Skill 格式。",
-      "用一个很小的技能需求生成或校验。",
-      "放进目标 Agent 客户端试跑，再迭代说明文档。"
+      "先确认它支持你正在用的办公平台。",
+      "用不敏感的测试文档或样例数据试跑。",
+      "再决定是否接入真实邮箱、日历、文档或知识库。"
     ],
     "expectedOutcome": [
-      "创建 Skill 的门槛降低。",
-      "技能结构更统一，别人更容易安装和理解。",
-      "团队知识更容易变成可执行能力。"
+      "重复整理工作减少。",
+      "资料查找、生成和同步更快。",
+      "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
       "许可证为 BSD-3-Clause，商用或二次分发前仍建议核对条款。",

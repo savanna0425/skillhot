@@ -1,66 +1,81 @@
 {
-  "rank": 1980,
-  "id": 1319927892,
-  "name": "DeterminFlow",
-  "fullName": "alikon-art/DeterminFlow",
-  "owner": "alikon-art",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/41196703?v=4",
-  "url": "https://github.com/alikon-art/DeterminFlow",
-  "homepage": "",
-  "description": "A production-oriented AI workflow runtime for building, validating, recovering, and shipping complex AI workflows as dependable services. 面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。",
-  "summary": "DeterminFlow：面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 459,
+  "id": 1287804060,
+  "name": "open-science",
+  "fullName": "aipoch/open-science",
+  "owner": "aipoch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/243506841?v=4",
+  "url": "https://github.com/aipoch/open-science",
+  "homepage": "https://aipoch.com/open-science",
+  "description": "The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python/R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.",
+  "summary": "open-science：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "高",
+  "categoryReason": "agent platform|agent framework|agent harness|agent wor",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/alikon-art/DeterminFlow.git",
-  "language": "Python",
-  "license": "AGPL-3.0",
-  "stars": 993,
-  "forks": 150,
-  "openIssues": 18,
-  "score": 87,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-11T07:56:40Z",
-  "updatedAt": "2026-12-10T12:46:25Z",
-  "createdAt": "2026-08-02T07:40:51Z",
+  "installCommand": "This Formula includes Node and runs without the desktop app; its release may differ from the desktop Cask. See the [standalone runtime guide](docs/standalone-runtime.md) for prerequisites and upgrades.\nFor the standalone CLI and Web UI, install the published [npm package](https://www.npmjs.com/package/@aipoch/open-science) with **Node.js 22.13.0 or later**:",
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "stars": 4964,
+  "forks": 539,
+  "openIssues": 53,
+  "score": 126.7,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-11T10:05:00Z",
+  "updatedAt": "2026-12-11T15:08:01Z",
+  "createdAt": "2026-07-03T02:50:10Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-orchestration",
-    "ai-agents",
-    "ai-workflow",
-    "fastapi",
-    "llm",
-    "multi-agent",
-    "python",
-    "workflow-automation",
-    "workflow-engine",
-    "workflow-runtime"
+    "agent-skills",
+    "ai-agent",
+    "ai-for-science",
+    "ai-research",
+    "ai-research-workbench",
+    "ai-workbench",
+    "desktop-app",
+    "local-first",
+    "mcp",
+    "model-agnostic",
+    "open-science",
+    "open-source",
+    "reproducible-research",
+    "research-tools",
+    "science",
+    "science-agent",
+    "science-package",
+    "scientific-ai",
+    "scientific-computing",
+    "scientific-research"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/alikon-art/DeterminFlow",
-    "videoUrl": ""
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/aipoch/open-science",
+    "videoUrl": "https://www.youtube.com/watch?v=to_BhE5DDMw"
   },
-  "readmeUrl": "https://github.com/alikon-art/DeterminFlow#readme",
-  "detailPath": "data/details/alikon__art__determinflow.json",
+  "readmeUrl": "https://github.com/aipoch/open-science#readme",
+  "detailPath": "data/details/aipoch__open__science.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。",
+    "summary": "open-science 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -76,17 +91,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-10T14:35:50.255Z",
-    "sourceHash": "51d0b3f2fbdda172",
+    "generatedAt": "2026-12-11T15:20:10.769Z",
+    "sourceHash": "a28ef801f431d846",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "DeterminFlow：面向生产的 AI 工作流运行时：快速开发、验证和恢复复杂 AI 工作流，并将其稳定交付为服务。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "DeterminFlow 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "open-science：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "open-science 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -103,7 +118,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -126,7 +141,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

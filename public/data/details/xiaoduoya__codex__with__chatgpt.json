@@ -1,5 +1,5 @@
 {
-  "rank": 1200,
+  "rank": 573,
   "id": 1349601607,
   "name": "codex-with-chatgpt",
   "fullName": "XiaoDuoYa/codex-with-chatgpt",
@@ -19,16 +19,16 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/XiaoDuoYa/codex-with-chatgpt.git",
+  "installCommand": "pnpm install\npnpm build          # -> dist/, exposes the `c2c` bin\npnpm test           # vitest: 150 tests (path security, OAuth, pairing, MCP e2e)",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 7770,
+  "stars": 7771,
   "forks": 708,
-  "openIssues": 24,
-  "score": 108.4,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-01T05:19:24Z",
-  "updatedAt": "2026-12-10T12:38:48Z",
+  "openIssues": 25,
+  "score": 123.4,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-10T23:28:09Z",
+  "updatedAt": "2026-12-11T14:20:22Z",
   "createdAt": "2026-08-28T12:57:24Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -76,8 +76,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-10T14:35:50.255Z",
-    "sourceHash": "a6087ea670c4e99c",
+    "generatedAt": "2026-12-11T15:20:10.769Z",
+    "sourceHash": "b8f6f21d5464a2b8",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

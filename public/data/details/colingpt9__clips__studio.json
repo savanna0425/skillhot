@@ -1,17 +1,17 @@
 {
-  "rank": 1120,
-  "id": 1233956613,
-  "name": "gflow-cli",
-  "fullName": "ffroliva/gflow-cli",
-  "owner": "ffroliva",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/25033371?v=4",
-  "url": "https://github.com/ffroliva/gflow-cli",
-  "homepage": "https://ffroliva.github.io/gflow-cli/",
-  "description": "MCP server and CLI for Google Flow: generate Veo 3.1 and Omni video and Nano Banana / Imagen images from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Free, MIT, on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
-  "summary": "gflow-cli：中文文档: README.zh-CN.md. Independent project, not affiliated with Google。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1651,
+  "id": 1265640651,
+  "name": "clips-studio",
+  "fullName": "ColinGPT9/clips-studio",
+  "owner": "ColinGPT9",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/292618404?v=4",
+  "url": "https://github.com/ColinGPT9/clips-studio",
+  "homepage": "https://colingpt9.github.io/clips-studio/",
+  "description": "Clips Kitty: Free open-source AI video clipper & editor (based on Concat, HyperFrames effects). Local Opus Clip alternative (also Klap & Vizard) that turns Twitch, Kick & YouTube streams (GTA 6 too) into auto-captioned Shorts, Reels & TikToks, auto-posted 24/7. Local AI (Ollama, Whisper): 0 usage fees. Or OpenRouter: a 2-hour VOD cost me 11 cents.",
+  "summary": "clips-studio：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
   "scenarios": [
     "内容生产",
@@ -19,55 +19,58 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/ffroliva/gflow-cli.git",
+  "installCommand": "git clone https://github.com/ColinGPT9/clips-studio.git",
   "language": "Python",
-  "license": "MIT",
-  "stars": 1977,
-  "forks": 261,
-  "openIssues": 81,
-  "score": 109.2,
+  "license": "Apache-2.0",
+  "stars": 857,
+  "forks": 181,
+  "openIssues": 61,
+  "score": 100.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-09T15:02:16Z",
-  "updatedAt": "2026-12-10T14:25:46Z",
-  "createdAt": "2026-05-09T15:05:54Z",
+  "pushedAt": "2026-12-11T09:53:35Z",
+  "updatedAt": "2026-12-11T14:20:56Z",
+  "createdAt": "2026-06-11T00:43:41Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai-agents",
-    "claude-code",
-    "cli",
-    "codex",
-    "cursor",
-    "google-flow",
-    "imagen",
-    "mcp",
-    "mcp-server",
-    "model-context-protocol",
-    "nano-banana",
-    "python",
-    "veo",
-    "veo-3",
-    "video-generation"
+    "clips",
+    "content-automation",
+    "content-creator",
+    "creator-tools",
+    "esports",
+    "gta",
+    "hyperframes",
+    "instagram-reels",
+    "pc-gaming",
+    "short-form-video",
+    "shorts",
+    "social-media-automation",
+    "sports",
+    "streamer-tools",
+    "twitch",
+    "vertical-video",
+    "video-automation",
+    "video-editor",
+    "youtube",
+    "youtube-shorts"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/ffroliva/gflow-cli",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/ColinGPT9/clips-studio",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/ffroliva/gflow-cli#readme",
-  "detailPath": "data/details/ffroliva__gflow__cli.json",
+  "readmeUrl": "https://github.com/ColinGPT9/clips-studio#readme",
+  "detailPath": "data/details/colingpt9__clips__studio.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "中文文档: README.zh-CN.md. Independent project, not affiliated with Google.",
+    "summary": "clips-studio：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -83,17 +86,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-10T14:35:50.255Z",
-    "sourceHash": "2f64ce9adb554eb8",
+    "generatedAt": "2026-12-11T15:20:10.769Z",
+    "sourceHash": "232b16aa34317c38",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "gflow-cli：中文文档: README.zh-CN.md. Independent project, not affiliated with Google。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "gflow-cli 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "clips-studio：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "clips-studio 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -110,7 +113,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -133,7 +136,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

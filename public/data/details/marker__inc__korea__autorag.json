@@ -1,5 +1,5 @@
 {
-  "rank": 622,
+  "rank": 623,
   "id": 741450201,
   "name": "AutoRAG",
   "fullName": "Marker-Inc-Korea/AutoRAG",
@@ -19,16 +19,16 @@
     "上下文管理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Marker-Inc-Korea/AutoRAG.git",
+  "installCommand": "bun install -g @autorag/librarian   # or: npm install -g @autorag/librarian\nautorag lite init --search-paths \"$HOME/Documents\" --workspace \"$HOME/.autorag/workspace\"\nautorag refresh --json",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 7009,
-  "forks": 603,
-  "openIssues": 173,
+  "stars": 7020,
+  "forks": 606,
+  "openIssues": 155,
   "score": 122.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-10T06:17:09Z",
-  "updatedAt": "2026-12-10T09:45:27Z",
+  "pushedAt": "2026-12-11T14:13:01Z",
+  "updatedAt": "2026-12-11T15:17:05Z",
   "createdAt": "2024-01-10T12:25:00Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -88,8 +88,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-10T14:35:50.255Z",
-    "sourceHash": "32b7bf8daa5d5714",
+    "generatedAt": "2026-12-11T15:20:10.769Z",
+    "sourceHash": "2dee32dcf0df794b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
