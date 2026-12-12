@@ -6,9 +6,9 @@
   "owner": "sunyuzheng",
   "avatarUrl": "https://avatars.githubusercontent.com/u/8778475?v=4",
   "url": "https://github.com/sunyuzheng/lizheng-open-context",
-  "homepage": "https://www.superlinear.academy/community",
-  "description": "Source-grounded public context for 立正: Superlinear posts, selected comments, YouTube, Public Axioms V1, and 《真本事》.",
-  "summary": "lizheng-open-context：Source-grounded public context for 立正: Superlinear posts, selected comments, YouTube, Public Axioms V1, and 《真本事》。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "homepage": "https://ask.lizheng.ai/",
+  "description": "课代表立正的公开资料库。按作者、节目与时间码检索文章、课程和访谈原文，可用于阅读、引用和开发问答工具。",
+  "summary": "lizheng-open-context：课代表立正的公开资料库。按作者、节目与时间码检索文章、课程和访谈原文，可用于阅读、引用和开发问答工具。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
   "categoryConfidence": "待复核",
@@ -27,8 +27,8 @@
   "openIssues": 0,
   "score": 88.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-06T00:07:56Z",
-  "updatedAt": "2026-12-09T20:41:19Z",
+  "pushedAt": "2026-12-11T22:37:29Z",
+  "updatedAt": "2026-12-11T18:36:14Z",
   "createdAt": "2026-08-29T21:50:20Z",
   "sourceTopics": [
     "ai-skill"
@@ -61,7 +61,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "Source-grounded public context for 立正: Superlinear posts, selected comments, YouTube, Public Axioms V1, and 《真本事》.",
+    "summary": "课代表立正的公开资料库。按作者、节目与时间码检索文章、课程和访谈原文，可用于阅读、引用和开发问答工具。",
     "useCases": [
       "长期任务",
       "跨会话续接",
@@ -80,13 +80,13 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-11T15:20:10.769Z",
-    "sourceHash": "1f8d03468ab30576",
+    "generatedAt": "2026-12-12T14:55:22.083Z",
+    "sourceHash": "6e39689b7bd31246",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "lizheng-open-context：Source-grounded public context for 立正: Superlinear posts, selected comments, YouTube, Public Axioms V1, and 《真本事》。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "lizheng-open-context：课代表立正的公开资料库。按作者、节目与时间码检索文章、课程和访谈原文，可用于阅读、引用和开发问答工具。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "lizheng-open-context 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",

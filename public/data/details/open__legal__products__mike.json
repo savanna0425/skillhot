@@ -1,14 +1,14 @@
 {
-  "rank": 1469,
-  "id": 1462376421,
-  "name": "taku-os",
-  "fullName": "Taku-OS/taku-os",
-  "owner": "Taku-OS",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/242648642?v=4",
-  "url": "https://github.com/Taku-OS/taku-os",
-  "homepage": "https://docs.taku.ai/",
-  "description": "Taku OS: An Android system built for agents.",
-  "summary": "taku-os：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 780,
+  "id": 1224854794,
+  "name": "mike",
+  "fullName": "open-legal-products/mike",
+  "owner": "open-legal-products",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/297879885?v=4",
+  "url": "https://github.com/open-legal-products/mike",
+  "homepage": "https://mikeoss.com",
+  "description": "Open Source Legal AI Platform",
+  "summary": "mike：尚未归入主要类别的实用项目。适合在 Gemini CLI 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,40 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Taku-OS/taku-os.git",
-  "language": "Java",
-  "license": "Apache-2.0",
-  "stars": 980,
-  "forks": 64,
-  "openIssues": 58,
-  "score": 101.9,
+  "installCommand": "npm run setup:secrets",
+  "language": "TypeScript",
+  "license": "MIT",
+  "stars": 4604,
+  "forks": 1423,
+  "openIssues": 86,
+  "score": 117.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-11T14:07:32Z",
-  "updatedAt": "2026-12-11T15:00:01Z",
-  "createdAt": "2026-11-18T05:51:14Z",
+  "pushedAt": "2026-12-12T08:28:54Z",
+  "updatedAt": "2026-12-11T22:40:56Z",
+  "createdAt": "2026-04-29T17:41:12Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "legal-ai",
+    "legal-tech"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Taku-OS/taku-os",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/open-legal-products/mike",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Taku-OS/taku-os#readme",
-  "detailPath": "data/details/taku__os__taku__os.json",
+  "readmeUrl": "https://github.com/open-legal-products/mike#readme",
+  "detailPath": "data/details/open__legal__products__mike.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "taku-os：尚未归入主要类别的实用项目。",
+    "summary": "mike：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +68,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-11T15:20:10.769Z",
-    "sourceHash": "a2c236e7329812e3",
+    "generatedAt": "2026-12-12T14:55:22.083Z",
+    "sourceHash": "c78a29a140195b50",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "taku-os：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "taku-os 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "mike：尚未归入主要类别的实用项目。适合在 Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "mike 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +95,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +118,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

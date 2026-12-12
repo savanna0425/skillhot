@@ -1,14 +1,14 @@
 {
-  "rank": 1774,
-  "id": 1130207504,
-  "name": "AgentDoG",
-  "fullName": "AI45Lab/AgentDoG",
-  "owner": "AI45Lab",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/194484914?v=4",
-  "url": "https://github.com/AI45Lab/AgentDoG",
+  "rank": 971,
+  "id": 1460716130,
+  "name": "nekodrop",
+  "fullName": "zheznanohana/nekodrop",
+  "owner": "zheznanohana",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/166991689?v=4",
+  "url": "https://github.com/zheznanohana/nekodrop",
   "homepage": "",
-  "description": "A Diagnostic Guardrail Framework for AI Agent Safety and Security",
-  "summary": "AgentDoG：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+  "summary": "nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,45 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/AI45Lab/AgentDoG.git",
-  "language": "Python",
-  "license": "",
-  "stars": 989,
-  "forks": 42,
-  "openIssues": 4,
-  "score": 95,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-02T07:20:03Z",
-  "updatedAt": "2026-12-11T15:08:24Z",
-  "createdAt": "2026-01-08T07:20:13Z",
+  "installCommand": "git clone https://github.com/zheznanohana/nekodrop.git",
+  "language": "C#",
+  "license": "GPL-2.0",
+  "stars": 3475,
+  "forks": 234,
+  "openIssues": 27,
+  "score": 115,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-12T14:00:06Z",
+  "updatedAt": "2026-12-12T14:37:57Z",
+  "createdAt": "2026-11-17T00:12:03Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "airdrop",
+    "awdl",
+    "cpp20",
+    "csharp",
+    "iwlwifi",
+    "wifi",
+    "windows"
+  ],
   "platforms": [
     "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/AI45Lab/AgentDoG",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/zheznanohana/nekodrop",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/AI45Lab/AgentDoG#readme",
-  "detailPath": "data/details/ai45lab__agentdog.json",
+  "readmeUrl": "https://github.com/zheznanohana/nekodrop#readme",
+  "detailPath": "data/details/zheznanohana__nekodrop.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "AgentDoG：尚未归入主要类别的实用项目。",
+    "summary": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +73,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 GPL-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-11T15:20:10.769Z",
-    "sourceHash": "878b94270b8fbe95",
+    "generatedAt": "2026-12-12T14:55:22.083Z",
+    "sourceHash": "20e2bb2ae4058269",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "AgentDoG：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "AgentDoG 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "nekodrop：用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Wi。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "nekodrop 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -115,7 +123,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 GPL-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
