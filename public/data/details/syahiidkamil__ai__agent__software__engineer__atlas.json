@@ -1,65 +1,80 @@
 {
-  "rank": 1346,
-  "id": 900577388,
-  "name": "intentkit",
-  "fullName": "crestalnetwork/intentkit",
-  "owner": "crestalnetwork",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/156485526?v=4",
-  "url": "https://github.com/crestalnetwork/intentkit",
-  "homepage": "https://intentcat.com/docs",
-  "description": "IntentKit is an open-source, self-hosted cloud agent cluster that manages a collaborative team of AI agents for you.",
-  "summary": "intentkit：是一款开源、可自托管的云端智能体集群，专为管理协作型 AI 团队而设计。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1718,
+  "id": 1001910659,
+  "name": "AI-Agent-Software-Engineer-Atlas",
+  "fullName": "syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+  "owner": "syahiidkamil",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/93661408?v=4",
+  "url": "https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas",
+  "homepage": "https://www.npmjs.com/package/swe-atlas",
+  "description": "SWE-ATLAS turns Claude Code into a senior AI software engineer agent, and runs from the same files in OpenAI Codex and Google Antigravity. Minimum lovable product by default, a fast loop with tests in the background, multi-project memory, prototype-first planning, secrets kept out of chat, CI/CD-aware deploys. One command: npx swe-atlas new-project",
+  "summary": "AI-Agent-Software-Engineer-Atlas：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/crestalnetwork/intentkit.git",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 6510,
-  "forks": 721,
-  "openIssues": 102,
-  "score": 106.5,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-16T12:17:32Z",
-  "updatedAt": "2026-12-12T08:41:56Z",
-  "createdAt": "2024-12-09T04:32:22Z",
-  "sourceTopics": [],
+  "installCommand": "git clone https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas.git",
+  "language": "JavaScript",
+  "license": "",
+  "stars": 408,
+  "forks": 61,
+  "openIssues": 0,
+  "score": 96.9,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-13T08:11:42Z",
+  "updatedAt": "2026-12-13T08:06:55Z",
+  "createdAt": "2025-06-14T09:53:42Z",
+  "sourceTopics": [
+    "claude-code-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent-framework",
-    "agentic",
-    "ai",
+    "agent-skills",
+    "agents-md",
     "ai-agent",
-    "ai-agent-framework",
-    "blockchain",
-    "intents",
-    "python",
-    "web3"
+    "ai-coding-agent",
+    "ai-coding-assistant",
+    "ai-software-engineer",
+    "anthropic",
+    "antigravity",
+    "claude",
+    "claude-code",
+    "claude-code-agents",
+    "claude-code-skills",
+    "claude-code-template",
+    "claude-md",
+    "codex",
+    "codex-cli",
+    "coding-agent",
+    "slash-commands",
+    "spec-driven-development",
+    "subagents"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/crestalnetwork/intentkit",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/syahiidkamil/AI-Agent-Software-Engineer-Atlas",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/crestalnetwork/intentkit#readme",
-  "detailPath": "data/details/crestalnetwork__intentkit.json",
+  "readmeUrl": "https://github.com/syahiidkamil/AI-Agent-Software-Engineer-Atlas#readme",
+  "detailPath": "data/details/syahiidkamil__ai__agent__software__engineer__atlas.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "IntentKit 是一款开源、可自托管的云端智能体集群，专为管理协作型 AI 团队而设计",
+    "summary": "AI-Agent-Software-Engineer-Atlas 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -75,17 +90,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "9254aee22d0999bb",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "975801f2f1d8bd21",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "intentkit：是一款开源、可自托管的云端智能体集群，专为管理协作型 AI 团队而设计。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "intentkit 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "AI-Agent-Software-Engineer-Atlas：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
+    "whatItIs": "AI-Agent-Software-Engineer-Atlas 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -102,7 +117,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Antigravity 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -125,7 +140,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

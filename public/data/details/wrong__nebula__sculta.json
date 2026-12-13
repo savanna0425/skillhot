@@ -1,14 +1,14 @@
 {
-  "rank": 1443,
-  "id": 1400553453,
-  "name": "nuphos",
-  "fullName": "nuphos/nuphos",
-  "owner": "nuphos",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/335778169?v=4",
-  "url": "https://github.com/nuphos/nuphos",
-  "homepage": "https://nuphos.ai",
-  "description": "Open-source Grok Bot alternative for teams. Always-on bots that run on your Claude Code or Codex subscription, in chats your whole team can join.",
-  "summary": "nuphos：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "rank": 336,
+  "id": 1481116531,
+  "name": "sculta",
+  "fullName": "wrong-nebula/sculta",
+  "owner": "wrong-nebula",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/263823322?v=4",
+  "url": "https://github.com/wrong-nebula/sculta",
+  "homepage": "",
+  "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+  "summary": "sculta：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "中",
@@ -19,49 +19,49 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/nuphos/nuphos.git",
-  "language": "TypeScript",
-  "license": "NOASSERTION",
-  "stars": 994,
-  "forks": 104,
-  "openIssues": 199,
-  "score": 102,
+  "installCommand": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n| mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)",
+  "language": "Rust",
+  "license": "GPL-3.0",
+  "stars": 22171,
+  "forks": 1724,
+  "openIssues": 189,
+  "score": 134.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-12T14:53:33Z",
-  "updatedAt": "2026-12-12T07:37:24Z",
-  "createdAt": "2026-10-01T18:31:39Z",
+  "pushedAt": "2026-12-13T12:46:48Z",
+  "updatedAt": "2026-12-13T13:35:02Z",
+  "createdAt": "2026-12-02T18:09:07Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-workspace",
+    "3d",
+    "3mf",
     "ai-agents",
-    "claude-code",
-    "codex",
-    "grok-bot",
-    "grok-bot-alternative",
-    "multiplayer",
-    "open-source",
-    "personal-agent",
-    "self-hosted"
+    "cad",
+    "gltf",
+    "mcp",
+    "rust",
+    "step"
   ],
   "platforms": [
     "Claude",
-    "Codex"
+    "Codex",
+    "Cursor",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/nuphos/nuphos",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/wrong-nebula/sculta",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/nuphos/nuphos#readme",
-  "detailPath": "data/details/nuphos__nuphos.json",
+  "readmeUrl": "https://github.com/wrong-nebula/sculta#readme",
+  "detailPath": "data/details/wrong__nebula__sculta.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "nuphos 是用于运行、管理或编排 AI Agent 的开源工具。",
+    "summary": "sculta 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -77,17 +77,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
+      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "e879102d51cc4ee7",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "209b01ce01ab19fe",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "nuphos：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "nuphos 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "sculta：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "sculta 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -104,7 +104,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -127,7 +127,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
+      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

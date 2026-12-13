@@ -1,74 +1,81 @@
 {
-  "rank": 1114,
-  "id": 1351289337,
-  "name": "blender-plugin",
-  "fullName": "scenario-labs/blender-plugin",
-  "owner": "scenario-labs",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/71755875?v=4",
-  "url": "https://github.com/scenario-labs/blender-plugin",
-  "homepage": "https://blender.scenario.com/",
-  "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
-  "summary": "blender-plugin：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2308,
+  "id": 1453434011,
+  "name": "dy-diagnosis",
+  "fullName": "guaikei/dy-diagnosis",
+  "owner": "guaikei",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/352780297?v=4",
+  "url": "https://github.com/guaikei/dy-diagnosis",
+  "homepage": "https://www.guaikei.com",
+  "description": "抖音账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为账号诊断提供结构化 JSON (Douyin account diagnosis data: author posts, post metrics, comments, benchmark accounts, plus user/KOL search and lead sourcing)",
+  "summary": "dy-diagnosis：抖音账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为账号诊断提供结构化 JSON (Douyin account diagnosis data: author。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "中",
-  "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "内容生产",
     "视觉创作",
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/scenario-labs/blender-plugin.git",
-  "language": "Python",
-  "license": "GPL-3.0",
-  "stars": 1996,
-  "forks": 209,
-  "openIssues": 59,
-  "score": 109.3,
+  "installCommand": "git clone https://github.com/guaikei/dy-diagnosis.git",
+  "language": "JavaScript",
+  "license": "",
+  "stars": 1,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 63,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-11T19:06:59Z",
-  "updatedAt": "2026-12-12T12:22:19Z",
-  "createdAt": "2026-08-30T10:06:41Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-09T13:24:39Z",
+  "updatedAt": "2026-11-29T13:19:28Z",
+  "createdAt": "2026-11-11T02:33:04Z",
+  "sourceTopics": [
+    "qoder-skill",
+    "trae-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "3d-models",
-    "agentic-ai",
-    "ai-agents",
-    "ai-art",
-    "blender",
-    "blender-addon",
-    "blender-extension",
-    "game-assets",
-    "generative-ai",
-    "image-generation",
-    "mcp",
-    "mcp-server",
-    "pbr",
-    "python",
-    "text-to-3d",
-    "text-to-image",
-    "text-to-video",
-    "textures"
+    "account",
+    "agent-skills",
+    "ai-skills",
+    "analytics",
+    "claude-code-skills",
+    "claude-skills",
+    "codex-skills",
+    "cursor-skills",
+    "diagnosis",
+    "douyin",
+    "openclaw-skill",
+    "openclaw-skills",
+    "qoder-skill",
+    "search",
+    "trae-skill",
+    "trae-work-skill",
+    "video",
+    "workbuddy-skill",
+    "workbuddy-skills"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/scenario-labs/blender-plugin",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/guaikei/dy-diagnosis",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/scenario-labs/blender-plugin#readme",
-  "detailPath": "data/details/scenario__labs__blender__plugin.json",
+  "readmeUrl": "https://github.com/guaikei/dy-diagnosis#readme",
+  "detailPath": "data/details/guaikei__dy__diagnosis.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "blender-plugin：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "抖音账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为账号诊断提供结构化 JSON (Douyin account diagnosis data: author ",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -84,17 +91,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "c3f8e46b9bb02b8a",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "a2024c2b2d9afff7",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "blender-plugin：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "blender-plugin 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "dy-diagnosis：抖音账号诊断数据：博主作品 / 作品表现 / 评论反馈 / 对标账号，公开数据只读，另支持用户与达人搜索、公域获客与竞品截流线索，为账号诊断提供结构化 JSON (Douyin account diagnosis data: author。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "dy-diagnosis 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -111,7 +118,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -134,7 +141,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

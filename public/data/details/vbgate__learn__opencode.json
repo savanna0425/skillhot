@@ -1,17 +1,17 @@
 {
-  "rank": 695,
-  "id": 1399080579,
-  "name": "sno-station-skills",
-  "fullName": "sno-ai/sno-station-skills",
-  "owner": "sno-ai",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/12761190?v=4",
-  "url": "https://github.com/sno-ai/sno-station-skills",
-  "homepage": "https://sno.ai",
-  "description": "Sno: Smart agents. Senior habits. Better every day. Open-source skills that make Claude Code, Codex, Cursor and Hermes Agent work like a team that has shipped before: review by a different agent, a handover before a usage limit stops the work, \"done\" proven by a real run, and a nightly loop that learns from your own sessions.",
-  "summary": "sno-station-skills：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1249,
+  "id": 1129612380,
+  "name": "learn-opencode",
+  "fullName": "vbgate/learn-opencode",
+  "owner": "vbgate",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/251357112?v=4",
+  "url": "https://github.com/vbgate/learn-opencode",
+  "homepage": "https://learnopencode.com/",
+  "description": "OpenCode 中文实战课源码与内容仓库：一课一页，覆盖入门到实战工作流。",
+  "summary": "learn-opencode：OpenCode 中文实战课源码与内容仓库：一课一页，覆盖入门到实战工作流。适合在 OpenCode 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
   "scenarios": [
     "模型与客户端管理",
@@ -19,68 +19,43 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/sno-ai/sno-station-skills.git",
+  "installCommand": "git clone https://github.com/vbgate/learn-opencode.git",
   "language": "Shell",
-  "license": "Apache-2.0",
-  "stars": 879,
-  "forks": 638,
-  "openIssues": 12,
-  "score": 120.8,
+  "license": "NOASSERTION",
+  "stars": 1775,
+  "forks": 223,
+  "openIssues": 3,
+  "score": 108,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-12T01:25:57Z",
-  "updatedAt": "2026-12-11T16:17:38Z",
-  "createdAt": "2026-10-01T04:18:51Z",
-  "sourceTopics": [
-    "claude-code-skills",
-    "codex-skills",
-    "skill-md"
-  ],
+  "pushedAt": "2026-12-13T13:10:01Z",
+  "updatedAt": "2026-12-13T03:06:46Z",
+  "createdAt": "2026-01-07T10:34:02Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-skills",
-    "agentic-coding",
-    "ai-code-review",
-    "ai-coding-agent",
-    "ai-coding-assistant",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-code-skills",
-    "code-review",
-    "codex",
-    "codex-cli",
-    "codex-plugin",
-    "codex-skills",
-    "coding-assistant",
-    "llm-agents",
-    "multi-agent-system",
-    "openai-codex",
-    "rate-limit",
-    "self-learning",
-    "skill-md"
+    "opencode",
+    "opencode-ai",
+    "opencode-cluster",
+    "opencode-plugin",
+    "opencode-plugins"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor",
-    "OpenClaw",
-    "OpenCode",
-    "Antigravity"
+    "OpenCode"
   ],
-  "skillCount": 39,
+  "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/sno-ai/sno-station-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/vbgate/learn-opencode",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/sno-ai/sno-station-skills#readme",
-  "detailPath": "data/details/sno__ai__sno__station__skills.json",
+  "readmeUrl": "https://github.com/vbgate/learn-opencode#readme",
+  "detailPath": "data/details/vbgate__learn__opencode.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "sno-station-skills 是用于运行、管理或编排 AI Agent 的开源工具。",
+    "summary": "OpenCode 中文实战课源码与内容仓库：一课一页，覆盖入门到实战工作流。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -96,17 +71,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "f3439024dd32b8a4",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "bc0ebba09dc2b397",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "sno-station-skills：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "sno-station-skills 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "learn-opencode：OpenCode 中文实战课源码与内容仓库：一课一页，覆盖入门到实战工作流。适合在 OpenCode 相关工作流里先做选型判断。",
+    "whatItIs": "learn-opencode 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -123,7 +98,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 OpenCode 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -133,7 +108,7 @@
       "通常通过桌面端、CLI、Web 服务、MCP 或配置文件连接模型和工具。",
       "用户配置模型服务、权限和项目后，在平台里发起任务。",
       "稳定性取决于模型服务、插件生态和本地/云端配置。",
-      "仓库信息显示它包含 39+ 项能力或技能线索，适合先按目录筛选。"
+      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
       "先确认它支持你常用的模型和 Agent 客户端。",
@@ -146,7 +121,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

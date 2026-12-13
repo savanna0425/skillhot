@@ -1,14 +1,14 @@
 {
-  "rank": 901,
-  "id": 626812122,
-  "name": "MakerSkillTree",
-  "fullName": "sjpiper145/MakerSkillTree",
-  "owner": "sjpiper145",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/7828884?v=4",
-  "url": "https://github.com/sjpiper145/MakerSkillTree",
+  "rank": 1662,
+  "id": 1449581967,
+  "name": "dsh-purge-safe",
+  "fullName": "CallMeGuLab/dsh-purge-safe",
+  "owner": "CallMeGuLab",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/319308597?v=4",
+  "url": "https://github.com/CallMeGuLab/dsh-purge-safe",
   "homepage": "",
-  "description": "A repository of Maker Skill Trees and templates to make your own.  ",
-  "summary": "MakerSkillTree：Maker 技能树与模板的开源仓库，可为您构建个性化技能树。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "正版dsh-purge  DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐",
+  "summary": "dsh-purge-safe：正版dsh-purge DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per m。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,47 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/sjpiper145/MakerSkillTree.git",
-  "language": "Jinja",
-  "license": "",
-  "stars": 3455,
-  "forks": 177,
-  "openIssues": 6,
-  "score": 116,
+  "installCommand": "git clone https://github.com/CallMeGuLab/dsh-purge-safe.git",
+  "language": "JavaScript",
+  "license": "Apache-2.0",
+  "stars": 1595,
+  "forks": 641,
+  "openIssues": 5,
+  "score": 99.9,
   "activity": "本月活跃",
-  "pushedAt": "2026-11-29T04:54:10Z",
-  "updatedAt": "2026-12-06T21:53:49Z",
-  "createdAt": "2023-04-12T07:58:43Z",
+  "pushedAt": "2026-12-01T09:02:27Z",
+  "updatedAt": "2026-12-13T10:55:11Z",
+  "createdAt": "2026-11-07T17:26:53Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh-plugin",
+    "dsh-purge",
+    "harness-jailbreak",
+    "jailbreak",
+    "llm-jailbreak",
+    "prompt-injection",
+    "red-team"
+  ],
   "platforms": [
     "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/sjpiper145/MakerSkillTree",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/CallMeGuLab/dsh-purge-safe",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/sjpiper145/MakerSkillTree#readme",
-  "detailPath": "data/details/sjpiper145__makerskilltree.json",
+  "readmeUrl": "https://github.com/CallMeGuLab/dsh-purge-safe#readme",
+  "detailPath": "data/details/callmegulab__dsh__purge__safe.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "Maker 技能树与模板的开源仓库，可为您构建个性化技能树",
+    "summary": "正版dsh-purge DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per m",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +75,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "adcf3626c5e3ece2",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "3f982ca6c00cef0b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "MakerSkillTree：Maker 技能树与模板的开源仓库，可为您构建个性化技能树。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "MakerSkillTree 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "dsh-purge-safe：正版dsh-purge DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per m。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "dsh-purge-safe 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -115,7 +125,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

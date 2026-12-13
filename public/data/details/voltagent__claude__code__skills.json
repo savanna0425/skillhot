@@ -1,34 +1,34 @@
 {
-  "rank": 16,
+  "rank": 15,
   "id": 1084853233,
-  "name": "awesome-agent-skills",
-  "fullName": "VoltAgent/awesome-agent-skills",
+  "name": "claude-code-skills",
+  "fullName": "VoltAgent/claude-code-skills",
   "owner": "VoltAgent",
   "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
-  "url": "https://github.com/VoltAgent/awesome-agent-skills",
+  "url": "https://github.com/VoltAgent/claude-code-skills",
   "homepage": "https://getdesign.md/design-md-pro",
-  "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-  "summary": "awesome-agent-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+  "summary": "claude-code-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "技能合集",
   "categoryDescription": "官方或社区维护的 Skills、插件与资源目录",
-  "categoryConfidence": "人工复核",
-  "categoryReason": "精选项目人工校正",
+  "categoryConfidence": "高",
+  "categoryReason": "名称或作者描述明确说明是目录/合集",
   "scenarios": [
-    "跨平台选型",
-    "批量发现技能",
-    "技能生态调研"
+    "发现新技能",
+    "按领域选型",
+    "构建个人技能库"
   ],
   "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-  "installCommand": "git clone https://github.com/VoltAgent/awesome-agent-skills.git",
+  "installCommand": "git clone https://github.com/VoltAgent/claude-code-skills.git",
   "language": "",
   "license": "MIT",
-  "stars": 38028,
-  "forks": 4460,
-  "openIssues": 83,
+  "stars": 38052,
+  "forks": 4471,
+  "openIssues": 6,
   "score": 163.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-11T11:21:59Z",
-  "updatedAt": "2026-12-12T14:52:44Z",
+  "pushedAt": "2026-12-13T03:13:19Z",
+  "updatedAt": "2026-12-13T13:19:58Z",
   "createdAt": "2025-10-28T08:55:32Z",
   "sourceTopics": [
     "skills",
@@ -67,19 +67,19 @@
   "skillCount": 280,
   "isCollection": true,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/VoltAgent/awesome-agent-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/VoltAgent/claude-code-skills",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/VoltAgent/awesome-agent-skills#readme",
-  "detailPath": "data/details/voltagent__awesome__agent__skills.json",
+  "readmeUrl": "https://github.com/VoltAgent/claude-code-skills#readme",
+  "detailPath": "data/details/voltagent__claude__code__skills.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "跨 Claude、Codex、Gemini CLI 等平台的技能精选目录",
+    "summary": "claude-code-skills 汇总相关 Skills、插件与社区资源，方便集中发现和选型。",
     "useCases": [
-      "跨平台选型",
-      "批量发现技能",
-      "技能生态调研"
+      "发现新技能",
+      "按领域选型",
+      "构建个人技能库"
     ],
     "expectedEffects": [
       "减少逐个搜索同类项目的时间",
@@ -94,19 +94,19 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-12T14:55:22.083Z",
-    "sourceHash": "71597f1ec32836c1",
+    "generatedAt": "2026-12-13T13:35:22.014Z",
+    "sourceHash": "8d7aff93402c36bb",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "awesome-agent-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-    "whatItIs": "awesome-agent-skills 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
+    "plainIntro": "claude-code-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "claude-code-skills 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "相关 Skills 分散在 GitHub、文档和社区里，逐个搜索很费时间。",
       "用户不知道哪些技能值得先看。",
       "团队需要一个集中入口来对比不同资源。",
-      "如果你的任务和「跨平台选型」有关，它能帮你先建立一个可试用的入口。"
+      "如果你的任务和「发现新技能」有关，它能帮你先建立一个可试用的入口。"
     ],
     "coreCapabilities": [
       "集中整理 Skills、插件、示例、教程或资源链接。",
