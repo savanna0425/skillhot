@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/189527454?v=4",
   "url": "https://github.com/langbot-app/LangBot",
   "homepage": "https://space.langbot.app/cloud",
-  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-  "summary": "LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "summary": "LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / T。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/langbot-app/LangBot.git",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 24306,
-  "forks": 2536,
-  "openIssues": 82,
-  "score": 135.3,
+  "stars": 24666,
+  "forks": 2563,
+  "openIssues": 96,
+  "score": 135.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T13:33:21Z",
-  "updatedAt": "2026-12-13T13:32:28Z",
+  "pushedAt": "2026-12-14T14:07:20Z",
+  "updatedAt": "2026-12-14T14:19:16Z",
   "createdAt": "2022-12-07T08:48:02Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -74,7 +74,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram",
+    "summary": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / T",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -93,13 +93,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-13T13:35:22.014Z",
-    "sourceHash": "35bd03a99064ec80",
+    "generatedAt": "2026-12-14T14:25:06.237Z",
+    "sourceHash": "fda31d722eb5b029",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "LangBot：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / T。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
     "whatItIs": "LangBot 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",

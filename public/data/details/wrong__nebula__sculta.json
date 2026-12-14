@@ -1,5 +1,5 @@
 {
-  "rank": 336,
+  "rank": 305,
   "id": 1481116531,
   "name": "sculta",
   "fullName": "wrong-nebula/sculta",
@@ -22,16 +22,17 @@
   "installCommand": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n| mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)",
   "language": "Rust",
   "license": "GPL-3.0",
-  "stars": 22171,
-  "forks": 1724,
-  "openIssues": 189,
-  "score": 134.3,
+  "stars": 25457,
+  "forks": 1978,
+  "openIssues": 250,
+  "score": 135.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T12:46:48Z",
-  "updatedAt": "2026-12-13T13:35:02Z",
+  "pushedAt": "2026-12-14T09:00:39Z",
+  "updatedAt": "2026-12-14T14:22:42Z",
   "createdAt": "2026-12-02T18:09:07Z",
   "sourceTopics": [],
   "discoveredBy": [
+    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
@@ -59,7 +60,7 @@
   "readmeUrl": "https://github.com/wrong-nebula/sculta#readme",
   "detailPath": "data/details/wrong__nebula__sculta.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "sculta 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
@@ -80,8 +81,8 @@
       "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-13T13:35:22.014Z",
-    "sourceHash": "209b01ce01ab19fe",
+    "generatedAt": "2026-12-14T14:25:06.237Z",
+    "sourceHash": "b48d4884cefed48c",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

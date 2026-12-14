@@ -19,16 +19,16 @@
     "商业决策"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "> **Why `git clone` instead of `irm | iex`?** Claude Code's own security guardrails flag `irm ... | iex` as a supply chain risk: downloading and executing remote code without verification. The `git clone` approach lets you inspect `claude-seo\\install.ps1` before running it.\n</details>\n> **Free, and complete on its own.** Claude SEO is MIT licensed. Everythin",
+  "installCommand": "git clone --depth 1 https://github.com/AgriciDaniel/claude-seo.git\nbash claude-seo/install.sh",
   "language": "Python",
   "license": "MIT",
-  "stars": 35663,
-  "forks": 4585,
-  "openIssues": 67,
+  "stars": 35789,
+  "forks": 4610,
+  "openIssues": 53,
   "score": 151.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T13:31:15Z",
-  "updatedAt": "2026-12-13T13:20:53Z",
+  "pushedAt": "2026-12-13T14:50:57Z",
+  "updatedAt": "2026-12-14T14:08:20Z",
   "createdAt": "2026-02-07T08:17:38Z",
   "sourceTopics": [
     "claude-code-skill"
@@ -50,7 +50,7 @@
     "Claude",
     "Gemini CLI"
   ],
-  "skillCount": 29,
+  "skillCount": 30,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/AgriciDaniel/claude-seo",
@@ -80,8 +80,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-13T13:35:22.014Z",
-    "sourceHash": "eafaeaea6f45f12c",
+    "generatedAt": "2026-12-14T14:25:06.237Z",
+    "sourceHash": "4e915a5850c30158",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -114,7 +114,7 @@
       "通常通过模板、研究流程、脚本或 Skill 辅助产出业务材料。",
       "用户输入目标、背景和约束后，Agent 按流程生成分析或方案。",
       "最终决策仍需要结合真实数据和业务经验。",
-      "仓库信息显示它包含 29+ 项能力或技能线索，适合先按目录筛选。"
+      "仓库信息显示它包含 30+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先用一个具体业务问题试跑。",

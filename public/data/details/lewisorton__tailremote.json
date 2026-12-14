@@ -1,14 +1,14 @@
 {
-  "rank": 729,
-  "id": 1373084533,
-  "name": "youtube-agent-skill",
-  "fullName": "Jakeschincariol/youtube-agent-skill",
-  "owner": "Jakeschincariol",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/196724947?v=4",
-  "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
-  "homepage": "",
-  "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-  "summary": "youtube-agent-skill：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 890,
+  "id": 1480643791,
+  "name": "tailremote",
+  "fullName": "LewisOrton/tailremote",
+  "owner": "LewisOrton",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9100561?v=4",
+  "url": "https://github.com/LewisOrton/tailremote",
+  "homepage": "https://tailremote.com",
+  "description": "0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.",
+  "summary": "tailremote：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,51 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Jakeschincariol/youtube-agent-skill.git\ncp -r youtube-agent-skill/skills/yt-* ~/.claude/skills/",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 9843,
-  "forks": 2627,
-  "openIssues": 167,
-  "score": 118.8,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-16T13:32:08Z",
-  "updatedAt": "2026-12-13T13:29:39Z",
-  "createdAt": "2026-09-16T13:32:05Z",
+  "installCommand": "git clone https://github.com/LewisOrton/tailremote.git",
+  "language": "C",
+  "license": "AGPL-3.0",
+  "stars": 3893,
+  "forks": 300,
+  "openIssues": 31,
+  "score": 116.2,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-14T06:55:56Z",
+  "updatedAt": "2026-12-14T14:21:34Z",
+  "createdAt": "2026-12-02T11:33:28Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "hevc",
+    "hyprland",
+    "linux",
+    "low-latency",
+    "macos",
+    "omarchy",
+    "remote-desktop",
+    "screen-sharing",
+    "self-hosted",
+    "tailscale",
+    "virtual-display",
+    "webrtc",
+    "windows"
+  ],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Jakeschincariol/youtube-agent-skill",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/LewisOrton/tailremote",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Jakeschincariol/youtube-agent-skill#readme",
-  "detailPath": "data/details/jakeschincariol__youtube__agent__skill.json",
+  "readmeUrl": "https://github.com/LewisOrton/tailremote#readme",
+  "detailPath": "data/details/lewisorton__tailremote.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "youtube-agent-skill：尚未归入主要类别的实用项目。",
+    "summary": "tailremote：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +79,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-13T13:35:22.014Z",
-    "sourceHash": "eec438d947fbaf9a",
+    "generatedAt": "2026-12-14T14:25:06.237Z",
+    "sourceHash": "3a53d0679de8dfe5",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "youtube-agent-skill：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "youtube-agent-skill 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "tailremote：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "tailremote 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +106,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +129,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

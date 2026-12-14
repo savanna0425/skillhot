@@ -1,17 +1,17 @@
 {
-  "rank": 114,
-  "id": 1321408165,
-  "name": "stickman-video-director",
-  "fullName": "kaomei/stickman-video-director",
-  "owner": "kaomei",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/307886151?v=4",
-  "url": "https://github.com/kaomei/stickman-video-director",
-  "homepage": "https://telegram.me/stickmanskill",
-  "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-  "summary": "stickman-video-director：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "rank": 1638,
+  "id": 1291242597,
+  "name": "FableCut",
+  "fullName": "ronak-create/FableCut",
+  "owner": "ronak-create",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/84374383?v=4",
+  "url": "https://github.com/ronak-create/FableCut",
+  "homepage": "fablecut.space",
+  "description": "Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI",
+  "summary": "FableCut：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
   "scenarios": [
     "内容生产",
@@ -19,63 +19,50 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/kaomei/stickman-video-director.git",
-  "language": "Python",
+  "installCommand": "git clone https://github.com/ronak-create/FableCut.git",
+  "language": "JavaScript",
   "license": "MIT",
-  "stars": 11529,
-  "forks": 1918,
-  "openIssues": 0,
-  "score": 147.5,
+  "stars": 853,
+  "forks": 121,
+  "openIssues": 6,
+  "score": 100.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T13:29:18Z",
-  "updatedAt": "2026-12-13T13:31:48Z",
-  "createdAt": "2026-08-03T07:44:33Z",
-  "sourceTopics": [
-    "agent-skills",
-    "claude-skills",
-    "codex-skill"
-  ],
+  "pushedAt": "2026-12-12T10:31:39Z",
+  "updatedAt": "2026-12-14T05:15:23Z",
+  "createdAt": "2026-07-06T16:18:57Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-skills",
-    "ai-animation-generator",
-    "ai-video-production",
-    "animation",
-    "claude-code",
-    "claude-skills",
-    "codex-skill",
-    "content-creation",
-    "creator-tools",
-    "explainer-video",
-    "faceless-youtube",
-    "generative-ai",
-    "stick-figure",
-    "stickman",
-    "storytelling",
-    "text-to-video",
-    "tiktok",
-    "video-generation",
-    "youtube-automation",
-    "youtube-shorts"
+    "ai-agent",
+    "canvas",
+    "claude",
+    "ffmpeg",
+    "javascript",
+    "llm",
+    "mcp",
+    "nle",
+    "reels",
+    "video-editing",
+    "video-editor",
+    "zero-dependency"
   ],
   "platforms": [
-    "Claude",
-    "Codex"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/kaomei/stickman-video-director",
-    "videoUrl": "https://www.youtube.com/watch?v=lJKeIzPzrWE"
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/ronak-create/FableCut",
+    "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/kaomei/stickman-video-director#readme",
-  "detailPath": "data/details/kaomei__stickman__video__director.json",
+  "readmeUrl": "https://github.com/ronak-create/FableCut#readme",
+  "detailPath": "data/details/ronak__create__fablecut.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "stickman-video-director：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "FableCut：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -94,14 +81,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-13T13:35:22.014Z",
-    "sourceHash": "2dd99aecb9356eba",
+    "generatedAt": "2026-12-14T14:25:06.237Z",
+    "sourceHash": "cdffc557158bc38c",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "stickman-video-director：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "stickman-video-director 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "FableCut：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "FableCut 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -118,7 +105,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude、Codex 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
