@@ -1,5 +1,5 @@
 {
-  "rank": 88,
+  "rank": 87,
   "id": 1134543109,
   "name": "skills",
   "fullName": "vercel-labs/skills",
@@ -19,16 +19,16 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npx skills add vercel-labs/agent-skills",
+  "installCommand": "npx skills add vercel-labs/agent-skills\nnpx skills add vercel-labs/agent-skills --skill web-design-guidelines -a claude-code\nnpx skills find",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 43648,
-  "forks": 3912,
-  "openIssues": 822,
+  "stars": 43802,
+  "forks": 3934,
+  "openIssues": 828,
   "score": 149.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-14T05:31:53Z",
-  "updatedAt": "2026-12-14T14:15:21Z",
+  "pushedAt": "2026-12-15T10:31:32Z",
+  "updatedAt": "2026-12-15T19:35:50Z",
   "createdAt": "2026-01-14T21:31:18Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -72,8 +72,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-14T14:25:06.237Z",
-    "sourceHash": "970a96c9af6866ce",
+    "generatedAt": "2026-12-15T19:39:37.763Z",
+    "sourceHash": "216ee4e9bbbddb30",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

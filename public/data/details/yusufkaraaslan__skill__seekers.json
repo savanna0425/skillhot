@@ -19,16 +19,16 @@
     "技能生成"
   ],
   "howToUse": "按 README 安装工具或 CLI，使用其命令创建、验证、安装或管理 Skills。",
-  "installCommand": "pip install skill-seekers\nskill-seekers create https://docs.djangoproject.com/\nskill-seekers detect https://docs.djangoproject.com/ --json",
+  "installCommand": "python -m pip install \"skill-seekers[ui]\"\nskill-seekers ui",
   "language": "Python",
   "license": "MIT",
-  "stars": 15506,
+  "stars": 15508,
   "forks": 1604,
   "openIssues": 67,
   "score": 142.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-07T16:05:33Z",
-  "updatedAt": "2026-12-14T11:40:47Z",
+  "pushedAt": "2026-12-15T18:29:11Z",
+  "updatedAt": "2026-12-15T17:25:10Z",
   "createdAt": "2025-10-17T14:43:48Z",
   "sourceTopics": [
     "claude-skills"
@@ -69,7 +69,7 @@
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/yusufkaraaslan/Skill_Seekers",
-    "videoUrl": "https://www.youtube.com/watch?v=..."
+    "videoUrl": ""
   },
   "readmeUrl": "https://github.com/yusufkaraaslan/Skill_Seekers#readme",
   "detailPath": "data/details/yusufkaraaslan__skill__seekers.json",
@@ -95,8 +95,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-14T14:25:06.237Z",
-    "sourceHash": "d4e2b54af936d410",
+    "generatedAt": "2026-12-15T19:39:37.763Z",
+    "sourceHash": "44bfcf4a2d8a2c87",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
