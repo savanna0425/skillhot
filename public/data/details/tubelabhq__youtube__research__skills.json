@@ -1,5 +1,5 @@
 {
-  "rank": 1182,
+  "rank": 764,
   "id": 1446179806,
   "name": "youtube-research-skills",
   "fullName": "TubeLabHQ/youtube-research-skills",
@@ -19,20 +19,22 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/TubeLabHQ/youtube-research-skills.git",
+  "installCommand": "npx skills add TubeLabHQ/youtube-research-skills",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 883,
-  "forks": 129,
+  "stars": 1497,
+  "forks": 184,
   "openIssues": 0,
-  "score": 108.8,
+  "score": 118.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-15T17:03:27Z",
-  "updatedAt": "2026-12-15T19:37:52Z",
+  "pushedAt": "2026-12-16T01:34:40Z",
+  "updatedAt": "2026-12-16T11:33:21Z",
   "createdAt": "2026-11-04T20:44:33Z",
-  "sourceTopics": [],
+  "sourceTopics": [
+    "codex-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
     "agent-skills",
@@ -53,7 +55,9 @@
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor"
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -64,7 +68,7 @@
   "readmeUrl": "https://github.com/TubeLabHQ/youtube-research-skills#readme",
   "detailPath": "data/details/tubelabhq__youtube__research__skills.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "youtube-research-skills：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
@@ -85,8 +89,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "5a9b7c6326b0fc71",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "2121655f760a2960",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

@@ -1,14 +1,14 @@
 {
-  "rank": 2336,
-  "id": 1457867350,
-  "name": "spreadsheet-realign-clean-verify",
-  "fullName": "esgindy/spreadsheet-realign-clean-verify",
-  "owner": "esgindy",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/25334477?v=4",
-  "url": "https://github.com/esgindy/spreadsheet-realign-clean-verify",
-  "homepage": "",
-  "description": "Cross-platform AI Agent Skill for cleaning, semantically realigning, strictly TRIMming, deduplicating, and 100% source-verifying messy & large-scale Excel/CSV spreadsheets (50k-1M+ rows) with interactive setup, _needs_review.csv quarantine, Arabic/English bilingual intelligence, and UTF-8 BOM exports.",
-  "summary": "spreadsheet-realign-clean-verify：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
+  "rank": 503,
+  "id": 1249703818,
+  "name": "mailflare",
+  "fullName": "coworkinc/mailflare",
+  "owner": "coworkinc",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/363103758?v=4",
+  "url": "https://github.com/coworkinc/mailflare",
+  "homepage": "https://cowork.inc",
+  "description": "Email and Workspace, open-source for Professionals and Teams",
+  "summary": "mailflare：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
   "categoryConfidence": "中",
@@ -19,57 +19,45 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/esgindy/spreadsheet-realign-clean-verify.git",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 2,
-  "forks": 1,
-  "openIssues": 0,
-  "score": 60.9,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-14T22:08:42Z",
-  "updatedAt": "2026-11-21T13:55:09Z",
-  "createdAt": "2026-11-14T15:05:15Z",
-  "sourceTopics": [
-    "ai-agent-skills"
-  ],
+  "installCommand": "npx skills add coworkinc/skills",
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "stars": 9210,
+  "forks": 1723,
+  "openIssues": 90,
+  "score": 125.2,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-16T08:50:17Z",
+  "updatedAt": "2026-12-16T11:35:39Z",
+  "createdAt": "2026-05-26T01:06:12Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai-agent-skills",
-    "antigravity",
-    "arabic-nlp",
-    "claude",
-    "claude-code",
-    "codex",
-    "csv",
-    "data-cleaning",
-    "data-verification",
-    "etl",
-    "excel",
-    "google-antigravity",
-    "grok-bot",
-    "openpyxl",
-    "python"
+    "cloudflare",
+    "cloudflare-workers",
+    "email",
+    "mailflare",
+    "open-source"
   ],
   "platforms": [
     "Claude",
     "Codex",
-    "Antigravity"
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/esgindy/spreadsheet-realign-clean-verify",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/coworkinc/mailflare",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/esgindy/spreadsheet-realign-clean-verify#readme",
-  "detailPath": "data/details/esgindy__spreadsheet__realign__clean__verify.json",
+  "readmeUrl": "https://github.com/coworkinc/mailflare#readme",
+  "detailPath": "data/details/coworkinc__mailflare.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "spreadsheet-realign-clean-verify：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "mailflare：文档、表格、邮件、日历、笔记与个人生产力。",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -85,17 +73,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "c7bd33fd28623804",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "13c9c76d69fe8b5e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "spreadsheet-realign-clean-verify：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
-    "whatItIs": "spreadsheet-realign-clean-verify 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "mailflare：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "mailflare 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -112,7 +100,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Claude、Codex、Antigravity 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -135,7 +123,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

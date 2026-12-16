@@ -1,5 +1,5 @@
 {
-  "rank": 1253,
+  "rank": 1255,
   "id": 1190390511,
   "name": "agentrq",
   "fullName": "agentrq/agentrq",
@@ -8,7 +8,7 @@
   "url": "https://github.com/agentrq/agentrq",
   "homepage": "https://agentrq.com",
   "description": "AgentRQ: Self-learning task manager and orchestrator for AI Agents. Self-hosted! Control your own agents from wherever you want Mobile, Web, Desktop. Designed to work well with your own Claude subscriptions and any harness with ACP support.",
-  "summary": "agentrq：支持资料研究、知识检索或学习任务。适合在 Claude、Gemini CLI、OpenCode 相关工作流里先做选型判断。",
+  "summary": "agentrq：支持资料研究、知识检索或学习任务。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "中",
@@ -24,11 +24,11 @@
   "license": "AGPL-3.0",
   "stars": 1213,
   "forks": 87,
-  "openIssues": 4,
+  "openIssues": 3,
   "score": 108.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-15T19:12:17Z",
-  "updatedAt": "2026-12-15T09:51:38Z",
+  "pushedAt": "2026-12-16T08:51:20Z",
+  "updatedAt": "2026-12-16T02:06:12Z",
   "createdAt": "2026-03-24T08:35:45Z",
   "sourceTopics": [
     "mcp-skills"
@@ -40,8 +40,8 @@
     "a2ui",
     "acp-client",
     "acp-gateway",
-    "agentic-ai",
     "agentic-workflow",
+    "agentrq",
     "agents",
     "ai-memory",
     "claude-code",
@@ -53,15 +53,14 @@
     "mcp-server",
     "mcp-skills",
     "mesher-remote-connector",
-    "opencode",
+    "project-management",
     "task",
     "task-manager",
     "task-scheduler"
   ],
   "platforms": [
     "Claude",
-    "Gemini CLI",
-    "OpenCode"
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -93,13 +92,13 @@
       "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "9c0af97e54b0c9f7",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "3231185f888f021c",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agentrq：支持资料研究、知识检索或学习任务。适合在 Claude、Gemini CLI、OpenCode 相关工作流里先做选型判断。",
+    "plainIntro": "agentrq：支持资料研究、知识检索或学习任务。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "agentrq 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
@@ -117,7 +116,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Claude、Gemini CLI、OpenCode 等 Agent 工具链的人。"
+      "正在使用 Claude、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",

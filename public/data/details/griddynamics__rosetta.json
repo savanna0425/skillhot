@@ -1,17 +1,17 @@
 {
-  "rank": 739,
-  "id": 1335211378,
-  "name": "dsh-infinite-gen-5",
-  "fullName": "Minglink/dsh-infinite-gen-5",
-  "owner": "Minglink",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/108618469?v=4",
-  "url": "https://github.com/Minglink/dsh-infinite-gen-5",
-  "homepage": "https://deepseek.stream/plugins/dsh-infinite-gen-5",
-  "description": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Codex (Ghidra + x64dbg + Unicorn + Built-in xdec + Auto-Unpacker)",
-  "summary": "dsh-infinite-gen-5：无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Code。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1237,
+  "id": 1154446066,
+  "name": "rosetta",
+  "fullName": "griddynamics/rosetta",
+  "owner": "griddynamics",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/54911?v=4",
+  "url": "https://github.com/griddynamics/rosetta",
+  "homepage": "https://griddynamics.github.io/rosetta/",
+  "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
+  "summary": "rosetta：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -19,59 +19,64 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Minglink/dsh-infinite-gen-5.git",
-  "language": "JavaScript",
-  "license": "NOASSERTION",
-  "stars": 4999,
-  "forks": 746,
-  "openIssues": 36,
-  "score": 118.8,
+  "installCommand": "git clone https://github.com/griddynamics/rosetta.git",
+  "language": "TypeScript",
+  "license": "Apache-2.0",
+  "stars": 385,
+  "forks": 91,
+  "openIssues": 89,
+  "score": 108.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-15T18:22:43Z",
-  "updatedAt": "2026-12-15T19:33:54Z",
-  "createdAt": "2026-08-15T15:47:15Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-16T10:06:53Z",
+  "updatedAt": "2026-12-16T10:05:52Z",
+  "createdAt": "2026-02-10T11:54:41Z",
+  "sourceTopics": [
+    "claude-code-skill",
+    "codex-skills"
+  ],
   "discoveredBy": [
-    "GitHub 搜索",
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "ai-agent",
-    "antigravity",
-    "binary-analysis",
-    "claude-code",
-    "codex",
-    "decompiler",
-    "deepseek",
-    "deepseek-harness",
-    "deobfuscation",
-    "ghidra",
-    "mcp",
-    "mcp-server",
-    "reverse-engineering",
-    "security-tools",
-    "unicorn",
-    "x64dbg"
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-coding-agents",
+    "ai-sdlc",
+    "claude-code-plugin",
+    "claude-code-skill",
+    "codex-skills",
+    "context-engineering",
+    "cursor-plugin",
+    "cursor-rules",
+    "cursor-skills",
+    "developer-tools",
+    "engineering-governance",
+    "github-copilot",
+    "griddynamics",
+    "guardrails",
+    "plugins",
+    "prompt-engineering",
+    "windsurf"
   ],
   "platforms": [
     "Claude",
     "Codex",
     "Cursor",
-    "Gemini CLI",
-    "Antigravity"
+    "GitHub Copilot"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Minglink/dsh-infinite-gen-5",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/griddynamics/rosetta",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Minglink/dsh-infinite-gen-5#readme",
-  "detailPath": "data/details/minglink__dsh__infinite__gen__5.json",
+  "readmeUrl": "https://github.com/griddynamics/rosetta#readme",
+  "detailPath": "data/details/griddynamics__rosetta.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Code",
+    "summary": "rosetta 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -87,17 +92,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "34208a4df3da065e",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "7614c5ccd7383ddb",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "dsh-infinite-gen-5：无限五代 IG5 — Full-Auto AI Reverse Engineering Workbench & MCP Server for DeepSeek Harness, Claude Code, Antigravity & Code。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "dsh-infinite-gen-5 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "rosetta：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "rosetta 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -137,7 +142,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

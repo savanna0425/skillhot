@@ -1,14 +1,14 @@
 {
-  "rank": 1766,
-  "id": 1140553475,
-  "name": "next-skills",
-  "fullName": "vercel-labs/next-skills",
-  "owner": "vercel-labs",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/108547162?v=4",
-  "url": "https://github.com/vercel-labs/next-skills",
-  "homepage": "",
-  "description": "",
-  "summary": "next-skills：的作者尚未提供足够简介，请查看 README 了解具体用途。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1703,
+  "id": 1495055625,
+  "name": "fanqiecli",
+  "fullName": "crispens/fanqiecli",
+  "owner": "crispens",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/79763946?v=4",
+  "url": "https://github.com/crispens/fanqiecli",
+  "homepage": "https://fanqiecli.com",
+  "description": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
+  "summary": "fanqiecli：番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,62 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/vercel-labs/next-skills.git",
-  "language": "",
-  "license": "",
-  "stars": 995,
-  "forks": 84,
-  "openIssues": 9,
-  "score": 95.1,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-16T20:32:01Z",
-  "updatedAt": "2026-12-06T22:46:21Z",
-  "createdAt": "2026-01-23T12:45:18Z",
-  "sourceTopics": [],
-  "discoveredBy": [
-    "GitHub 高星活跃搜索"
+  "installCommand": "git clone https://github.com/crispens/fanqiecli.git",
+  "language": "Shell",
+  "license": "NOASSERTION",
+  "stars": 202,
+  "forks": 15,
+  "openIssues": 0,
+  "score": 97.8,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-16T00:32:30Z",
+  "updatedAt": "2026-12-16T11:45:18Z",
+  "createdAt": "2026-12-13T13:25:49Z",
+  "sourceTopics": [
+    "claude-code-skill"
   ],
-  "repoTopics": [],
+  "discoveredBy": [
+    "GitHub Topics"
+  ],
+  "repoTopics": [
+    "agent-skill",
+    "ai-agent",
+    "chinese-novel",
+    "claude-code",
+    "claude-code-skill",
+    "cli",
+    "codex",
+    "cursor",
+    "downloader",
+    "ebook-downloader",
+    "fanqie",
+    "fanqie-cli",
+    "fanqie-novel",
+    "fanqie-novel-downloader",
+    "fanqienovel",
+    "novel",
+    "novel-downloader",
+    "novel-reader",
+    "tomato-novel",
+    "web-novel"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/vercel-labs/next-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/crispens/fanqiecli",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/vercel-labs/next-skills#readme",
-  "detailPath": "data/details/vercel__labs__next__skills.json",
+  "readmeUrl": "https://github.com/crispens/fanqiecli#readme",
+  "detailPath": "data/details/crispens__fanqiecli.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "next-skills 的作者尚未提供足够简介，请查看 README 了解具体用途",
+    "summary": "番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -65,17 +90,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "edbb1fe1b4494052",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "e0fffc21ca178216",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "next-skills：的作者尚未提供足够简介，请查看 README 了解具体用途。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "next-skills 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "fanqiecli：番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "fanqiecli 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +117,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -115,7 +140,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

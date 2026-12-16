@@ -1,5 +1,5 @@
 {
-  "rank": 1128,
+  "rank": 1126,
   "id": 824433284,
   "name": "intentui",
   "fullName": "irsyadadl/intentui",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/44585532?v=4",
   "url": "https://github.com/irsyadadl/intentui",
   "homepage": "https://intentui.com",
-  "description": "Intent UI is a chill set of React components, built on top of React Aria Components and Tailwind CSS. Easy to customize and just copy & paste into your React projects.",
-  "summary": "intentui：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "Intent UI is a collection of accessible React components built with React Aria Components and styled with Tailwind CSS.",
+  "summary": "intentui 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "UI设计",
   "categoryDescription": "界面、体验、设计系统与视觉质量工作流",
   "categoryConfidence": "高",
@@ -24,11 +24,11 @@
   "license": "MIT",
   "stars": 1980,
   "forks": 90,
-  "openIssues": 5,
+  "openIssues": 4,
   "score": 109.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-15T19:36:51Z",
-  "updatedAt": "2026-12-14T06:14:25Z",
+  "pushedAt": "2026-12-16T09:42:37Z",
+  "updatedAt": "2026-12-16T07:56:24Z",
   "createdAt": "2024-07-05T06:07:10Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -54,7 +54,7 @@
     "Agent Skills"
   ],
   "skillCount": 1,
-  "isCollection": false,
+  "isCollection": true,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/irsyadadl/intentui",
     "videoUrl": ""
@@ -71,11 +71,11 @@
       "体验质量检查"
     ],
     "expectedEffects": [
-      "把重复工作沉淀成可复用能力",
+      "减少逐个搜索同类项目的时间",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要界面、体验、设计系统与视觉质量工作流能力的用户",
+      "想集中发现和比较 Skills 的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
@@ -83,14 +83,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "5bc27cac93115896",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "6dd35648f8e1c013",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "intentui：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "intentui 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "intentui 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "intentui 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "让 Agent 做出来的页面缺少设计感，细节经常显得粗糙。",
       "团队需要把设计原则、组件规范或审美约束交给 Agent 复用。",

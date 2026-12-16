@@ -1,17 +1,17 @@
 {
-  "rank": 1907,
-  "id": 1165452450,
-  "name": "agent-skills",
-  "fullName": "dash0hq/agent-skills",
-  "owner": "dash0hq",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/124512521?v=4",
-  "url": "https://github.com/dash0hq/agent-skills",
-  "homepage": "",
-  "description": "OpenTelemetry skills and reference documentation for AI coding assistants - instrumentation patterns, telemetry quality guides, and Dash0 integration ",
-  "summary": "agent-skills：用于自动化浏览器、工具集成或重复流程。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 1610,
+  "id": 165720614,
+  "name": "skrape.it",
+  "fullName": "skrapeit/skrape.it",
+  "owner": "skrapeit",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/46688980?v=4",
+  "url": "https://github.com/skrapeit/skrape.it",
+  "homepage": "https://docs.skrape.it",
+  "description": "A Kotlin-based testing/scraping/parsing library providing the ability to analyze and extract data from HTML (server & client-side rendered). It places particular emphasis on ease of use and a high level of readability by providing an intuitive DSL. It aims to be a testing lib, but can also be used to scrape websites in a convenient fashion.",
+  "summary": "skrape.it 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "自动化",
   "categoryDescription": "浏览器、网页抓取、工具集成与重复流程自动化",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "browser automation|web automation|scrap|crawl|workflow",
   "scenarios": [
     "重复任务",
@@ -19,80 +19,78 @@
     "跨工具集成"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/dash0hq/agent-skills.git",
-  "language": "Go",
-  "license": "Apache-2.0",
-  "stars": 105,
-  "forks": 18,
-  "openIssues": 1,
-  "score": 91.5,
+  "installCommand": "git clone https://github.com/skrapeit/skrape.it.git",
+  "language": "Kotlin",
+  "license": "MIT",
+  "stars": 875,
+  "forks": 70,
+  "openIssues": 0,
+  "score": 100.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-14T10:26:13Z",
-  "updatedAt": "2026-12-09T08:35:01Z",
-  "createdAt": "2026-02-24T07:17:47Z",
-  "sourceTopics": [
-    "ai-skills"
-  ],
+  "pushedAt": "2026-12-15T23:07:53Z",
+  "updatedAt": "2026-12-14T09:10:17Z",
+  "createdAt": "2019-01-14T19:22:16Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai-skills",
-    "claude-code",
-    "dash0",
-    "distributed-tracing",
-    "instrumentation",
-    "logs",
-    "mcp",
-    "metrics",
-    "observability",
-    "opentelemetry",
-    "otel",
-    "promql",
-    "telemetrying",
-    "tracing"
+    "crawler",
+    "dom",
+    "hacktoberfest",
+    "html-parser",
+    "integration-testing",
+    "jsoup",
+    "kotlin",
+    "kotlin-dsl",
+    "parse",
+    "scraper",
+    "skrape",
+    "system-testing",
+    "test-automation",
+    "testing"
   ],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
-  "isCollection": false,
+  "isCollection": true,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/dash0hq/agent-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/skrapeit/skrape.it",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/dash0hq/agent-skills#readme",
-  "detailPath": "data/details/dash0hq__agent__skills.json",
+  "readmeUrl": "https://github.com/skrapeit/skrape.it#readme",
+  "detailPath": "data/details/skrapeit__skrape__it.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "agent-skills 用于自动化浏览器、工具集成或重复流程。",
+    "summary": "skrape.it 用于自动化浏览器、工具集成或重复流程。",
     "useCases": [
       "重复任务",
       "浏览器操作",
       "跨工具集成"
     ],
     "expectedEffects": [
-      "把重复工作沉淀成可复用能力",
+      "减少逐个搜索同类项目的时间",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要浏览器、网页抓取、工具集成与重复流程自动化能力的用户",
+      "想集中发现和比较 Skills 的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-15T19:39:37.763Z",
-    "sourceHash": "0ee6340f5838a355",
+    "generatedAt": "2026-12-16T11:49:17.661Z",
+    "sourceHash": "1607caa939cae91a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agent-skills：用于自动化浏览器、工具集成或重复流程。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "agent-skills 可以先理解为一个「流程自动化项目」。它围绕「重复任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "skrape.it 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "skrape.it 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "网页操作、工具集成和重复流程经常需要人工一步步处理。",
       "跨平台工作流缺少统一入口。",
@@ -109,7 +107,7 @@
       "经常处理重复网页操作、数据搬运或工具联动的人。",
       "想让 Agent 执行半自动流程的开发者和运营人员。",
       "需要把日常任务脚本化的小团队。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "涉及账号风控、违规抓取或平台禁止自动化的场景。",
@@ -132,7 +130,7 @@
       "Agent 可以承担更多可控的执行型任务。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
