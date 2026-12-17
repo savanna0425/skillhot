@@ -1,67 +1,71 @@
 {
-  "rank": 1995,
-  "id": 971399370,
-  "name": "OpenDerisk",
-  "fullName": "derisk-ai/OpenDerisk",
-  "owner": "derisk-ai",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/205867301?v=4",
-  "url": "https://github.com/derisk-ai/OpenDerisk",
-  "homepage": "",
-  "description": "AI-Native Risk Intelligence Systems, OpenDeRisk——Your application system risk intelligent manager provides 7* 24-hour comprehensive and in-depth protection.",
-  "summary": "OpenDerisk：提供记忆、上下文管理或知识检索能力。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1581,
+  "id": 1185233810,
+  "name": "imcodes",
+  "fullName": "im4codes/imcodes",
+  "owner": "im4codes",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/268811357?v=4",
+  "url": "https://github.com/im4codes/imcodes",
+  "homepage": "https://im.codes",
+  "description": "The IM for agents. Shared Agent Context & Memory, supervised execution, and cross-agent audit across AI providers.",
+  "summary": "imcodes：提供记忆、上下文管理或知识检索能力。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
   "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryReason": "vector database|semantic search|context layer|remember",
   "scenarios": [
     "长期任务",
     "跨会话续接",
     "上下文管理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/derisk-ai/OpenDerisk.git",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 986,
-  "forks": 130,
-  "openIssues": 10,
-  "score": 87,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-17T12:04:16Z",
-  "updatedAt": "2026-12-11T15:09:46Z",
-  "createdAt": "2025-04-23T13:15:21Z",
+  "installCommand": "git clone https://github.com/im4codes/imcodes.git",
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "stars": 896,
+  "forks": 109,
+  "openIssues": 3,
+  "score": 101,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-17T05:45:38Z",
+  "updatedAt": "2026-12-17T04:17:01Z",
+  "createdAt": "2026-03-18T11:24:08Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent",
-    "ai-sre",
-    "aigc",
-    "devops",
-    "mcp",
-    "multi-agent-systems",
-    "multi-agents-orchestration",
-    "rag",
-    "risk",
-    "rl",
-    "sre"
+    "ai",
+    "ai-agents",
+    "automation",
+    "claude",
+    "claude-code",
+    "codex",
+    "codex-cli",
+    "gemini",
+    "gemini-cli",
+    "instant-messaging",
+    "openai",
+    "openclaw"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Gemini CLI",
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/derisk-ai/OpenDerisk",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/im4codes/imcodes",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/derisk-ai/OpenDerisk#readme",
-  "detailPath": "data/details/derisk__ai__openderisk.json",
+  "readmeUrl": "https://github.com/im4codes/imcodes#readme",
+  "detailPath": "data/details/im4codes__imcodes.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "OpenDerisk 提供记忆、上下文管理或知识检索能力。",
+    "summary": "imcodes 提供记忆、上下文管理或知识检索能力。",
     "useCases": [
       "长期任务",
       "跨会话续接",
@@ -77,17 +81,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "495212f1a6b7b21d",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "7be258bfc887a925",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "OpenDerisk：提供记忆、上下文管理或知识检索能力。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "OpenDerisk 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "imcodes：提供记忆、上下文管理或知识检索能力。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "imcodes 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",
       "资料、代码和决策分散，下一次会话很难续接。",
@@ -104,7 +108,7 @@
       "长期使用 Agent 做项目的人。",
       "需要跨会话续接、知识库检索或团队记忆的人。",
       "代码库、文档库或资料库较大的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只做一次性短任务、不需要保存上下文的人。",
@@ -127,7 +131,7 @@
       "长任务的上下文管理成本下降。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

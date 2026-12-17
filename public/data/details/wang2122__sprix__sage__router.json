@@ -1,65 +1,64 @@
 {
-  "rank": 1828,
-  "id": 1188775349,
-  "name": "nezha",
-  "fullName": "hanshuaikang/nezha",
-  "owner": "hanshuaikang",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/33194175?v=4",
-  "url": "https://github.com/hanshuaikang/nezha",
-  "homepage": "https://nezha.hanshutx.com/",
-  "description": "Code Editor for the AI Agents Era. Run multiple Claude Code and Codex agents across projects on your machine.",
-  "summary": "nezha：AI 时代代码编辑器。在您的机器上跨项目运行多个 Claude Code 和 Codex 代理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1263,
+  "id": 1337955304,
+  "name": "sprix-sage-router",
+  "fullName": "wang2122/sprix-sage-router",
+  "owner": "wang2122",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/78741078?v=4",
+  "url": "https://github.com/wang2122/sprix-sage-router",
+  "homepage": "",
+  "description": "Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks.",
+  "summary": "sprix-sage-router：Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "中",
-  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/hanshuaikang/nezha.git",
-  "language": "TypeScript",
-  "license": "GPL-3.0",
-  "stars": 1901,
-  "forks": 173,
-  "openIssues": 47,
-  "score": 93.8,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-17T15:32:45Z",
-  "updatedAt": "2026-12-14T15:33:46Z",
-  "createdAt": "2026-03-22T15:13:11Z",
+  "installCommand": "git clone https://github.com/wang2122/sprix-sage-router.git",
+  "language": "Python",
+  "license": "MIT",
+  "stars": 1752,
+  "forks": 118,
+  "openIssues": 4,
+  "score": 107.9,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-11T12:26:43Z",
+  "updatedAt": "2026-12-17T04:24:40Z",
+  "createdAt": "2026-08-18T04:08:11Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai",
-    "claude-code",
-    "codex",
-    "cursor",
-    "ide",
-    "vibe-coding",
-    "vibecoding"
+    "a2a",
+    "agent-orchestration",
+    "agent-routing",
+    "ai-agents",
+    "multi-agent-systems",
+    "python",
+    "sprix-ai",
+    "task-scheduling"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/hanshuaikang/nezha",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/wang2122/sprix-sage-router",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/hanshuaikang/nezha#readme",
-  "detailPath": "data/details/hanshuaikang__nezha.json",
+  "readmeUrl": "https://github.com/wang2122/sprix-sage-router#readme",
+  "detailPath": "data/details/wang2122__sprix__sage__router.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "AI 时代代码编辑器。在您的机器上跨项目运行多个 Claude Code 和 Codex 代理",
+    "summary": "Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks.",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -75,17 +74,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "a455d55cd75145ae",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "146a3f8e4e863aa5",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "nezha：AI 时代代码编辑器。在您的机器上跨项目运行多个 Claude Code 和 Codex 代理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "nezha 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "sprix-sage-router：Sprix AI at 屿智同行 — state-aware SELF/COLLABORATE/HANDOFF routing for A2A agent networks。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "sprix-sage-router 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -102,7 +101,7 @@
       "重度使用 Claude、Codex、Cursor、OpenCode、Gemini 等工具的人。",
       "需要管理多个模型、多个 Agent 或多个项目环境的开发者。",
       "想搭建个人或团队 Agent 工作台的人。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只需要一个简单聊天窗口、不想配置工具链的人。",
@@ -125,7 +124,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

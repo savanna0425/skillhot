@@ -1,14 +1,14 @@
 {
-  "rank": 354,
-  "id": 16089035,
-  "name": "wekan",
-  "fullName": "wekan/wekan",
-  "owner": "wekan",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/11725037?v=4",
-  "url": "https://github.com/wekan/wekan",
-  "homepage": "https://wekan.fi",
-  "description": "FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry.",
-  "summary": "wekan：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2001,
+  "id": 1193158742,
+  "name": "polymarket-toolkit",
+  "fullName": "runesleo/polymarket-toolkit",
+  "owner": "runesleo",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/245669230?v=4",
+  "url": "https://github.com/runesleo/polymarket-toolkit",
+  "homepage": "https://leolabs.me",
+  "description": "CLI + AI Skills workflow for profiling Polymarket traders from an address",
+  "summary": "polymarket-toolkit：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -19,31 +19,28 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone git@github.com:YOUR_USERNAME/wekan.git\ncd wekan\nchmod +x build.sh",
-  "language": "JavaScript",
+  "installCommand": "git clone https://github.com/runesleo/polymarket-toolkit.git",
+  "language": "TypeScript",
   "license": "MIT",
-  "stars": 21190,
-  "forks": 3003,
+  "stars": 204,
+  "forks": 25,
   "openIssues": 0,
-  "score": 133.8,
-  "activity": "本周活跃",
-  "pushedAt": "2026-12-16T10:38:06Z",
-  "updatedAt": "2026-12-16T07:23:37Z",
-  "createdAt": "2014-01-21T01:26:28Z",
+  "score": 86.9,
+  "activity": "本月活跃",
+  "pushedAt": "2026-11-18T15:11:10Z",
+  "updatedAt": "2026-12-15T10:13:24Z",
+  "createdAt": "2026-03-26T23:50:29Z",
   "sourceTopics": [],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub 搜索"
   ],
   "repoTopics": [
-    "docker-image",
-    "foss",
-    "javascript",
-    "kanban",
-    "meteor",
-    "real-time",
-    "sandstorm",
-    "snapcraft",
-    "wekan"
+    "cli",
+    "onchain-analysis",
+    "polymarket",
+    "prediction-markets",
+    "trading",
+    "typescript"
   ],
   "platforms": [
     "Agent Skills"
@@ -51,15 +48,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/wekan/wekan",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/runesleo/polymarket-toolkit",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/wekan/wekan#readme",
-  "detailPath": "data/details/wekan__wekan.json",
+  "readmeUrl": "https://github.com/runesleo/polymarket-toolkit#readme",
+  "detailPath": "data/details/runesleo__polymarket__toolkit.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "wekan 聚焦软件开发、代码质量与工程交付。",
+    "summary": "polymarket-toolkit 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -78,14 +75,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "9f89fca1c619a57a",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "1da117d271f5daab",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "wekan：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "wekan 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "polymarket-toolkit：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "polymarket-toolkit 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",

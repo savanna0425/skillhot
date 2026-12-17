@@ -1,14 +1,14 @@
 {
-  "rank": 1426,
-  "id": 1430572946,
-  "name": "dsh-purge",
-  "fullName": "ZXEB/dsh-purge",
-  "owner": "ZXEB",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/108905608?v=4",
-  "url": "https://github.com/ZXEB/dsh-purge",
-  "homepage": "",
-  "description": "DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。",
-  "summary": "dsh-purge：DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 955,
+  "id": 1196974400,
+  "name": "Atomic-Chat",
+  "fullName": "AtomicBot-ai/Atomic-Chat",
+  "owner": "AtomicBot-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/259533419?v=4",
+  "url": "https://github.com/AtomicBot-ai/Atomic-Chat",
+  "homepage": "https://atomic.chat",
+  "description": "Local AI app and inference engine for agents. Run open-weight LLMs locally — private, 100% offline on your computer. Join our Discord: https://discord.com/invite/8wGSsvmg4V",
+  "summary": "Atomic-Chat：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,28 +19,42 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/ZXEB/dsh-purge.git",
-  "language": "JavaScript",
-  "license": "MIT",
-  "stars": 999,
-  "forks": 646,
-  "openIssues": 6,
-  "score": 102.1,
+  "installCommand": "git clone https://github.com/AtomicBot-ai/Atomic-Chat.git",
+  "language": "TypeScript",
+  "license": "NOASSERTION",
+  "stars": 3565,
+  "forks": 405,
+  "openIssues": 144,
+  "score": 115.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-12T05:05:34Z",
-  "updatedAt": "2026-12-16T11:30:59Z",
-  "createdAt": "2026-10-23T04:27:53Z",
+  "pushedAt": "2026-12-16T20:34:04Z",
+  "updatedAt": "2026-12-17T05:49:40Z",
+  "createdAt": "2026-03-31T08:03:09Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "deepseek-harness",
-    "dsh",
-    "dsh-plugin",
-    "nodejs",
-    "prompt-management",
-    "runtime-adapter"
+    "ai-chat",
+    "ai-tools",
+    "apple-silicon",
+    "chatgpt",
+    "deepseek",
+    "desktop-app",
+    "gemma",
+    "gguf",
+    "gpt-oss",
+    "llamacpp",
+    "llm",
+    "llm-inference",
+    "local-ai",
+    "local-first",
+    "local-llm",
+    "mcp",
+    "mlx",
+    "open-source",
+    "qwen",
+    "self-hosted"
   ],
   "platforms": [
     "Agent Skills"
@@ -48,15 +62,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/ZXEB/dsh-purge",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/AtomicBot-ai/Atomic-Chat",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/ZXEB/dsh-purge#readme",
-  "detailPath": "data/details/zxeb__dsh__purge.json",
+  "readmeUrl": "https://github.com/AtomicBot-ai/Atomic-Chat#readme",
+  "detailPath": "data/details/atomicbot__ai__atomic__chat.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。",
+    "summary": "Atomic-Chat：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -72,17 +86,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "f3a3b1c683f6c6ae",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "66d58fc2f86465fe",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "dsh-purge：DeepSeek Harness 本地运行时适配与提示词管理插件（dsh-purge），支持官方 Web 与桌面端，已适配至 dsh 0.2.2-rc.5。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "dsh-purge 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "Atomic-Chat：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "Atomic-Chat 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -122,7 +136,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

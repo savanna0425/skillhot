@@ -1,17 +1,17 @@
 {
-  "rank": 1122,
-  "id": 1474216799,
-  "name": "glsl-studies",
-  "fullName": "gokayfem/glsl-studies",
-  "owner": "gokayfem",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/88277926?v=4",
-  "url": "https://github.com/gokayfem/glsl-studies",
-  "homepage": "",
-  "description": "1000 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-  "summary": "glsl-studies：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1644,
+  "id": 1383023635,
+  "name": "ai-engineering-course",
+  "fullName": "amitshekhariitbhu/ai-engineering-course",
+  "owner": "amitshekhariitbhu",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/9877145?v=4",
+  "url": "https://github.com/amitshekhariitbhu/ai-engineering-course",
+  "homepage": "https://outcomeschool.com/program/ai-and-machine-learning",
+  "description": "AI Engineering Course - A free and complete AI Engineering Course to learn AI Engineering step by step - from Machine Learning, Neural Networks, and Transformers to LLMs, Fine-Tuning, RAG, AI Agents, LLM Inference, Evaluation, AI Safety, and AI System Design.",
+  "summary": "ai-engineering-course：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "research|scientific|academic|paper|literature|citation",
   "scenarios": [
     "资料调研",
@@ -19,32 +19,27 @@
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/gokayfem/glsl-studies.git",
-  "language": "GLSL",
-  "license": "MIT",
-  "stars": 1991,
-  "forks": 205,
+  "installCommand": "git clone https://github.com/amitshekhariitbhu/ai-engineering-course.git",
+  "language": "Markdown",
+  "license": "Apache-2.0",
+  "stars": 856,
+  "forks": 170,
   "openIssues": 0,
-  "score": 109.2,
+  "score": 100.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-14T11:32:02Z",
-  "updatedAt": "2026-12-16T11:27:07Z",
-  "createdAt": "2026-11-27T09:15:43Z",
+  "pushedAt": "2026-12-17T02:17:52Z",
+  "updatedAt": "2026-12-17T05:30:57Z",
+  "createdAt": "2026-09-23T08:04:42Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "computer-graphics",
-    "fragment-shader",
-    "glsl",
-    "procedural-generation",
-    "procedural-materials",
-    "raymarching",
-    "shaders",
-    "signed-distance-functions",
-    "volume-rendering",
-    "webgl2"
+    "ai-course",
+    "ai-engineering",
+    "ai-engineering-course",
+    "ai-engineering-curriculum",
+    "large-language-models"
   ],
   "platforms": [
     "Agent Skills"
@@ -52,15 +47,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/gokayfem/glsl-studies",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/amitshekhariitbhu/ai-engineering-course",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/gokayfem/glsl-studies#readme",
-  "detailPath": "data/details/gokayfem__glsl__studies.json",
+  "readmeUrl": "https://github.com/amitshekhariitbhu/ai-engineering-course#readme",
+  "detailPath": "data/details/amitshekhariitbhu__ai__engineering__course.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "glsl-studies 支持资料研究、知识检索或学习任务。",
+    "summary": "ai-engineering-course 支持资料研究、知识检索或学习任务。",
     "useCases": [
       "资料调研",
       "知识检索",
@@ -76,17 +71,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "55364903987d2bb8",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "af0c25781bc54322",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "glsl-studies：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "glsl-studies 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ai-engineering-course：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "ai-engineering-course 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
       "Agent 做研究任务时容易缺少来源意识和结构化步骤。",
@@ -126,7 +121,7 @@
       "学习或研究过程更容易复盘。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

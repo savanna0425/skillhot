@@ -1,81 +1,65 @@
 {
-  "rank": 2336,
-  "id": 1431469451,
-  "name": "cinematic-motion-engine",
-  "fullName": "roedyrustam/cinematic-motion-engine",
-  "owner": "roedyrustam",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/81554119?v=4",
-  "url": "https://github.com/roedyrustam/cinematic-motion-engine",
-  "homepage": "https://github.com/roedyrustam/cinematic-motion-engine#readme",
-  "description": "🎬 Standalone Broadcast Programmatic Motion Graphics, Kinetic Typography, Living Cartoon Stage & 60fps Video Engine for AI Agents (Antigravity, Claude Code, Cursor, Codex)",
-  "summary": "cinematic-motion-engine：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 1641,
+  "id": 1201918774,
+  "name": "neuro-book",
+  "fullName": "notnotype/neuro-book",
+  "owner": "notnotype",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/53962334?v=4",
+  "url": "https://github.com/notnotype/neuro-book",
+  "homepage": "https://neurobook.net/",
+  "description": "一款专为长篇小说打造的创意写作 IDE：一切皆插件。集成 Markdown 工作台、事件溯源世界观引擎、情节追踪以及 Agent 辅助编辑工作流。",
+  "summary": "neuro-book：一款专为长篇小说打造的创意写作 IDE：一切皆插件。集成 Markdown 工作台、事件溯源世界观引擎、情节追踪以及 Agent 辅助编辑工作流。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "高",
-  "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "内容生产",
     "视觉创作",
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/roedyrustam/cinematic-motion-engine.git",
-  "language": "JavaScript",
-  "license": "MIT",
-  "stars": 4,
-  "forks": 0,
-  "openIssues": 0,
-  "score": 61.5,
+  "installCommand": "git clone https://github.com/notnotype/neuro-book.git",
+  "language": "TypeScript",
+  "license": "AGPL-3.0",
+  "stars": 858,
+  "forks": 86,
+  "openIssues": 8,
+  "score": 100.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-08T13:03:11Z",
-  "updatedAt": "2026-12-14T06:58:51Z",
-  "createdAt": "2026-10-23T19:33:15Z",
-  "sourceTopics": [
-    "ai-agent-skills"
-  ],
+  "pushedAt": "2026-12-15T13:14:05Z",
+  "updatedAt": "2026-12-16T21:29:17Z",
+  "createdAt": "2026-04-05T10:46:02Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai-agent-skills",
-    "antigravity",
-    "audio-reactive",
-    "broadcast-graphics",
-    "cartoon-rigging",
-    "claude-code",
-    "cursor-rules",
-    "explainer-video",
-    "ffmpeg",
-    "fft-visualizer",
-    "gsap",
-    "javascript",
-    "kinetic-typography",
-    "motion-graphics",
-    "programmatic-video",
-    "puppeteer",
-    "svg-animation",
-    "threejs",
-    "video-generator",
-    "webgpu"
+    "agent",
+    "ai",
+    "airp",
+    "harness",
+    "ide",
+    "novel",
+    "rp",
+    "sillytavern",
+    "writing"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor",
-    "Antigravity"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/roedyrustam/cinematic-motion-engine",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/notnotype/neuro-book",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/roedyrustam/cinematic-motion-engine#readme",
-  "detailPath": "data/details/roedyrustam__cinematic__motion__engine.json",
+  "readmeUrl": "https://github.com/notnotype/neuro-book#readme",
+  "detailPath": "data/details/notnotype__neuro__book.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "cinematic-motion-engine：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "一款专为长篇小说打造的创意写作 IDE：一切皆插件。集成 Markdown 工作台、事件溯源世界观引擎、情节追踪以及 Agent 辅助编辑工作流。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -91,17 +75,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "e932dd8aa72da43f",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "30df400fbb7c5589",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "cinematic-motion-engine：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "cinematic-motion-engine 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "neuro-book：一款专为长篇小说打造的创意写作 IDE：一切皆插件。集成 Markdown 工作台、事件溯源世界观引擎、情节追踪以及 Agent 辅助编辑工作流。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "neuro-book 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -118,7 +102,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -141,7 +125,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

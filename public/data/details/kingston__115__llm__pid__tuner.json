@@ -1,5 +1,5 @@
 {
-  "rank": 1539,
+  "rank": 1537,
   "id": 1158348226,
   "name": "llm-pid-tuner",
   "fullName": "KINGSTON-115/llm-pid-tuner",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/141025356?v=4",
   "url": "https://github.com/KINGSTON-115/llm-pid-tuner",
   "homepage": "",
-  "description": "基于 LLM 的极简 PID 自动调参系统 (CLI 版)",
-  "summary": "llm-pid-tuner：基于 LLM 的极简 PID 自动调参系统 (CLI 版)。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "让 AI 帮你调 PID。支持实时曲线、离线仿真、串口硬件与 MATLAB/Simulink，从控制理论学习到真实项目调参。",
+  "summary": "llm-pid-tuner：让 AI 帮你调 PID。支持实时曲线、离线仿真、串口硬件与 MATLAB/Simulink，从控制理论学习到真实项目调参。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -24,11 +24,11 @@
   "license": "MIT",
   "stars": 927,
   "forks": 93,
-  "openIssues": 1,
+  "openIssues": 2,
   "score": 101.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-16T11:37:03Z",
-  "updatedAt": "2026-12-14T05:15:46Z",
+  "pushedAt": "2026-12-17T05:57:36Z",
+  "updatedAt": "2026-12-16T15:15:16Z",
   "createdAt": "2026-02-15T07:55:24Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -49,7 +49,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "基于 LLM 的极简 PID 自动调参系统 (CLI 版)",
+    "summary": "让 AI 帮你调 PID。支持实时曲线、离线仿真、串口硬件与 MATLAB/Simulink，从控制理论学习到真实项目调参。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -68,13 +68,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "af5a544360208898",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "2bc3c5824b100d9c",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "llm-pid-tuner：基于 LLM 的极简 PID 自动调参系统 (CLI 版)。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "llm-pid-tuner：让 AI 帮你调 PID。支持实时曲线、离线仿真、串口硬件与 MATLAB/Simulink，从控制理论学习到真实项目调参。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "llm-pid-tuner 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",

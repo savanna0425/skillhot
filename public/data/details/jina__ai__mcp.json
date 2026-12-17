@@ -1,44 +1,42 @@
 {
-  "rank": 1425,
-  "id": 957245447,
-  "name": "toolkit",
-  "fullName": "getsentry/toolkit",
-  "owner": "getsentry",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1396951?v=4",
-  "url": "https://github.com/getsentry/toolkit",
-  "homepage": "https://mcp.sentry.dev",
-  "description": "Agentic tooling for Sentry",
-  "summary": "toolkit：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1509,
+  "id": 1034777076,
+  "name": "MCP",
+  "fullName": "jina-ai/MCP",
+  "owner": "jina-ai",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/60539444?v=4",
+  "url": "https://github.com/jina-ai/MCP",
+  "homepage": "https://mcp.jina.ai",
+  "description": "Official Jina AI Remote MCP Server",
+  "summary": "MCP：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/getsentry/toolkit.git",
+  "installCommand": "git clone https://github.com/jina-ai/MCP.git",
   "language": "TypeScript",
-  "license": "NOASSERTION",
-  "stars": 999,
-  "forks": 200,
-  "openIssues": 496,
-  "score": 102.1,
+  "license": "Apache-2.0",
+  "stars": 940,
+  "forks": 96,
+  "openIssues": 20,
+  "score": 101.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-16T11:26:41Z",
-  "updatedAt": "2026-12-16T11:31:26Z",
-  "createdAt": "2025-03-29T22:23:13Z",
+  "pushedAt": "2026-12-16T22:20:09Z",
+  "updatedAt": "2026-12-16T03:53:41Z",
+  "createdAt": "2025-08-09T01:06:24Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agentic-workflow",
-    "cli",
-    "mcp-server",
-    "tag-production"
+    "mcp",
+    "mcp-server"
   ],
   "platforms": [
     "Agent Skills"
@@ -46,15 +44,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/getsentry/toolkit",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/jina-ai/MCP",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/getsentry/toolkit#readme",
-  "detailPath": "data/details/getsentry__toolkit.json",
+  "readmeUrl": "https://github.com/jina-ai/MCP#readme",
+  "detailPath": "data/details/jina__ai__mcp.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "toolkit 是用于运行、管理或编排 AI Agent 的开源工具。",
+    "summary": "MCP 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -70,17 +68,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "afd9f1dcba8a2ea3",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "280032445b588ddd",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "toolkit：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "toolkit 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "MCP：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "MCP 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -120,7 +118,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

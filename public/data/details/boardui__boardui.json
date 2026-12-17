@@ -1,14 +1,14 @@
 {
-  "rank": 2057,
-  "id": 1136536087,
-  "name": "vibe_figma",
-  "fullName": "vibeflowing-inc/vibe_figma",
-  "owner": "vibeflowing-inc",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/219924072?v=4",
-  "url": "https://github.com/vibeflowing-inc/vibe_figma",
-  "homepage": "https://vibeflow.ai/",
-  "description": "Figma to React Converter",
-  "summary": "vibe_figma：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1340,
+  "id": 1354117265,
+  "name": "boardui",
+  "fullName": "BoardUI/boardui",
+  "owner": "BoardUI",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/323819593?v=4",
+  "url": "https://github.com/BoardUI/boardui",
+  "homepage": "https://www.boardui.com",
+  "description": "React design system for agentic interfaces. Every free BoardUI component as source, with a working AI chat app on your own model key as the homepage.",
+  "summary": "boardui：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "UI设计",
   "categoryDescription": "界面、体验、设计系统与视觉质量工作流",
   "categoryConfidence": "高",
@@ -19,26 +19,33 @@
     "体验质量检查"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/vibeflowing-inc/vibe_figma.git",
+  "installCommand": "git clone https://github.com/BoardUI/boardui.git",
   "language": "TypeScript",
-  "license": "AGPL-3.0",
-  "stars": 855,
-  "forks": 80,
-  "openIssues": 2,
-  "score": 85.5,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-09T12:21:22Z",
-  "updatedAt": "2026-12-02T19:50:27Z",
-  "createdAt": "2026-01-17T21:37:17Z",
+  "license": "MIT",
+  "stars": 1590,
+  "forks": 100,
+  "openIssues": 0,
+  "score": 106.9,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-15T17:38:58Z",
+  "updatedAt": "2026-12-17T05:40:30Z",
+  "createdAt": "2026-09-01T23:26:56Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "figma",
-    "figma-to-code",
+    "agentic-ai",
+    "ai-agent",
+    "ai-chat",
+    "boardui",
+    "design-system",
+    "nextjs",
     "react",
-    "tailwindcss"
+    "react-components",
+    "tailwindcss",
+    "ui-components",
+    "vercel"
   ],
   "platforms": [
     "Agent Skills"
@@ -46,15 +53,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/vibeflowing-inc/vibe_figma",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/BoardUI/boardui",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/vibeflowing-inc/vibe_figma#readme",
-  "detailPath": "data/details/vibeflowing__inc__vibe__figma.json",
+  "readmeUrl": "https://github.com/BoardUI/boardui#readme",
+  "detailPath": "data/details/boardui__boardui.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "vibe_figma 帮助改进界面设计、用户体验与视觉质量。",
+    "summary": "boardui 帮助改进界面设计、用户体验与视觉质量。",
     "useCases": [
       "界面设计",
       "设计系统",
@@ -70,17 +77,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "a942f6329a2f9406",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "f98f4ce8954fef2f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "vibe_figma：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "vibe_figma 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "boardui：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "boardui 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "让 Agent 做出来的页面缺少设计感，细节经常显得粗糙。",
       "团队需要把设计原则、组件规范或审美约束交给 Agent 复用。",
@@ -120,7 +127,7 @@
       "把审美要求变成更稳定的工作流。"
     ],
     "caveats": [
-      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

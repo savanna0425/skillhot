@@ -1,14 +1,14 @@
 {
-  "rank": 1430,
-  "id": 1457879608,
-  "name": "hoprig",
-  "fullName": "allswebtech/hoprig",
-  "owner": "allswebtech",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/241540521?v=4",
-  "url": "https://github.com/allswebtech/hoprig",
-  "homepage": "https://www.hoprig.com",
-  "description": "Hoprig sets up and keeps Claude Code and OpenCode on any computer or server, syncs projects through GitHub, and runs it all from one dashboard, also on a phone.",
-  "summary": "hoprig：SQL、数据处理、统计、可视化与商业分析。适合在 Claude、OpenCode 相关工作流里先做选型判断。",
+  "rank": 2101,
+  "id": 1176012398,
+  "name": "mediwise-health-suite",
+  "fullName": "JuneYaooo/mediwise-health-suite",
+  "owner": "JuneYaooo",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/60815510?v=4",
+  "url": "https://github.com/JuneYaooo/mediwise-health-suite",
+  "homepage": "https://clawhub.ai/JuneYaooo/mediwise-health-suite",
+  "description": "Family health management skill for agent – health records, diet tracking     家庭健康管理助手 for agent | 健康档案、饮食追踪、体重管理、就医摘要 | 本地 SQLite 存储，隐私优先",
+  "summary": "mediwise-health-suite：Family health management skill for agent – health records, diet tracking 家庭健康管理助手 for agent | 健康档案、饮食追踪、体重管理、就医摘要 | 本地 S。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
   "category": "数据分析",
   "categoryDescription": "SQL、数据处理、统计、可视化与商业分析",
   "categoryConfidence": "中",
@@ -19,59 +19,52 @@
     "分析与可视化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/allswebtech/hoprig.git",
-  "language": "JavaScript",
-  "license": "Apache-2.0",
-  "stars": 995,
-  "forks": 103,
-  "openIssues": 1,
-  "score": 102.1,
+  "installCommand": "git clone https://github.com/JuneYaooo/mediwise-health-suite.git",
+  "language": "Python",
+  "license": "MIT",
+  "stars": 40,
+  "forks": 5,
+  "openIssues": 0,
+  "score": 82.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-16T09:49:57Z",
-  "updatedAt": "2026-12-16T11:39:50Z",
-  "createdAt": "2026-11-14T15:18:37Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-16T14:05:17Z",
+  "updatedAt": "2026-11-24T13:51:39Z",
+  "createdAt": "2026-03-08T13:53:40Z",
+  "sourceTopics": [
+    "workbuddy-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent-skills",
-    "ai-coding",
-    "claude",
-    "claude-code",
-    "cli",
-    "coding-agent",
-    "dashboard",
-    "dev-environment",
-    "developer-tools",
-    "llm-gateway",
-    "mcp",
-    "mobile",
-    "multi-machine",
-    "nodejs",
-    "opencode",
-    "remote-development",
-    "self-hosted",
-    "tmux",
-    "usage-limits",
-    "web-terminal"
+    "codex",
+    "diet-tracker",
+    "family-health",
+    "health-management",
+    "health-tracker",
+    "healthcare",
+    "hermes-skills",
+    "openclaw",
+    "skills",
+    "weight-tracker",
+    "workbuddy-skill"
   ],
   "platforms": [
-    "Claude",
-    "OpenCode"
+    "Codex",
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/allswebtech/hoprig",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/JuneYaooo/mediwise-health-suite",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/allswebtech/hoprig#readme",
-  "detailPath": "data/details/allswebtech__hoprig.json",
+  "readmeUrl": "https://github.com/JuneYaooo/mediwise-health-suite#readme",
+  "detailPath": "data/details/juneyaooo__mediwise__health__suite.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "hoprig：SQL、数据处理、统计、可视化与商业分析。",
+    "summary": "Family health management skill for agent – health records, diet tracking 家庭健康管理助手 for agent | 健康档案、饮食追踪、体重管理、就医摘要 | 本地 S",
     "useCases": [
       "数据处理",
       "SQL 与表格",
@@ -87,17 +80,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-16T11:49:17.661Z",
-    "sourceHash": "b9be5c22f33e2b5e",
+    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "sourceHash": "d826f65de5c0b69f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "hoprig：SQL、数据处理、统计、可视化与商业分析。适合在 Claude、OpenCode 相关工作流里先做选型判断。",
-    "whatItIs": "hoprig 可以先理解为一个「数据分析辅助项目」。它围绕「数据处理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "mediwise-health-suite：Family health management skill for agent – health records, diet tracking 家庭健康管理助手 for agent | 健康档案、饮食追踪、体重管理、就医摘要 | 本地 S。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "mediwise-health-suite 可以先理解为一个「数据分析辅助项目」。它围绕「数据处理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "SQL、表格、统计、可视化或数据清洗步骤容易重复。",
       "非数据团队成员看不懂数据处理流程。",
@@ -114,7 +107,7 @@
       "需要快速探索数据的开发者、分析师和运营人员。",
       "希望用 Agent 生成分析脚本、图表或报告的人。",
       "想把常见数据流程标准化的团队。",
-      "正在使用 Claude、OpenCode 等 Agent 工具链的人。"
+      "正在使用 Codex、OpenClaw 等 Agent 工具链的人。"
     ],
     "notFor": [
       "要求严格审计、合规或生产级数据治理但尚未核验的场景。",
@@ -137,7 +130,7 @@
       "数据任务的输入、处理和输出更清楚。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
