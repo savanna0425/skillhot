@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2361,
+    "repositories": 2382,
     "sourceTopics": 28,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-09-18",
+    "activeHighStarCutoff": "2026-09-19",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -45,16 +45,16 @@
           "url": "https://github.com/topics/skills"
         },
         {
-          "name": "education",
-          "displayName": "Education",
-          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
-          "url": "https://github.com/topics/education"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "education",
+          "displayName": "Education",
+          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
+          "url": "https://github.com/topics/education"
         },
         {
           "name": "learning",
@@ -80,16 +80,16 @@
       "page": 2,
       "topics": [
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
         },
         {
           "name": "skill-md",
@@ -110,6 +110,12 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
+          "name": "ai-skill",
+          "displayName": "ai-skill",
+          "description": "",
+          "url": "https://github.com/topics/ai-skill"
+        },
+        {
           "name": "learning-by-doing",
           "displayName": "Learning by Doing",
           "description": "Learn skills through hands-on practice, real-world experience, and active problem solving.",
@@ -122,22 +128,16 @@
           "url": "https://github.com/topics/openclaw-skill"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
           "name": "openclaw-skills",
           "displayName": "openclaw-skills",
           "description": "",
           "url": "https://github.com/topics/openclaw-skills"
+        },
+        {
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/topics/skills-sh"
         },
         {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
+          "name": "workbuddy-skill",
+          "displayName": "workbuddy-skill",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skill"
         },
         {
           "name": "alexa-skill",
@@ -163,16 +163,16 @@
           "url": "https://github.com/topics/alexa-skill"
         },
         {
-          "name": "workbuddy-skill",
-          "displayName": "workbuddy-skill",
-          "description": "",
-          "url": "https://github.com/topics/workbuddy-skill"
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
         },
         {
           "name": "qoder-skill",
@@ -193,16 +193,16 @@
           "url": "https://github.com/topics/workbuddy-skills"
         },
         {
+          "name": "sports",
+          "displayName": "Sports",
+          "description": "Any physical activity or a game featuring skills or fitness.",
+          "url": "https://github.com/topics/sports"
+        },
+        {
           "name": "hermes-skill",
           "displayName": "hermes-skill",
           "description": "",
           "url": "https://github.com/topics/hermes-skill"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
         }
       ]
     }
@@ -281,24 +281,28 @@
       "url": "https://github.com/topics/skill-md"
     },
     {
-      "name": "openclaw-skill",
-      "url": "https://github.com/topics/openclaw-skill"
-    },
-    {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill"
+    },
+    {
+      "name": "openclaw-skill",
+      "url": "https://github.com/topics/openclaw-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
+    },
+    {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw"
     },
     {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
     },
     {
       "name": "qoder-skill",
@@ -315,10 +319,6 @@
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill"
-    },
-    {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
     }
   ],
   "topics": [
@@ -326,168 +326,175 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 90,
-      "stars": 4195169
+      "activeRepositories": 89,
+      "stars": 4206209
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
       "activeRepositories": 82,
-      "stars": 2624340
+      "stars": 2628690
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 85,
-      "stars": 1699765
+      "activeRepositories": 84,
+      "stars": 1705490
     },
     {
       "name": "skill",
       "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 53,
-      "stars": 563560
+      "activeRepositories": 51,
+      "stars": 564419
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 73,
-      "stars": 498040
+      "activeRepositories": 71,
+      "stars": 500058
     },
     {
       "name": "codex-skills",
       "url": "https://github.com/topics/codex-skills",
       "repositories": 100,
-      "activeRepositories": 70,
-      "stars": 451002
+      "activeRepositories": 69,
+      "stars": 452035
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 61,
-      "stars": 247749
+      "activeRepositories": 59,
+      "stars": 249043
     },
     {
       "name": "ai-skills",
       "url": "https://github.com/topics/ai-skills",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 243751
+      "activeRepositories": 60,
+      "stars": 244497
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 91,
       "activeRepositories": 47,
-      "stars": 256039
+      "stars": 256196
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 52,
-      "activeRepositories": 42,
-      "stars": 65473
+      "repositories": 55,
+      "activeRepositories": 46,
+      "stars": 65853
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 31,
-      "activeRepositories": 21,
-      "stars": 84237
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 84459
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 131859
+      "stars": 132783
     },
     {
       "name": "claude-skill",
       "url": "https://github.com/topics/claude-skill",
       "repositories": 30,
       "activeRepositories": 14,
-      "stars": 120888
+      "stars": 121163
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
-      "activeRepositories": 25,
-      "stars": 112127
+      "activeRepositories": 24,
+      "stars": 112503
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 79130
+      "stars": 79361
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 13,
-      "stars": 33699
+      "stars": 33783
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
       "activeRepositories": 18,
-      "stars": 32098
+      "stars": 32141
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
       "repositories": 30,
       "activeRepositories": 20,
-      "stars": 5405
+      "stars": 5411
     },
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill",
       "repositories": 28,
       "activeRepositories": 15,
-      "stars": 52366
+      "stars": 52493
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1597840
+      "stars": 1602180
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 20,
-      "activeRepositories": 13,
-      "stars": 5238
+      "activeRepositories": 12,
+      "stars": 5265
     },
     {
       "name": "workbuddy-skills",
       "url": "https://github.com/topics/workbuddy-skills",
       "repositories": 18,
-      "activeRepositories": 17,
-      "stars": 1062
+      "activeRepositories": 16,
+      "stars": 1066
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 556
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 17,
-      "activeRepositories": 17,
+      "repositories": 16,
+      "activeRepositories": 16,
       "stars": 60
     },
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill",
-      "repositories": 16,
-      "activeRepositories": 16,
+      "repositories": 15,
+      "activeRepositories": 15,
       "stars": 240
     },
     {
@@ -509,32 +516,32 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 67
+      "count": 70
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 559
+      "count": 569
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 108
+      "count": 107
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 251
+      "count": 259
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 70
+      "count": 69
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 140
+      "count": 139
     },
     {
       "name": "自动化",
@@ -544,7 +551,7 @@
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 42
+      "count": 44
     },
     {
       "name": "记忆与上下文",
@@ -554,12 +561,12 @@
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 300
+      "count": 301
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 79
+      "count": 80
     },
     {
       "name": "技能开发",
@@ -574,12 +581,12 @@
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 326
     }
   ],
   "skills": [
     {
-      "rank": 44,
+      "rank": 43,
       "id": 1097346685,
       "name": "impeccable",
       "fullName": "pbakaus/impeccable",
@@ -599,10 +606,10 @@
       "installCommand": "npx impeccable install",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 127429,
-      "score": 156.5,
+      "stars": 127848,
+      "score": 156.6,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:08:31Z",
+      "pushedAt": "2026-12-18T04:50:43Z",
       "sourceTopics": [
         "agent-skills"
       ],
@@ -625,7 +632,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 137,
+      "rank": 133,
       "id": 1438623288,
       "name": "unslop",
       "fullName": "heydamir/unslop",
@@ -645,8 +652,8 @@
       "installCommand": "claude plugin install unslop --marketplace heydamir/unslop",
       "language": "JavaScript",
       "license": "CC-BY-4.0",
-      "stars": 31000,
-      "score": 145.8,
+      "stars": 31362,
+      "score": 145.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-11T13:43:48Z",
       "sourceTopics": [],
@@ -667,7 +674,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 211,
+      "rank": 212,
       "id": 655515393,
       "name": "CopilotKit",
       "fullName": "CopilotKit/CopilotKit",
@@ -687,10 +694,10 @@
       "installCommand": "npx create-ag-ui-app my-agent-app",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 39307,
+      "stars": 39319,
       "score": 140.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T15:12:50Z",
+      "pushedAt": "2026-12-17T18:52:22Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -709,7 +716,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 215,
+      "rank": 216,
       "id": 1129930192,
       "name": "ui-skills",
       "fullName": "ibelick/ui-skills",
@@ -729,7 +736,7 @@
       "installCommand": "npx ui-skills start\nnpx ui-skills categories\nnpx ui-skills list --category motion",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 12356,
+      "stars": 12392,
       "score": 140.2,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T06:39:15Z",
@@ -770,10 +777,10 @@
       "installCommand": "git clone https://github.com/solidjs/solid.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 37115,
+      "stars": 37121,
       "score": 139.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:34:42Z",
+      "pushedAt": "2026-12-18T02:03:16Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -809,10 +816,10 @@
       "installCommand": "npx @openuidev/cli@latest create --name genui-chat-app",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 24234,
-      "score": 135.2,
+      "stars": 24348,
+      "score": 135.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T12:54:58Z",
+      "pushedAt": "2026-12-18T04:48:10Z",
       "sourceTopics": [],
       "platforms": [
         "Cursor",
@@ -830,7 +837,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 340,
+      "rank": 341,
       "id": 306366900,
       "name": "casdoor",
       "fullName": "casdoor/casdoor",
@@ -850,7 +857,7 @@
       "installCommand": "git clone https://github.com/casdoor/casdoor.git\ncd casdoor",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 15112,
+      "stars": 15122,
       "score": 134.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T13:11:49Z",
@@ -871,7 +878,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 342,
+      "rank": 344,
       "id": 1217396442,
       "name": "transitions.dev",
       "fullName": "Jakubantalik/transitions.dev",
@@ -891,10 +898,10 @@
       "installCommand": "npx transitions-dev add card-resize      # free, no account needed\nnpx transitions-dev add --free           # every free transition at once\nnpx transitions-dev list                 # see everything available",
       "language": "HTML",
       "license": "NOASSERTION",
-      "stars": 6915,
+      "stars": 6939,
       "score": 134.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T10:02:19Z",
+      "pushedAt": "2026-12-17T09:57:07Z",
       "sourceTopics": [
         "skill"
       ],
@@ -914,7 +921,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 346,
+      "rank": 345,
       "id": 1396939768,
       "name": "oil-ui",
       "fullName": "oil-oil/oil-ui",
@@ -934,8 +941,8 @@
       "installCommand": "npx skills add oil-oil/oil-ui --skill oil-ui",
       "language": "Python",
       "license": "MIT",
-      "stars": 4678,
-      "score": 134.1,
+      "stars": 4703,
+      "score": 134.2,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T09:01:06Z",
       "sourceTopics": [
@@ -958,7 +965,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 370,
+      "rank": 368,
       "id": 1168827461,
       "name": "apple-design-skill",
       "fullName": "dickwu/apple-design-skill",
@@ -978,8 +985,8 @@
       "installCommand": "npx skills add dickwu/apple-design-skill",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 8595,
-      "score": 132.4,
+      "stars": 8725,
+      "score": 132.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T15:34:48Z",
       "sourceTopics": [],
@@ -1002,7 +1009,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 371,
+      "rank": 373,
       "id": 1145158024,
       "name": "skills",
       "fullName": "wondelai/skills",
@@ -1022,8 +1029,8 @@
       "installCommand": "git clone https://github.com/wondelai/skills.git",
       "language": "Shell",
       "license": "MIT",
-      "stars": 3530,
-      "score": 132.2,
+      "stars": 3567,
+      "score": 132.3,
       "activity": "本月活跃",
       "pushedAt": "2026-11-30T18:38:27Z",
       "sourceTopics": [
@@ -1049,7 +1056,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 425,
+      "rank": 415,
       "id": 1451803034,
       "name": "unslop-anything",
       "fullName": "erkamyaman/unslop-anything",
@@ -1069,10 +1076,10 @@
       "installCommand": "npx unslop-anything",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 4263,
-      "score": 129.1,
+      "stars": 4517,
+      "score": 129.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T20:50:05Z",
+      "pushedAt": "2026-12-17T17:18:56Z",
       "sourceTopics": [
         "claude-skills"
       ],
@@ -1115,10 +1122,10 @@
       "installCommand": "brew tap zseven-w/openpencil\nbrew trust --tap zseven-w/openpencil\nbrew install --cask openpencil",
       "language": "Rust",
       "license": "MIT",
-      "stars": 7630,
+      "stars": 7642,
       "score": 127.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:26:50Z",
+      "pushedAt": "2026-12-18T01:58:05Z",
       "sourceTopics": [
         "skill"
       ],
@@ -1141,7 +1148,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 508,
+      "rank": 511,
       "id": 1434724807,
       "name": "ui",
       "fullName": "vercel-labs/ui",
@@ -1161,10 +1168,10 @@
       "installCommand": "npm install @ui-sdk/react @ui-sdk/core",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 9084,
+      "stars": 9117,
       "score": 125,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T03:49:44Z",
+      "pushedAt": "2026-12-18T04:51:06Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1180,92 +1187,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 555,
-      "id": 1268895491,
-      "name": "threejs-game-skills",
-      "fullName": "majidmanzarpour/threejs-game-skills",
-      "owner": "majidmanzarpour",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/13189110?v=4",
-      "url": "https://github.com/majidmanzarpour/threejs-game-skills",
-      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
-      "summary": "threejs-game-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx skills add majidmanzarpour/threejs-game-skills --skill '*' -a codex -g -y",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 3820,
-      "score": 124,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-10T05:26:55Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Gemini CLI",
-        "Antigravity"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/majidmanzarpour/threejs-game-skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/majidmanzarpour__threejs__game__skills.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 575,
-      "id": 1211361116,
-      "name": "design-extract",
-      "fullName": "Manavarya09/design-extract",
-      "owner": "Manavarya09",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/144777973?v=4",
-      "url": "https://github.com/Manavarya09/design-extract",
-      "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
-      "summary": "design-extract：面向安全审计、漏洞研究与风险检查，为 Agent 提供可复用的安全工作流。适合在 Claude、Cursor、Gemini CLI 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx designlang stripe.com      # free, MIT, no account, Node 20+",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 5342,
-      "score": 123.5,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-09T06:27:50Z",
-      "sourceTopics": [
-        "skills-sh"
-      ],
-      "platforms": [
-        "Claude",
-        "Cursor",
-        "Gemini CLI"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/Manavarya09/design-extract",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/manavarya09__design__extract.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 621,
+      "rank": 622,
       "id": 1264478656,
       "name": "effective-html",
       "fullName": "plannotator/effective-html",
@@ -1285,7 +1207,7 @@
       "installCommand": "npx skills add plannotator/effective-html",
       "language": "HTML",
       "license": "MIT",
-      "stars": 4445,
+      "stars": 4453,
       "score": 122.6,
       "activity": "本月活跃",
       "pushedAt": "2026-11-24T04:30:08Z",
@@ -1307,7 +1229,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 625,
+      "rank": 626,
       "id": 428329515,
       "name": "ui",
       "fullName": "nuxt/ui",
@@ -1327,10 +1249,10 @@
       "installCommand": "git clone https://github.com/nuxt/ui.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 7144,
+      "stars": 7148,
       "score": 122.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T16:45:29Z",
+      "pushedAt": "2026-12-17T16:44:28Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1346,7 +1268,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 629,
+      "rank": 631,
       "id": 44896762,
       "name": "CYLTabBarController",
       "fullName": "ChenYilong/CYLTabBarController",
@@ -1369,7 +1291,7 @@
       "stars": 7083,
       "score": 122.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:28:49Z",
+      "pushedAt": "2026-12-18T04:27:22Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1382,51 +1304,10 @@
       },
       "detailPath": "data/details/chenyilong__cyltabbarcontroller.json",
       "catalogStatus": "active",
-      "catalogDelta": "new"
-    },
-    {
-      "rank": 631,
-      "id": 935450522,
-      "name": "magic-mcp",
-      "fullName": "21st-dev/magic-mcp",
-      "owner": "21st-dev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/199367026?v=4",
-      "url": "https://github.com/21st-dev/magic-mcp",
-      "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
-      "summary": "magic-mcp：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx @21st-dev/cli@latest init --client cursor   # or: claude | vscode | windsurf | codex",
-      "language": "TypeScript",
-      "license": "ISC",
-      "stars": 7081,
-      "score": 122.4,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-09T21:09:03Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/21st-dev/magic-mcp",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/21st__dev__magic__mcp.json",
-      "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 718,
+      "rank": 721,
       "id": 1183286798,
       "name": "ux-ui-agent-skills",
       "fullName": "plugin87/ux-ui-agent-skills",
@@ -1446,8 +1327,8 @@
       "installCommand": "`uninstall` also deletes the plugin's data folder, which holds the gate\nreceipts and the `/observe` history.\n**34 of the gates open a real browser.** They use the Chrome installed on the",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 3321,
-      "score": 119.5,
+      "stars": 3328,
+      "score": 119.6,
       "activity": "本月活跃",
       "pushedAt": "2026-11-18T07:37:51Z",
       "sourceTopics": [
@@ -1492,8 +1373,8 @@
       "installCommand": "npx skills add LottieFiles/motion-design-skill",
       "language": "",
       "license": "MIT",
-      "stars": 4642,
-      "score": 119,
+      "stars": 4690,
+      "score": 119.1,
       "activity": "本月活跃",
       "pushedAt": "2026-11-23T05:09:46Z",
       "sourceTopics": [],
@@ -1514,7 +1395,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 796,
+      "rank": 795,
       "id": 609878949,
       "name": "leafer-ui",
       "fullName": "leaferjs/leafer-ui",
@@ -1553,7 +1434,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 816,
+      "rank": 819,
       "id": 1180226026,
       "name": "OpenIntelligentUI",
       "fullName": "CopilotKit/OpenIntelligentUI",
@@ -1573,7 +1454,7 @@
       "installCommand": "git clone https://github.com/CopilotKit/OpenIntelligentUI.git\ncd OpenIntelligentUI\nmake setup",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4398,
+      "stars": 4403,
       "score": 117.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T05:16:39Z",
@@ -1592,15 +1473,15 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 834,
+      "rank": 833,
       "id": 1101924225,
       "name": "dembrandt",
       "fullName": "dembrandt/dembrandt",
       "owner": "dembrandt",
       "avatarUrl": "https://avatars.githubusercontent.com/u/247836031?v=4",
       "url": "https://github.com/dembrandt/dembrandt",
-      "description": "Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.",
-      "summary": "dembrandt：秒级提取任意网站的系统：标志、色彩、排版、边框等。只需一键。适合在 Claude、Cursor、GitHub Copilot 相关工作流里先做选型判断。",
+      "description": "Extract any website's design system in one command: DESIGN.md, design tokens, shadcn/ui and Tailwind themes. CLI and MCP server.",
+      "summary": "dembrandt：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Cursor、GitHub Copilot 相关工作流里先做选型判断。",
       "category": "UI设计",
       "categoryConfidence": "高",
       "scenarios": [
@@ -1612,10 +1493,10 @@
       "installCommand": "npm install -g dembrandt\ndembrandt dembrandt.com",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4301,
-      "score": 117.2,
+      "stars": 4319,
+      "score": 117.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T23:24:28Z",
+      "pushedAt": "2026-12-17T16:26:24Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1633,7 +1514,88 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 873,
+      "rank": 849,
+      "id": 1268895491,
+      "name": "threejs-game-skills",
+      "fullName": "majidmanzarpour/threejs-game-skills",
+      "owner": "majidmanzarpour",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/13189110?v=4",
+      "url": "https://github.com/majidmanzarpour/threejs-game-skills",
+      "description": "Agent skills for building playable, polished Three.js browser games with gameplay, AAA-style graphics, UI, QA, and optional AI-generated 3D, image, and audio assets.",
+      "summary": "threejs-game-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/majidmanzarpour/threejs-game-skills.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 3838,
+      "score": 117,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-10T05:26:55Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/majidmanzarpour/threejs-game-skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/majidmanzarpour__threejs__game__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 877,
+      "id": 1211361116,
+      "name": "design-extract",
+      "fullName": "Manavarya09/design-extract",
+      "owner": "Manavarya09",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/144777973?v=4",
+      "url": "https://github.com/Manavarya09/design-extract",
+      "description": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/Windsurf, multi-platform emitters (iOS SwiftUI, Android Compose, Flutter, WordPress), Tailwind v4, Figma variables, shadcn/ui, CSS health audit, WCAG remediation, Chrome extension. MIT, Playwright, Node 20+.",
+      "summary": "design-extract：面向安全审计、漏洞研究与风险检查，为 Agent 提供可复用的安全工作流。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/Manavarya09/design-extract.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 5350,
+      "score": 116.5,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-09T06:27:50Z",
+      "sourceTopics": [
+        "skills-sh"
+      ],
+      "platforms": [
+        "Claude",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Manavarya09/design-extract",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/manavarya09__design__extract.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 882,
       "id": 295737485,
       "name": "erupt",
       "fullName": "erupts/erupt",
@@ -1672,7 +1634,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 876,
+      "rank": 885,
       "id": 1163112839,
       "name": "ai-news-radar",
       "fullName": "LearnPrompt/ai-news-radar",
@@ -1692,10 +1654,10 @@
       "installCommand": "git clone https://github.com/LearnPrompt/ai-news-radar.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 1849,
+      "stars": 1848,
       "score": 116.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T03:30:46Z",
+      "pushedAt": "2026-12-18T02:36:29Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1711,7 +1673,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 909,
+      "rank": 921,
       "id": 713376647,
       "name": "next-shadcn-dashboard-starter",
       "fullName": "Kiranism/next-shadcn-dashboard-starter",
@@ -1731,7 +1693,7 @@
       "installCommand": "git clone https://github.com/Kiranism/next-shadcn-dashboard-starter.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 7392,
+      "stars": 7394,
       "score": 115.9,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T22:49:21Z",
@@ -1750,7 +1712,47 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 946,
+      "rank": 953,
+      "id": 935450522,
+      "name": "magic-mcp",
+      "fullName": "21st-dev/magic-mcp",
+      "owner": "21st-dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/199367026?v=4",
+      "url": "https://github.com/21st-dev/magic-mcp",
+      "description": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish your own — right from your editor. Magic MCP is now the 21st MCP; this package keeps old configs working. Setup: 21st.dev/mcp",
+      "summary": "magic-mcp：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/21st-dev/magic-mcp.git",
+      "language": "TypeScript",
+      "license": "ISC",
+      "stars": 7108,
+      "score": 115.5,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-09T21:09:03Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/21st-dev/magic-mcp",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/21st__dev__magic__mcp.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 955,
       "id": 1070285775,
       "name": "figma-console-mcp",
       "fullName": "southleft/figma-console-mcp",
@@ -1770,8 +1772,8 @@
       "installCommand": "git clone https://github.com/southleft/figma-console-mcp.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 3619,
-      "score": 115.4,
+      "stars": 3629,
+      "score": 115.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T19:34:15Z",
       "sourceTopics": [],
@@ -1789,7 +1791,47 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 985,
+      "rank": 972,
+      "id": 1457605310,
+      "name": "antialgorithm",
+      "fullName": "mankidev/antialgorithm",
+      "owner": "mankidev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/220589404?v=4",
+      "url": "https://github.com/mankidev/antialgorithm",
+      "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
+      "summary": "antialgorithm：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/mankidev/antialgorithm.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 1653,
+      "score": 115.3,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-13T08:27:50Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/mankidev/antialgorithm",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/mankidev__antialgorithm.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 992,
       "id": 1076571787,
       "name": "COG-second-brain",
       "fullName": "huytieu/COG-second-brain",
@@ -1809,7 +1851,7 @@
       "installCommand": "git clone https://github.com/huytieu/COG-second-brain.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 1592,
+      "stars": 1594,
       "score": 114.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T09:04:33Z",
@@ -1831,7 +1873,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1049,
+      "rank": 1054,
       "id": 940022909,
       "name": "reui",
       "fullName": "keenthemes/reui",
@@ -1851,8 +1893,8 @@
       "installCommand": "git clone https://github.com/keenthemes/reui.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4598,
-      "score": 110.9,
+      "stars": 4610,
+      "score": 111,
       "activity": "本月活跃",
       "pushedAt": "2026-12-07T10:14:10Z",
       "sourceTopics": [],
@@ -1870,7 +1912,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1094,
+      "rank": 1098,
       "id": 1152166697,
       "name": "claude-devtools",
       "fullName": "matt1398/claude-devtools",
@@ -1890,7 +1932,7 @@
       "installCommand": "git clone https://github.com/matt1398/claude-devtools.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4077,
+      "stars": 4088,
       "score": 109.7,
       "activity": "本月活跃",
       "pushedAt": "2026-11-28T08:40:34Z",
@@ -1909,7 +1951,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1127,
+      "rank": 1134,
       "id": 824433284,
       "name": "intentui",
       "fullName": "irsyadadl/intentui",
@@ -1932,7 +1974,7 @@
       "stars": 1980,
       "score": 109.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T11:58:56Z",
+      "pushedAt": "2026-12-17T21:19:00Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1948,7 +1990,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1136,
+      "rank": 1142,
       "id": 983515771,
       "name": "trpc-agent-go",
       "fullName": "trpc-group/trpc-agent-go",
@@ -1968,10 +2010,10 @@
       "installCommand": "git clone https://github.com/trpc-group/trpc-agent-go.git",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 1970,
+      "stars": 1973,
       "score": 109.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:04:35Z",
+      "pushedAt": "2026-12-18T02:44:44Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1987,7 +2029,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1173,
+      "rank": 1176,
       "id": 88523356,
       "name": "DevExtreme",
       "fullName": "DevExpress/DevExtreme",
@@ -2007,10 +2049,10 @@
       "installCommand": "git clone https://github.com/DevExpress/DevExtreme.git",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 1912,
+      "stars": 1910,
       "score": 108.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:55:21Z",
+      "pushedAt": "2026-12-17T14:58:43Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -2026,7 +2068,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1260,
+      "rank": 1262,
       "id": 1273558528,
       "name": "figwright",
       "fullName": "awdr74100/figwright",
@@ -2046,10 +2088,10 @@
       "installCommand": "git clone https://github.com/awdr74100/figwright.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 1754,
-      "score": 107.9,
+      "stars": 1765,
+      "score": 108,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:17:52Z",
+      "pushedAt": "2026-12-17T19:41:05Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -2067,7 +2109,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1291,
+      "rank": 1296,
       "id": 121079935,
       "name": "form-create",
       "fullName": "xaboy/form-create",
@@ -2087,7 +2129,7 @@
       "installCommand": "git clone https://github.com/xaboy/form-create.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 7127,
+      "stars": 7128,
       "score": 107.5,
       "activity": "近期活跃",
       "pushedAt": "2026-11-03T10:31:47Z",
@@ -2106,7 +2148,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1305,
+      "rank": 1297,
       "id": 1460814476,
       "name": "open-artifacts",
       "fullName": "openartifactsai/open-artifacts",
@@ -2126,10 +2168,10 @@
       "installCommand": "git clone https://github.com/openartifactsai/open-artifacts.git",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 1662,
-      "score": 107.4,
+      "stars": 1693,
+      "score": 107.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:57:22Z",
+      "pushedAt": "2026-12-18T05:31:47Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -2148,7 +2190,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1340,
+      "rank": 1339,
       "id": 1354117265,
       "name": "boardui",
       "fullName": "BoardUI/boardui",
@@ -2168,8 +2210,8 @@
       "installCommand": "git clone https://github.com/BoardUI/boardui.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 1590,
-      "score": 106.9,
+      "stars": 1609,
+      "score": 107,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T17:38:58Z",
       "sourceTopics": [],
@@ -2184,10 +2226,10 @@
       },
       "detailPath": "data/details/boardui__boardui.json",
       "catalogStatus": "active",
-      "catalogDelta": "new"
+      "catalogDelta": "stable"
     },
     {
-      "rank": 1345,
+      "rank": 1351,
       "id": 492526669,
       "name": "preline",
       "fullName": "htmlstreamofficial/preline",
@@ -2207,7 +2249,7 @@
       "installCommand": "git clone https://github.com/htmlstreamofficial/preline.git",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 6569,
+      "stars": 6570,
       "score": 106.6,
       "activity": "近期活跃",
       "pushedAt": "2026-11-11T17:46:56Z",
@@ -2226,7 +2268,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1385,
+      "rank": 1393,
       "id": 1289594768,
       "name": "redaktura-skills",
       "fullName": "N1arko/redaktura-skills",
@@ -2246,7 +2288,7 @@
       "installCommand": "git clone https://github.com/N1arko/redaktura-skills.git",
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "stars": 347,
+      "stars": 349,
       "score": 103.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T13:21:29Z",
@@ -2268,7 +2310,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1405,
+      "rank": 1414,
       "id": 194870085,
       "name": "retentioneering-tools",
       "fullName": "retentioneering/retentioneering-tools",
@@ -2307,7 +2349,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1462,
+      "rank": 1472,
       "id": 1218446841,
       "name": "shieldcn",
       "fullName": "jal-co/shieldcn",
@@ -2330,7 +2372,7 @@
       "stars": 973,
       "score": 101.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T06:17:21Z",
+      "pushedAt": "2026-12-17T06:17:57Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -2346,7 +2388,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1478,
+      "rank": 1488,
       "id": 1302172683,
       "name": "channels-sdk",
       "fullName": "CopilotKit/channels-sdk",
@@ -2385,7 +2427,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1481,
+      "rank": 1491,
       "id": 1333100071,
       "name": "dsh-vision-toolkit",
       "fullName": "Anionex/dsh-vision-toolkit",
@@ -2405,7 +2447,7 @@
       "installCommand": "git clone https://github.com/Anionex/dsh-vision-toolkit.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 957,
+      "stars": 958,
       "score": 101.7,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T05:40:24Z",
@@ -2424,7 +2466,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1515,
+      "rank": 1525,
       "id": 1219690829,
       "name": "draw-ui",
       "fullName": "oil-oil/draw-ui",
@@ -2466,7 +2508,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1519,
+      "rank": 1528,
       "id": 1419078245,
       "name": "open-claude-ui",
       "fullName": "Caho1/open-claude-ui",
@@ -2486,7 +2528,7 @@
       "installCommand": "git clone https://github.com/Caho1/open-claude-ui.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 1838,
+      "stars": 1839,
       "score": 101.4,
       "activity": "本月活跃",
       "pushedAt": "2026-12-07T04:47:24Z",
@@ -2505,7 +2547,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1551,
+      "rank": 1552,
       "id": 1260601088,
       "name": "opensourceui",
       "fullName": "bidyut10/opensourceui",
@@ -2525,8 +2567,8 @@
       "installCommand": "git clone https://github.com/bidyut10/opensourceui.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 914,
-      "score": 101.2,
+      "stars": 921,
+      "score": 101.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T22:11:27Z",
       "sourceTopics": [],
@@ -2544,7 +2586,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1587,
+      "rank": 1589,
       "id": 1337347330,
       "name": "dsh-mobile",
       "fullName": "Clarklevis1995/dsh-mobile",
@@ -2564,8 +2606,8 @@
       "installCommand": "git clone https://github.com/Clarklevis1995/dsh-mobile.git",
       "language": "Kotlin",
       "license": "MIT",
-      "stars": 894,
-      "score": 100.9,
+      "stars": 895,
+      "score": 101,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T01:40:39Z",
       "sourceTopics": [],
@@ -2583,7 +2625,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1613,
+      "rank": 1598,
       "id": 1472852514,
       "name": "agy-lab",
       "fullName": "Fanch-hui/agy-lab",
@@ -2603,10 +2645,10 @@
       "installCommand": "git clone https://github.com/Fanch-hui/agy-lab.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 873,
-      "score": 100.7,
+      "stars": 892,
+      "score": 100.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:44:27Z",
+      "pushedAt": "2026-12-17T17:27:58Z",
       "sourceTopics": [],
       "platforms": [
         "Antigravity"
@@ -2622,7 +2664,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1647,
+      "rank": 1653,
       "id": 1215063486,
       "name": "dembrandt-skills",
       "fullName": "dembrandt/dembrandt-skills",
@@ -2645,7 +2687,7 @@
       "stars": 264,
       "score": 100.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-15T20:23:21Z",
+      "pushedAt": "2026-12-17T19:34:12Z",
       "sourceTopics": [
         "skills-sh"
       ],
@@ -2666,7 +2708,49 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1662,
+      "rank": 1663,
+      "id": 1408882799,
+      "name": "roblox-ai-skills",
+      "fullName": "SyphoDev-yt/roblox-ai-skills",
+      "owner": "SyphoDev-yt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/336910157?v=4",
+      "url": "https://github.com/SyphoDev-yt/roblox-ai-skills",
+      "description": "Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent skills to make Roblox games with AI - Luau code, UI, maps, 3D models, VFX, SFX, animation, cutscenes, game ideas, analytics. From SyphoDev on YouTube.",
+      "summary": "roblox-ai-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/SyphoDev-yt/roblox-ai-skills.git",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 384,
+      "score": 100.3,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-10T16:52:14Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Gemini CLI"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/SyphoDev-yt/roblox-ai-skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/syphodev__yt__roblox__ai__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1668,
       "id": 1126322626,
       "name": "ui-ux-pro-max-skill-cn",
       "fullName": "bbylw/ui-ux-pro-max-skill-cn",
@@ -2705,49 +2789,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1667,
-      "id": 1408882799,
-      "name": "roblox-ai-skills",
-      "fullName": "SyphoDev-yt/roblox-ai-skills",
-      "owner": "SyphoDev-yt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/336910157?v=4",
-      "url": "https://github.com/SyphoDev-yt/roblox-ai-skills",
-      "description": "Free Roblox AI skills for Claude Code (also Codex, Cursor, Gemini CLI): 18 agent skills to make Roblox games with AI - Luau code, UI, maps, 3D models, VFX, SFX, animation, cutscenes, game ideas, analytics. From SyphoDev on YouTube.",
-      "summary": "roblox-ai-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/SyphoDev-yt/roblox-ai-skills.git",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "stars": 375,
-      "score": 100.1,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-10T16:52:14Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor",
-        "Gemini CLI"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/SyphoDev-yt/roblox-ai-skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/syphodev__yt__roblox__ai__skills.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1680,
+      "rank": 1683,
       "id": 1113746923,
       "name": "tock",
       "fullName": "kriuchkov/tock",
@@ -2767,10 +2809,10 @@
       "installCommand": "git clone https://github.com/kriuchkov/tock.git",
       "language": "Go",
       "license": "GPL-3.0",
-      "stars": 517,
+      "stars": 518,
       "score": 99.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T01:13:11Z",
+      "pushedAt": "2026-12-17T07:37:36Z",
       "sourceTopics": [
         "openclaw-skill"
       ],
@@ -2788,7 +2830,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1685,
+      "rank": 1688,
       "id": 1208451003,
       "name": "hue",
       "fullName": "dominikmartn/hue",
@@ -2830,6 +2872,49 @@
       "catalogDelta": "stable"
     },
     {
+      "rank": 1719,
+      "id": 1171056549,
+      "name": "symfony-ux-skills",
+      "fullName": "smnandre/symfony-ux-skills",
+      "owner": "smnandre",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/1359581?v=4",
+      "url": "https://github.com/smnandre/symfony-ux-skills",
+      "description": "Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps",
+      "summary": "symfony-ux-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/smnandre/symfony-ux-skills.git",
+      "language": "",
+      "license": "MIT",
+      "stars": 194,
+      "score": 97.4,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T19:42:41Z",
+      "sourceTopics": [
+        "codex-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Gemini CLI"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/smnandre/symfony-ux-skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/smnandre__symfony__ux__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
       "rank": 1762,
       "id": 1188851946,
       "name": "skill.color-expert",
@@ -2850,7 +2935,7 @@
       "installCommand": "git clone https://github.com/meodai/skill.color-expert.git",
       "language": "Shell",
       "license": "CC-BY-4.0",
-      "stars": 705,
+      "stars": 708,
       "score": 95.5,
       "activity": "近期活跃",
       "pushedAt": "2026-10-21T11:48:29Z",
@@ -2874,7 +2959,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1860,
+      "rank": 1856,
       "id": 1408011967,
       "name": "Genjustsu-Open-Source-Workflow",
       "fullName": "sirioberati/Genjustsu-Open-Source-Workflow",
@@ -2894,7 +2979,7 @@
       "installCommand": "git clone https://github.com/sirioberati/Genjustsu-Open-Source-Workflow.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 1780,
+      "stars": 1782,
       "score": 93.1,
       "activity": "近期活跃",
       "pushedAt": "2026-10-08T20:54:22Z",
@@ -2913,7 +2998,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1877,
+      "rank": 1876,
       "id": 1360367824,
       "name": "second-brain-os",
       "fullName": "undefined-ui/second-brain-os",
@@ -2933,7 +3018,7 @@
       "installCommand": "git clone https://github.com/undefined-ui/second-brain-os.git",
       "language": "HTML",
       "license": "MIT",
-      "stars": 1703,
+      "stars": 1707,
       "score": 92.6,
       "activity": "近期活跃",
       "pushedAt": "2026-11-03T21:52:55Z",
@@ -2952,7 +3037,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1910,
+      "rank": 1914,
       "id": 1189432033,
       "name": "design-dna",
       "fullName": "zanwei/design-dna",
@@ -2972,7 +3057,7 @@
       "installCommand": "git clone https://github.com/zanwei/design-dna.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 2241,
+      "stars": 2247,
       "score": 91.5,
       "activity": "活跃",
       "pushedAt": "2026-08-28T01:58:49Z",
@@ -2995,50 +3080,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1931,
-      "id": 1171056549,
-      "name": "symfony-ux-skills",
-      "fullName": "smnandre/symfony-ux-skills",
-      "owner": "smnandre",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/1359581?v=4",
-      "url": "https://github.com/smnandre/symfony-ux-skills",
-      "description": "Symfony UX Agent Skills for Claude, Gemini, Codex. Live Component, Twig Component, Turbo, Stimulus, Toolkit, Upload, Twig to create modern front-end interfaces in Symfony web apps",
-      "summary": "symfony-ux-skills：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/smnandre/symfony-ux-skills.git",
-      "language": "",
-      "license": "MIT",
-      "stars": 194,
-      "score": 90.4,
-      "activity": "本月活跃",
-      "pushedAt": "2026-12-03T03:44:47Z",
-      "sourceTopics": [
-        "codex-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Gemini CLI"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/smnandre/symfony-ux-skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/smnandre__symfony__ux__skills.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1978,
+      "rank": 1984,
       "id": 1200761629,
       "name": "cinematic-ui",
       "fullName": "akseolabs-seo/cinematic-ui",
@@ -3058,8 +3100,8 @@
       "installCommand": "git clone https://github.com/akseolabs-seo/cinematic-ui.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 150,
-      "score": 87.9,
+      "stars": 152,
+      "score": 88,
       "activity": "本月活跃",
       "pushedAt": "2026-11-29T11:23:33Z",
       "sourceTopics": [
@@ -3081,7 +3123,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2047,
+      "rank": 2055,
       "id": 1188886556,
       "name": "extract-design-system",
       "fullName": "arvindrk/extract-design-system",
@@ -3101,7 +3143,7 @@
       "installCommand": "git clone https://github.com/arvindrk/extract-design-system.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 403,
+      "stars": 404,
       "score": 85.8,
       "activity": "活跃",
       "pushedAt": "2026-09-05T00:23:05Z",
@@ -3125,7 +3167,46 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2088,
+      "rank": 2066,
+      "id": 1136536087,
+      "name": "vibe_figma",
+      "fullName": "vibeflowing-inc/vibe_figma",
+      "owner": "vibeflowing-inc",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/219924072?v=4",
+      "url": "https://github.com/vibeflowing-inc/vibe_figma",
+      "description": "Figma to React Converter",
+      "summary": "vibe_figma：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/vibeflowing-inc/vibe_figma.git",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars": 854,
+      "score": 85.5,
+      "activity": "近期活跃",
+      "pushedAt": "2026-10-09T12:21:22Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/vibeflowing-inc/vibe_figma",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/vibeflowing__inc__vibe__figma.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2095,
       "id": 1425208237,
       "name": "paper-figure-to-figma",
       "fullName": "sidiangongyuan/paper-figure-to-figma",
@@ -3145,8 +3226,8 @@
       "installCommand": "git clone https://github.com/sidiangongyuan/paper-figure-to-figma.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 223,
-      "score": 83.8,
+      "stars": 226,
+      "score": 83.9,
       "activity": "近期活跃",
       "pushedAt": "2026-11-05T03:02:31Z",
       "sourceTopics": [
@@ -3166,7 +3247,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2186,
+      "rank": 2197,
       "id": 1372283288,
       "name": "minimalist-themes-for-hermes",
       "fullName": "mykeura/minimalist-themes-for-hermes",
@@ -3207,7 +3288,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2234,
+      "rank": 2247,
       "id": 1181798050,
       "name": "nextlevelbuilder-ui-ux-pro-max-skill-Public",
       "fullName": "ganavisk/nextlevelbuilder-ui-ux-pro-max-skill-Public",
@@ -3246,7 +3327,48 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2275,
+      "rank": 2281,
+      "id": 1473416603,
+      "name": "after-effects-skill",
+      "fullName": "Vector-Prompt/after-effects-skill",
+      "owner": "Vector-Prompt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/361638826?v=4",
+      "url": "https://github.com/Vector-Prompt/after-effects-skill",
+      "description": "AI Agent Skill for Adobe After Effects ExtendScript (ES3) automation, 3D camera rigging, Glassmorphism & Apple UI motion patterns — by Vector & Prompt.",
+      "summary": "after-effects-skill：帮助改进界面设计、用户体验与视觉质量。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/Vector-Prompt/after-effects-skill.git",
+      "language": "",
+      "license": "Apache-2.0",
+      "stars": 3,
+      "score": 68.7,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T09:04:20Z",
+      "sourceTopics": [
+        "ai-agent-skills"
+      ],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Vector-Prompt/after-effects-skill",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/vector__prompt__after__effects__skill.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2289,
       "id": 1146709144,
       "name": "botmaker",
       "fullName": "jgarzik/botmaker",
@@ -3287,7 +3409,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2329,
+      "rank": 2345,
       "id": 1239610567,
       "name": "Nexus-APCP",
       "fullName": "AybarsBarut/Nexus-APCP",

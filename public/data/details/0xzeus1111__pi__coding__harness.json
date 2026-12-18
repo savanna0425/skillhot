@@ -1,5 +1,5 @@
 {
-  "rank": 2348,
+  "rank": 2359,
   "id": 1467246397,
   "name": "pi-coding-harness",
   "fullName": "0xZeus1111/pi-coding-harness",
@@ -7,11 +7,11 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/71419982?v=4",
   "url": "https://github.com/0xZeus1111/pi-coding-harness",
   "homepage": "https://www.npmjs.com/package/pi-coding-harness",
-  "description": "模型定上限，harness 定下限。把\"完成\"铸成机器判定：deliver.sh 退出码 0，措辞不算，证据才算。",
-  "summary": "pi-coding-harness：模型定上限，harness 定下限。把\"完成\"铸成机器判定：deliver.sh 退出码 0，措辞不算，证据才算。适合在 Claude 相关工作流里先做选型判断。",
+  "description": "模型定上限，harness 定下限。给 AI coding agent 的质量闸门（quality gate）模板：验证闸门 exit 0 才算完成（verification gates，措辞不算、证据才算）、TDD 红绿重构、两道人工审批留痕（spec-driven）、tool-call 拦截护栏（guardrails）、踩坑记忆跨会话复用。语言无关，适配 pi 等 coding agent。",
+  "summary": "pi-coding-harness：模型定上限，harness 定下限。给 AI coding agent 的质量闸门（quality gate）模板：验证闸门 exit 0 才算完成（verification gates，措辞不算、证据才算）、TDD 红绿重构、两道人工审批。适合在 Claude 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/0xZeus1111/pi-coding-harness.git",
   "language": "Shell",
   "license": "MIT",
-  "stars": 3,
+  "stars": 4,
   "forks": 0,
   "openIssues": 5,
-  "score": 60.7,
+  "score": 61.5,
   "activity": "本周活跃",
   "pushedAt": "2026-12-17T05:31:11Z",
-  "updatedAt": "2026-12-17T03:10:39Z",
+  "updatedAt": "2026-12-17T09:26:38Z",
   "createdAt": "2026-11-22T05:34:02Z",
   "sourceTopics": [
     "ai-agent-skills"
@@ -46,7 +46,8 @@
     "developer-tooling",
     "llm",
     "pi",
-    "software-quality"
+    "software-quality",
+    "tdd"
   ],
   "platforms": [
     "Claude"
@@ -60,9 +61,9 @@
   "readmeUrl": "https://github.com/0xZeus1111/pi-coding-harness#readme",
   "detailPath": "data/details/0xzeus1111__pi__coding__harness.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "模型定上限，harness 定下限。把\"完成\"铸成机器判定：deliver.sh 退出码 0，措辞不算，证据才算。",
+    "summary": "模型定上限，harness 定下限。给 AI coding agent 的质量闸门（quality gate）模板：验证闸门 exit 0 才算完成（verification gates，措辞不算、证据才算）、TDD 红绿重构、两道人工审批",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -81,13 +82,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-17T06:03:21.256Z",
-    "sourceHash": "928d58660763fea0",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
+    "sourceHash": "88f451e4744fe31d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "pi-coding-harness：模型定上限，harness 定下限。把\"完成\"铸成机器判定：deliver.sh 退出码 0，措辞不算，证据才算。适合在 Claude 相关工作流里先做选型判断。",
+    "plainIntro": "pi-coding-harness：模型定上限，harness 定下限。给 AI coding agent 的质量闸门（quality gate）模板：验证闸门 exit 0 才算完成（verification gates，措辞不算、证据才算）、TDD 红绿重构、两道人工审批。适合在 Claude 相关工作流里先做选型判断。",
     "whatItIs": "pi-coding-harness 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",

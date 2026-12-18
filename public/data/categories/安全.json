@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2361,
+    "repositories": 2382,
     "sourceTopics": 28,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-09-18",
+    "activeHighStarCutoff": "2026-09-19",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -45,16 +45,16 @@
           "url": "https://github.com/topics/skills"
         },
         {
-          "name": "education",
-          "displayName": "Education",
-          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
-          "url": "https://github.com/topics/education"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "education",
+          "displayName": "Education",
+          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
+          "url": "https://github.com/topics/education"
         },
         {
           "name": "learning",
@@ -80,16 +80,16 @@
       "page": 2,
       "topics": [
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
         },
         {
           "name": "skill-md",
@@ -110,6 +110,12 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
+          "name": "ai-skill",
+          "displayName": "ai-skill",
+          "description": "",
+          "url": "https://github.com/topics/ai-skill"
+        },
+        {
           "name": "learning-by-doing",
           "displayName": "Learning by Doing",
           "description": "Learn skills through hands-on practice, real-world experience, and active problem solving.",
@@ -122,22 +128,16 @@
           "url": "https://github.com/topics/openclaw-skill"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
           "name": "openclaw-skills",
           "displayName": "openclaw-skills",
           "description": "",
           "url": "https://github.com/topics/openclaw-skills"
+        },
+        {
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/topics/skills-sh"
         },
         {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
+          "name": "workbuddy-skill",
+          "displayName": "workbuddy-skill",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skill"
         },
         {
           "name": "alexa-skill",
@@ -163,16 +163,16 @@
           "url": "https://github.com/topics/alexa-skill"
         },
         {
-          "name": "workbuddy-skill",
-          "displayName": "workbuddy-skill",
-          "description": "",
-          "url": "https://github.com/topics/workbuddy-skill"
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
         },
         {
           "name": "qoder-skill",
@@ -193,16 +193,16 @@
           "url": "https://github.com/topics/workbuddy-skills"
         },
         {
+          "name": "sports",
+          "displayName": "Sports",
+          "description": "Any physical activity or a game featuring skills or fitness.",
+          "url": "https://github.com/topics/sports"
+        },
+        {
           "name": "hermes-skill",
           "displayName": "hermes-skill",
           "description": "",
           "url": "https://github.com/topics/hermes-skill"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
         }
       ]
     }
@@ -281,24 +281,28 @@
       "url": "https://github.com/topics/skill-md"
     },
     {
-      "name": "openclaw-skill",
-      "url": "https://github.com/topics/openclaw-skill"
-    },
-    {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill"
+    },
+    {
+      "name": "openclaw-skill",
+      "url": "https://github.com/topics/openclaw-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
+    },
+    {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw"
     },
     {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
     },
     {
       "name": "qoder-skill",
@@ -315,10 +319,6 @@
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill"
-    },
-    {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
     }
   ],
   "topics": [
@@ -326,168 +326,175 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 90,
-      "stars": 4195169
+      "activeRepositories": 89,
+      "stars": 4206209
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
       "activeRepositories": 82,
-      "stars": 2624340
+      "stars": 2628690
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 85,
-      "stars": 1699765
+      "activeRepositories": 84,
+      "stars": 1705490
     },
     {
       "name": "skill",
       "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 53,
-      "stars": 563560
+      "activeRepositories": 51,
+      "stars": 564419
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 73,
-      "stars": 498040
+      "activeRepositories": 71,
+      "stars": 500058
     },
     {
       "name": "codex-skills",
       "url": "https://github.com/topics/codex-skills",
       "repositories": 100,
-      "activeRepositories": 70,
-      "stars": 451002
+      "activeRepositories": 69,
+      "stars": 452035
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 61,
-      "stars": 247749
+      "activeRepositories": 59,
+      "stars": 249043
     },
     {
       "name": "ai-skills",
       "url": "https://github.com/topics/ai-skills",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 243751
+      "activeRepositories": 60,
+      "stars": 244497
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 91,
       "activeRepositories": 47,
-      "stars": 256039
+      "stars": 256196
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 52,
-      "activeRepositories": 42,
-      "stars": 65473
+      "repositories": 55,
+      "activeRepositories": 46,
+      "stars": 65853
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 31,
-      "activeRepositories": 21,
-      "stars": 84237
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 84459
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 131859
+      "stars": 132783
     },
     {
       "name": "claude-skill",
       "url": "https://github.com/topics/claude-skill",
       "repositories": 30,
       "activeRepositories": 14,
-      "stars": 120888
+      "stars": 121163
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
-      "activeRepositories": 25,
-      "stars": 112127
+      "activeRepositories": 24,
+      "stars": 112503
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 79130
+      "stars": 79361
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 13,
-      "stars": 33699
+      "stars": 33783
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
       "activeRepositories": 18,
-      "stars": 32098
+      "stars": 32141
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
       "repositories": 30,
       "activeRepositories": 20,
-      "stars": 5405
+      "stars": 5411
     },
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill",
       "repositories": 28,
       "activeRepositories": 15,
-      "stars": 52366
+      "stars": 52493
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1597840
+      "stars": 1602180
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 20,
-      "activeRepositories": 13,
-      "stars": 5238
+      "activeRepositories": 12,
+      "stars": 5265
     },
     {
       "name": "workbuddy-skills",
       "url": "https://github.com/topics/workbuddy-skills",
       "repositories": 18,
-      "activeRepositories": 17,
-      "stars": 1062
+      "activeRepositories": 16,
+      "stars": 1066
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 556
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 17,
-      "activeRepositories": 17,
+      "repositories": 16,
+      "activeRepositories": 16,
       "stars": 60
     },
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill",
-      "repositories": 16,
-      "activeRepositories": 16,
+      "repositories": 15,
+      "activeRepositories": 15,
       "stars": 240
     },
     {
@@ -509,32 +516,32 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 67
+      "count": 70
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 559
+      "count": 569
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 108
+      "count": 107
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 251
+      "count": 259
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 70
+      "count": 69
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 140
+      "count": 139
     },
     {
       "name": "自动化",
@@ -544,7 +551,7 @@
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 42
+      "count": 44
     },
     {
       "name": "记忆与上下文",
@@ -554,12 +561,12 @@
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 300
+      "count": 301
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 79
+      "count": 80
     },
     {
       "name": "技能开发",
@@ -574,7 +581,7 @@
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 326
     }
   ],
   "skills": [
@@ -599,10 +606,10 @@
       "installCommand": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 88361,
+      "stars": 88622,
       "score": 156.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T14:10:45Z",
+      "pushedAt": "2026-12-17T12:50:39Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -623,7 +630,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 68,
+      "rank": 67,
       "id": 1229774092,
       "name": "Claude-BugHunter",
       "fullName": "elementalsouls/Claude-BugHunter",
@@ -643,10 +650,10 @@
       "installCommand": "git clone https://github.com/elementalsouls/Claude-BugHunter.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 39045,
-      "score": 152.2,
+      "stars": 39281,
+      "score": 152.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:29:10Z",
+      "pushedAt": "2026-12-18T04:28:32Z",
       "sourceTopics": [
         "claude-skills"
       ],
@@ -668,7 +675,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 90,
+      "rank": 89,
       "id": 1187630119,
       "name": "SkillSpector",
       "fullName": "NVIDIA/SkillSpector",
@@ -685,13 +692,13 @@
         "安全合规"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "python -m pip install --upgrade skillspector\npython -m pip install --upgrade 'skillspector[mcp]'",
+      "installCommand": "uv tool install --python 3.13 skillspector\nskillspector --version",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 29907,
+      "stars": 29978,
       "score": 149.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T23:55:16Z",
+      "pushedAt": "2026-12-17T19:51:12Z",
       "sourceTopics": [
         "agent-skills"
       ],
@@ -712,7 +719,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 109,
+      "rank": 108,
       "id": 1032808806,
       "name": "strix",
       "fullName": "usestrix/strix",
@@ -732,7 +739,7 @@
       "installCommand": "npx skills add usestrix/strix",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 80778,
+      "stars": 80910,
       "score": 147.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T16:19:53Z",
@@ -749,49 +756,6 @@
         "videoUrl": ""
       },
       "detailPath": "data/details/usestrix__strix.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 110,
-      "id": 1166506614,
-      "name": "Anthropic-Cybersecurity-Skills",
-      "fullName": "mukul975/Anthropic-Cybersecurity-Skills",
-      "owner": "mukul975",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/42860185?v=4",
-      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-      "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
-      "summary": "Anthropic-Cybersecurity-Skills：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "安全",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "代码审计",
-        "漏洞研究",
-        "安全合规"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx skills add mukul975/Anthropic-Cybersecurity-Skills\ngit clone https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git\ncd Anthropic-Cybersecurity-Skills",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 37651,
-      "score": 147.8,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-10T04:50:04Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor",
-        "Gemini CLI",
-        "GitHub Copilot"
-      ],
-      "skillCount": 1000,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/mukul975/Anthropic-Cybersecurity-Skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/mukul975__anthropic__cybersecurity__skills.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
@@ -816,10 +780,10 @@
       "installCommand": "pip install ifixai\nifixai author reference -o reference.yaml\nifixai validate reference.yaml",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 47486,
+      "stars": 47487,
       "score": 142.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T15:23:10Z",
+      "pushedAt": "2026-12-17T10:55:20Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -838,7 +802,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 192,
+      "rank": 187,
       "id": 1410961834,
       "name": "ARTEX",
       "fullName": "BaaRai/ARTEX",
@@ -858,10 +822,10 @@
       "installCommand": "git clone https://github.com/BaaRai/ARTEX.git\ncd ARTEX\ncp .env.example .env            # set POSTGRES_PASSWORD, ARTEX_RUNNER_TOKEN (and optionally an LLM key)",
       "language": "Go",
       "license": "AGPL-3.0",
-      "stars": 44288,
-      "score": 141.5,
+      "stars": 45329,
+      "score": 141.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:30:35Z",
+      "pushedAt": "2026-12-17T22:08:39Z",
       "sourceTopics": [],
       "platforms": [
         "Cursor"
@@ -877,7 +841,50 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 267,
+      "rank": 205,
+      "id": 1166506614,
+      "name": "Anthropic-Cybersecurity-Skills",
+      "fullName": "mukul975/Anthropic-Cybersecurity-Skills",
+      "owner": "mukul975",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/42860185?v=4",
+      "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
+      "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
+      "summary": "Anthropic-Cybersecurity-Skills：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "安全",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "代码审计",
+        "漏洞研究",
+        "安全合规"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "npx skills add mukul975/Anthropic-Cybersecurity-Skills\ngit clone https://github.com/mukul975/Anthropic-Cybersecurity-Skills.git\ncd Anthropic-Cybersecurity-Skills",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 37685,
+      "score": 140.8,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-10T04:50:04Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "GitHub Copilot"
+      ],
+      "skillCount": 1000,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/mukul975/Anthropic-Cybersecurity-Skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/mukul975__anthropic__cybersecurity__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 269,
       "id": 1331135699,
       "name": "watermarks-remover",
       "fullName": "guillaumemeyer/watermarks-remover",
@@ -897,10 +904,10 @@
       "installCommand": "The skills then load namespaced: `/watermarks-remover:remove-ai-marks` and\n`/watermarks-remover:clean-user-facing-text` (the bare `/remove-ai-marks` also\nworks when nothing else claims the name). `/plugin marketplace update",
       "language": "Python",
       "license": "MIT",
-      "stars": 30695,
+      "stars": 30755,
       "score": 137.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-14T20:24:35Z",
+      "pushedAt": "2026-12-17T21:14:47Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -919,7 +926,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 289,
+      "rank": 291,
       "id": 1134447175,
       "name": "skills",
       "fullName": "trailofbits/skills",
@@ -939,10 +946,10 @@
       "installCommand": "git clone https://github.com/trailofbits/skills.git",
       "language": "Python",
       "license": "CC-BY-SA-4.0",
-      "stars": 8984,
+      "stars": 9023,
       "score": 136.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T16:34:42Z",
+      "pushedAt": "2026-12-17T16:36:14Z",
       "sourceTopics": [
         "agent-skills"
       ],
@@ -982,7 +989,7 @@
       "installCommand": "git clone https://github.com/zhaoxuya520/reverse-skill.git",
       "language": "PowerShell",
       "license": "MIT",
-      "stars": 46499,
+      "stars": 46546,
       "score": 135,
       "activity": "近期活跃",
       "pushedAt": "2026-11-14T13:59:55Z",
@@ -1004,7 +1011,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 379,
+      "rank": 380,
       "id": 908108028,
       "name": "AI-Infra-Guard",
       "fullName": "Tencent/AI-Infra-Guard",
@@ -1024,7 +1031,7 @@
       "installCommand": "git clone https://github.com/Tencent/AI-Infra-Guard.git\ncd AI-Infra-Guard\ndocker-compose -f docker-compose.images.yml up -d",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 7979,
+      "stars": 7988,
       "score": 131.7,
       "activity": "本周活跃",
       "pushedAt": "2026-12-11T06:32:03Z",
@@ -1043,7 +1050,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 441,
+      "rank": 440,
       "id": 1147566999,
       "name": "ctf-skills",
       "fullName": "ljagiello/ctf-skills",
@@ -1063,7 +1070,7 @@
       "installCommand": "npx skills add ljagiello/ctf-skills",
       "language": "Python",
       "license": "MIT",
-      "stars": 3894,
+      "stars": 3900,
       "score": 128.2,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T05:13:13Z",
@@ -1087,47 +1094,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 498,
-      "id": 77290612,
-      "name": "Scanners-Box",
-      "fullName": "We5ter/Scanners-Box",
-      "owner": "We5ter",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/8722530?v=4",
-      "url": "https://github.com/We5ter/Scanners-Box",
-      "description": "The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵",
-      "summary": "Scanners-Box：The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵。适合在 Claude、Codex 相关工作流里先做选型判断。",
-      "category": "安全",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "代码审计",
-        "漏洞研究",
-        "安全合规"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/We5ter/Scanners-Box.git",
-      "language": "",
-      "license": "NOASSERTION",
-      "stars": 9276,
-      "score": 125.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-09T07:02:22Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/We5ter/Scanners-Box",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/we5ter__scanners__box.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 760,
+      "rank": 758,
       "id": 537300699,
       "name": "Awesome-OSINT-List",
       "fullName": "Astrosp/Awesome-OSINT-List",
@@ -1147,8 +1114,8 @@
       "installCommand": "git clone https://github.com/Astrosp/Awesome-OSINT-List.git",
       "language": "Shell",
       "license": "GPL-3.0",
-      "stars": 4789,
-      "score": 118.3,
+      "stars": 4794,
+      "score": 118.4,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T05:18:50Z",
       "sourceTopics": [],
@@ -1163,6 +1130,46 @@
         "videoUrl": ""
       },
       "detailPath": "data/details/astrosp__awesome__osint__list.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 768,
+      "id": 77290612,
+      "name": "Scanners-Box",
+      "fullName": "We5ter/Scanners-Box",
+      "owner": "We5ter",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/8722530?v=4",
+      "url": "https://github.com/We5ter/Scanners-Box",
+      "description": "The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵",
+      "summary": "Scanners-Box：The Ultimate Open-Source Security Arsenal for Hackers, Enterprises, and AI Agents——面向极客、企业与 AI 智能体的全域开源网络安全工具矩阵。适合在 Claude、Codex 相关工作流里先做选型判断。",
+      "category": "安全",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "代码审计",
+        "漏洞研究",
+        "安全合规"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/We5ter/Scanners-Box.git",
+      "language": "",
+      "license": "NOASSERTION",
+      "stars": 9279,
+      "score": 118.2,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-09T07:02:22Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/We5ter/Scanners-Box",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/we5ter__scanners__box.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
@@ -1187,10 +1194,10 @@
       "installCommand": "npm i -g @cyberstrike-io/cyberstrike@latest && cyberstrike",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 4330,
+      "stars": 4348,
       "score": 117.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T05:28:23Z",
+      "pushedAt": "2026-12-17T17:30:02Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1208,7 +1215,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 903,
+      "rank": 910,
       "id": 1124754056,
       "name": "redamon",
       "fullName": "samugit83/redamon",
@@ -1228,7 +1235,7 @@
       "installCommand": "git clone https://github.com/samugit83/redamon.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3815,
+      "stars": 3836,
       "score": 116,
       "activity": "本周活跃",
       "pushedAt": "2026-12-11T16:17:28Z",
@@ -1247,7 +1254,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1008,
+      "rank": 1012,
       "id": 1214349536,
       "name": "VulnClaw",
       "fullName": "Netw0rkNoob/VulnClaw",
@@ -1267,7 +1274,7 @@
       "installCommand": "git clone https://github.com/Netw0rkNoob/VulnClaw.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 4094,
+      "stars": 4100,
       "score": 113.7,
       "activity": "近期活跃",
       "pushedAt": "2026-10-30T02:50:40Z",
@@ -1288,7 +1295,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1111,
+      "rank": 1118,
       "id": 1202783418,
       "name": "cti-expert",
       "fullName": "7onez/cti-expert",
@@ -1330,7 +1337,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1157,
+      "rank": 1146,
       "id": 1334304098,
       "name": "helm-d",
       "fullName": "ADWMC/helm-d",
@@ -1350,10 +1357,10 @@
       "installCommand": "git clone https://github.com/ADWMC/helm-d.git",
       "language": "JavaScript",
       "license": "AGPL-3.0",
-      "stars": 1939,
-      "score": 109,
+      "stars": 1960,
+      "score": 109.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T07:40:41Z",
+      "pushedAt": "2026-12-17T06:12:26Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1369,7 +1376,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1294,
+      "rank": 1300,
       "id": 903960898,
       "name": "gaia",
       "fullName": "amd/gaia",
@@ -1389,10 +1396,10 @@
       "installCommand": "git clone https://github.com/amd/gaia.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 1682,
+      "stars": 1683,
       "score": 107.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:52:55Z",
+      "pushedAt": "2026-12-18T05:31:02Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1408,7 +1415,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1404,
+      "rank": 1413,
       "id": 1181318933,
       "name": "nopua",
       "fullName": "wuji-labs/nopua",
@@ -1452,7 +1459,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1615,
+      "rank": 1597,
       "id": 1412274511,
       "name": "Pojun",
       "fullName": "chu0119/Pojun",
@@ -1472,8 +1479,8 @@
       "installCommand": "git clone https://github.com/chu0119/Pojun.git",
       "language": "Go",
       "license": "AGPL-3.0",
-      "stars": 872,
-      "score": 100.7,
+      "stars": 894,
+      "score": 100.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T06:14:21Z",
       "sourceTopics": [],
@@ -1491,50 +1498,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1723,
-      "id": 1237564373,
-      "name": "vbsec",
-      "fullName": "tanviet12/vbsec",
-      "owner": "tanviet12",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/2985601?v=4",
-      "url": "https://github.com/tanviet12/vbsec",
-      "description": "Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common vulnerabilities in AI-written code and shows how to fix each one.",
-      "summary": "vbsec：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
-      "category": "安全",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "代码审计",
-        "漏洞研究",
-        "安全合规"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/tanviet12/vbsec.git",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 379,
-      "score": 97.2,
-      "activity": "本月活跃",
-      "pushedAt": "2026-11-17T04:01:57Z",
-      "sourceTopics": [
-        "claude-code-skill"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Antigravity"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/tanviet12/vbsec",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/tanviet12__vbsec.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1739,
+      "rank": 1740,
       "id": 459628681,
       "name": "cyberowl",
       "fullName": "karimhabush/cyberowl",
@@ -1557,7 +1521,7 @@
       "stars": 265,
       "score": 96.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T22:28:37Z",
+      "pushedAt": "2026-12-17T19:29:56Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1617,7 +1581,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1765,
+      "rank": 1764,
       "id": 925651676,
       "name": ".context",
       "fullName": "forefy/.context",
@@ -1640,7 +1604,7 @@
       "stars": 160,
       "score": 95.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T02:02:58Z",
+      "pushedAt": "2026-12-17T15:34:14Z",
       "sourceTopics": [
         "ai-skills"
       ],
@@ -1658,7 +1622,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1823,
+      "rank": 1818,
       "id": 1208341360,
       "name": "cyber-neo",
       "fullName": "soyenriquerocha/cyber-neo",
@@ -1699,7 +1663,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1834,
+      "rank": 1832,
       "id": 1147803825,
       "name": "ship-safe",
       "fullName": "asamassekou10/ship-safe",
@@ -1719,7 +1683,7 @@
       "installCommand": "git clone https://github.com/asamassekou10/ship-safe.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 875,
+      "stars": 876,
       "score": 93.7,
       "activity": "本月活跃",
       "pushedAt": "2026-12-04T09:15:28Z",
@@ -1738,7 +1702,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1844,
+      "rank": 1840,
       "id": 1219151193,
       "name": "ctf-super-hub",
       "fullName": "asdfgh1445/ctf-super-hub",
@@ -1777,7 +1741,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1851,
+      "rank": 1846,
       "id": 850956931,
       "name": "AI-ML-Free-Resources-for-Security-and-Prompt-Injection",
       "fullName": "anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection",
@@ -1797,7 +1761,7 @@
       "installCommand": "git clone https://github.com/anmolksachan/AI-ML-Free-Resources-for-Security-and-Prompt-Injection.git",
       "language": "",
       "license": "",
-      "stars": 856,
+      "stars": 857,
       "score": 93.5,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T18:38:02Z",
@@ -1816,7 +1780,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1890,
+      "rank": 1893,
       "id": 1143535772,
       "name": "burp-ai-agent",
       "fullName": "six2dez/burp-ai-agent",
@@ -1836,7 +1800,7 @@
       "installCommand": "git clone https://github.com/six2dez/burp-ai-agent.git",
       "language": "Kotlin",
       "license": "MIT",
-      "stars": 1625,
+      "stars": 1624,
       "score": 92.1,
       "activity": "近期活跃",
       "pushedAt": "2026-10-21T18:53:38Z",
@@ -1855,7 +1819,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1915,
+      "rank": 1918,
       "id": 1168786009,
       "name": "repo-forensics",
       "fullName": "alexgreensh/repo-forensics",
@@ -1898,7 +1862,50 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1994,
+      "rank": 1956,
+      "id": 1237564373,
+      "name": "vbsec",
+      "fullName": "tanviet12/vbsec",
+      "owner": "tanviet12",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/2985601?v=4",
+      "url": "https://github.com/tanviet12/vbsec",
+      "description": "Security scanning skill for Claude Code, Codex and Antigravity. Finds the 21 most common vulnerabilities in AI-written code and shows how to fix each one.",
+      "summary": "vbsec：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Codex、Antigravity 相关工作流里先做选型判断。",
+      "category": "安全",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "代码审计",
+        "漏洞研究",
+        "安全合规"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/tanviet12/vbsec.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 379,
+      "score": 89.2,
+      "activity": "近期活跃",
+      "pushedAt": "2026-11-17T04:01:57Z",
+      "sourceTopics": [
+        "claude-code-skill"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Antigravity"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/tanviet12/vbsec",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/tanviet12__vbsec.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 2000,
       "id": 1370275466,
       "name": "AXguard",
       "fullName": "awarexone/AXguard",
@@ -1918,7 +1925,7 @@
       "installCommand": "git clone https://github.com/awarexone/AXguard.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 989,
+      "stars": 988,
       "score": 87,
       "activity": "近期活跃",
       "pushedAt": "2026-11-02T21:49:44Z",
@@ -1938,7 +1945,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2006,
+      "rank": 2012,
       "id": 1185007574,
       "name": "cain-agent",
       "fullName": "cdxiaodong/cain-agent",
@@ -1958,7 +1965,7 @@
       "installCommand": "git clone https://github.com/cdxiaodong/cain-agent.git",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 964,
+      "stars": 965,
       "score": 86.7,
       "activity": "近期活跃",
       "pushedAt": "2026-10-14T08:25:26Z",
@@ -1977,7 +1984,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2081,
+      "rank": 2087,
       "id": 521322228,
       "name": "Dojo-101",
       "fullName": "Aif4thah/Dojo-101",
@@ -2018,7 +2025,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2102,
+      "rank": 2108,
       "id": 1243176585,
       "name": "offensive-claude",
       "fullName": "hypnguyen1209/offensive-claude",
@@ -2059,7 +2066,49 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2117,
+      "rank": 2114,
+      "id": 1500423596,
+      "name": "vn-tmdt-compliance",
+      "fullName": "vbc-official/vn-tmdt-compliance",
+      "owner": "vbc-official",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/359215746?v=4",
+      "url": "https://github.com/vbc-official/vn-tmdt-compliance",
+      "description": "Chuẩn hóa pháp lý website TMĐT Việt Nam theo Luật TMĐT 2025, NĐ 248/2026/NĐ-CP và NĐ 30/2020/NĐ-CP: 9 quy định, chân trang, rà soát đơn hàng, Mẫu 01/02/05 và xuất PDF.",
+      "summary": "vn-tmdt-compliance：聚焦安全审计、漏洞检查与风险治理。适合在 Claude、Antigravity 相关工作流里先做选型判断。",
+      "category": "安全",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "代码审计",
+        "漏洞研究",
+        "安全合规"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/vbc-official/vn-tmdt-compliance.git",
+      "language": "HTML",
+      "license": "MIT",
+      "stars": 84,
+      "score": 81.4,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-18T02:02:30Z",
+      "sourceTopics": [
+        "antigravity-skill"
+      ],
+      "platforms": [
+        "Claude",
+        "Antigravity"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/vbc-official/vn-tmdt-compliance",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/vbc__official__vn__tmdt__compliance.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2125,
       "id": 1246688479,
       "name": "legal-skills-open",
       "fullName": "ThomasMoreAI/legal-skills-open",
@@ -2100,7 +2149,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2122,
+      "rank": 2131,
       "id": 1154405739,
       "name": "secureclaw",
       "fullName": "adversa-ai/secureclaw",
@@ -2141,7 +2190,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2128,
+      "rank": 2136,
       "id": 1207859209,
       "name": "pya",
       "fullName": "AgriciDaniel/pya",
@@ -2161,8 +2210,8 @@
       "installCommand": "git clone https://github.com/AgriciDaniel/pya.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 329,
-      "score": 79.7,
+      "stars": 330,
+      "score": 79.8,
       "activity": "近期活跃",
       "pushedAt": "2026-10-23T13:17:32Z",
       "sourceTopics": [
@@ -2182,7 +2231,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2132,
+      "rank": 2141,
       "id": 1229701530,
       "name": "kali-pentest",
       "fullName": "x-glacier/kali-pentest",
@@ -2225,7 +2274,49 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2308,
+      "rank": 2266,
+      "id": 1346227881,
+      "name": "codemender-security",
+      "fullName": "edwardc-gcp/codemender-security",
+      "owner": "edwardc-gcp",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/309245525?v=4",
+      "url": "https://github.com/edwardc-gcp/codemender-security",
+      "description": "Autonomous security auditing, exploit PoC validation, and patch remediation skill for Google Antigravity",
+      "summary": "codemender-security：聚焦安全审计、漏洞检查与风险治理。适合在 Gemini CLI、Antigravity 相关工作流里先做选型判断。",
+      "category": "安全",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "代码审计",
+        "漏洞研究",
+        "安全合规"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/edwardc-gcp/codemender-security.git",
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "stars": 5,
+      "score": 70.2,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-15T02:22:57Z",
+      "sourceTopics": [
+        "antigravity-skill"
+      ],
+      "platforms": [
+        "Gemini CLI",
+        "Antigravity"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/edwardc-gcp/codemender-security",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/edwardc__gcp__codemender__security.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2323,
       "id": 1150569470,
       "name": "openclaw-skills-security",
       "fullName": "UseAI-pro/openclaw-skills-security",
@@ -2268,7 +2359,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2350,
+      "rank": 2371,
       "id": 1295333981,
       "name": "linmas",
       "fullName": "TanKimGwan/linmas",

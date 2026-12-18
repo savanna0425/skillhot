@@ -1,5 +1,5 @@
 {
-  "rank": 426,
+  "rank": 427,
   "id": 1198124295,
   "name": "openrig",
   "fullName": "mvschwarz/openrig",
@@ -19,16 +19,16 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "npx skills add https://github.com/mvschwarz/openrig/tree/v0.7.32/skills/rigs --skill rigs --agent claude-code\nnpx skills add https://github.com/mvschwarz/openrig/tree/v0.7.32/skills/rigs --skill rigs --agent codex\nnpx skills add https://github.com/mvschwarz/openrig/tree/v0.7.32/skills/rigs --skill rigs --agent pi",
+  "installCommand": "npm install -g @openrig/cli\nrig setup\nrig up starter --cwd .",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 9110,
-  "forks": 805,
-  "openIssues": 357,
+  "stars": 9112,
+  "forks": 807,
+  "openIssues": 379,
   "score": 129,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-17T05:27:58Z",
-  "updatedAt": "2026-12-17T04:47:51Z",
+  "pushedAt": "2026-12-18T01:49:01Z",
+  "updatedAt": "2026-12-18T03:51:00Z",
   "createdAt": "2026-04-01T06:22:40Z",
   "sourceTopics": [
     "agent-skills"
@@ -84,8 +84,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-17T06:03:21.256Z",
-    "sourceHash": "f856d38e21f1ac3a",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
+    "sourceHash": "78abe96ce24da41b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

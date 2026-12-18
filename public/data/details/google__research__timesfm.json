@@ -1,5 +1,5 @@
 {
-  "rank": 526,
+  "rank": 226,
   "id": 793784055,
   "name": "timesfm",
   "fullName": "google-research/timesfm",
@@ -19,16 +19,16 @@
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pip install timesfm[torch]\npip install timesfm[mlx]",
+  "installCommand": "pip install timesfm[torch]\npip install timesfm[mlx]\npip install \"timesfm[bigquery]\"",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 36455,
-  "forks": 3613,
-  "openIssues": 261,
-  "score": 124.5,
-  "activity": "近期活跃",
-  "pushedAt": "2026-11-13T04:53:12Z",
-  "updatedAt": "2026-12-17T05:30:41Z",
+  "stars": 36485,
+  "forks": 3615,
+  "openIssues": 260,
+  "score": 139.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-17T23:53:29Z",
+  "updatedAt": "2026-12-18T04:29:10Z",
   "createdAt": "2024-04-29T21:26:26Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -69,8 +69,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-17T06:03:21.256Z",
-    "sourceHash": "429cdfc3f05d6d80",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
+    "sourceHash": "4e259604ec28289a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

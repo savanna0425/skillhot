@@ -1,5 +1,5 @@
 {
-  "rank": 90,
+  "rank": 89,
   "id": 1187630119,
   "name": "SkillSpector",
   "fullName": "NVIDIA/SkillSpector",
@@ -19,16 +19,16 @@
     "安全合规"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "python -m pip install --upgrade skillspector\npython -m pip install --upgrade 'skillspector[mcp]'",
+  "installCommand": "uv tool install --python 3.13 skillspector\nskillspector --version",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 29907,
-  "forks": 2730,
-  "openIssues": 324,
+  "stars": 29978,
+  "forks": 2736,
+  "openIssues": 321,
   "score": 149.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-16T23:55:16Z",
-  "updatedAt": "2026-12-17T05:52:28Z",
+  "pushedAt": "2026-12-17T19:51:12Z",
+  "updatedAt": "2026-12-18T05:14:52Z",
   "createdAt": "2026-03-21T00:28:43Z",
   "sourceTopics": [
     "agent-skills"
@@ -87,8 +87,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-17T06:03:21.256Z",
-    "sourceHash": "dcc3158660891136",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
+    "sourceHash": "c014882479035776",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

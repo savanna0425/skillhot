@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2361,
+    "repositories": 2382,
     "sourceTopics": 28,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-09-18",
+    "activeHighStarCutoff": "2026-09-19",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -45,16 +45,16 @@
           "url": "https://github.com/topics/skills"
         },
         {
-          "name": "education",
-          "displayName": "Education",
-          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
-          "url": "https://github.com/topics/education"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "education",
+          "displayName": "Education",
+          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
+          "url": "https://github.com/topics/education"
         },
         {
           "name": "learning",
@@ -80,16 +80,16 @@
       "page": 2,
       "topics": [
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
         },
         {
           "name": "skill-md",
@@ -110,6 +110,12 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
+          "name": "ai-skill",
+          "displayName": "ai-skill",
+          "description": "",
+          "url": "https://github.com/topics/ai-skill"
+        },
+        {
           "name": "learning-by-doing",
           "displayName": "Learning by Doing",
           "description": "Learn skills through hands-on practice, real-world experience, and active problem solving.",
@@ -122,22 +128,16 @@
           "url": "https://github.com/topics/openclaw-skill"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
           "name": "openclaw-skills",
           "displayName": "openclaw-skills",
           "description": "",
           "url": "https://github.com/topics/openclaw-skills"
+        },
+        {
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/topics/skills-sh"
         },
         {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
+          "name": "workbuddy-skill",
+          "displayName": "workbuddy-skill",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skill"
         },
         {
           "name": "alexa-skill",
@@ -163,16 +163,16 @@
           "url": "https://github.com/topics/alexa-skill"
         },
         {
-          "name": "workbuddy-skill",
-          "displayName": "workbuddy-skill",
-          "description": "",
-          "url": "https://github.com/topics/workbuddy-skill"
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
         },
         {
           "name": "qoder-skill",
@@ -193,16 +193,16 @@
           "url": "https://github.com/topics/workbuddy-skills"
         },
         {
+          "name": "sports",
+          "displayName": "Sports",
+          "description": "Any physical activity or a game featuring skills or fitness.",
+          "url": "https://github.com/topics/sports"
+        },
+        {
           "name": "hermes-skill",
           "displayName": "hermes-skill",
           "description": "",
           "url": "https://github.com/topics/hermes-skill"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
         }
       ]
     }
@@ -281,24 +281,28 @@
       "url": "https://github.com/topics/skill-md"
     },
     {
-      "name": "openclaw-skill",
-      "url": "https://github.com/topics/openclaw-skill"
-    },
-    {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill"
+    },
+    {
+      "name": "openclaw-skill",
+      "url": "https://github.com/topics/openclaw-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
+    },
+    {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw"
     },
     {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
     },
     {
       "name": "qoder-skill",
@@ -315,10 +319,6 @@
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill"
-    },
-    {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
     }
   ],
   "topics": [
@@ -326,168 +326,175 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 90,
-      "stars": 4195169
+      "activeRepositories": 89,
+      "stars": 4206209
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
       "activeRepositories": 82,
-      "stars": 2624340
+      "stars": 2628690
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 85,
-      "stars": 1699765
+      "activeRepositories": 84,
+      "stars": 1705490
     },
     {
       "name": "skill",
       "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 53,
-      "stars": 563560
+      "activeRepositories": 51,
+      "stars": 564419
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 73,
-      "stars": 498040
+      "activeRepositories": 71,
+      "stars": 500058
     },
     {
       "name": "codex-skills",
       "url": "https://github.com/topics/codex-skills",
       "repositories": 100,
-      "activeRepositories": 70,
-      "stars": 451002
+      "activeRepositories": 69,
+      "stars": 452035
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 61,
-      "stars": 247749
+      "activeRepositories": 59,
+      "stars": 249043
     },
     {
       "name": "ai-skills",
       "url": "https://github.com/topics/ai-skills",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 243751
+      "activeRepositories": 60,
+      "stars": 244497
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 91,
       "activeRepositories": 47,
-      "stars": 256039
+      "stars": 256196
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 52,
-      "activeRepositories": 42,
-      "stars": 65473
+      "repositories": 55,
+      "activeRepositories": 46,
+      "stars": 65853
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 31,
-      "activeRepositories": 21,
-      "stars": 84237
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 84459
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 131859
+      "stars": 132783
     },
     {
       "name": "claude-skill",
       "url": "https://github.com/topics/claude-skill",
       "repositories": 30,
       "activeRepositories": 14,
-      "stars": 120888
+      "stars": 121163
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
-      "activeRepositories": 25,
-      "stars": 112127
+      "activeRepositories": 24,
+      "stars": 112503
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 79130
+      "stars": 79361
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 13,
-      "stars": 33699
+      "stars": 33783
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
       "activeRepositories": 18,
-      "stars": 32098
+      "stars": 32141
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
       "repositories": 30,
       "activeRepositories": 20,
-      "stars": 5405
+      "stars": 5411
     },
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill",
       "repositories": 28,
       "activeRepositories": 15,
-      "stars": 52366
+      "stars": 52493
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1597840
+      "stars": 1602180
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 20,
-      "activeRepositories": 13,
-      "stars": 5238
+      "activeRepositories": 12,
+      "stars": 5265
     },
     {
       "name": "workbuddy-skills",
       "url": "https://github.com/topics/workbuddy-skills",
       "repositories": 18,
-      "activeRepositories": 17,
-      "stars": 1062
+      "activeRepositories": 16,
+      "stars": 1066
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 556
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 17,
-      "activeRepositories": 17,
+      "repositories": 16,
+      "activeRepositories": 16,
       "stars": 60
     },
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill",
-      "repositories": 16,
-      "activeRepositories": 16,
+      "repositories": 15,
+      "activeRepositories": 15,
       "stars": 240
     },
     {
@@ -509,32 +516,32 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 67
+      "count": 70
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 559
+      "count": 569
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 108
+      "count": 107
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 251
+      "count": 259
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 70
+      "count": 69
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 140
+      "count": 139
     },
     {
       "name": "自动化",
@@ -544,7 +551,7 @@
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 42
+      "count": 44
     },
     {
       "name": "记忆与上下文",
@@ -554,12 +561,12 @@
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 300
+      "count": 301
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 79
+      "count": 80
     },
     {
       "name": "技能开发",
@@ -574,12 +581,12 @@
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 326
     }
   ],
   "skills": [
     {
-      "rank": 2235,
+      "rank": 2148,
       "id": 1357973286,
       "name": "douyin-daily-hot-keywords",
       "fullName": "why20261/douyin-daily-hot-keywords",
@@ -599,10 +606,10 @@
       "installCommand": "git clone https://github.com/why20261/douyin-daily-hot-keywords.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 13,
-      "score": 71.7,
-      "activity": "本月活跃",
-      "pushedAt": "2026-12-03T04:54:22Z",
+      "stars": 14,
+      "score": 79.1,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T09:06:23Z",
       "sourceTopics": [
         "workbuddy-skill",
         "qoder-skill",
@@ -624,7 +631,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2236,
+      "rank": 2248,
       "id": 1370851717,
       "name": "douyin-content-engineer",
       "fullName": "why20261/douyin-content-engineer",
@@ -670,7 +677,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2261,
+      "rank": 2274,
       "id": 1212579337,
       "name": "virtual_user_skill",
       "fullName": "chuxin-wenxiang/virtual_user_skill",
@@ -711,7 +718,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2267,
+      "rank": 2280,
       "id": 1375272613,
       "name": "tiktok-skill",
       "fullName": "why20261/tiktok-skill",
@@ -756,7 +763,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2271,
+      "rank": 2285,
       "id": 1500066899,
       "name": "ddd-development",
       "fullName": "retreatIsAdvance/ddd-development",
@@ -779,7 +786,7 @@
       "stars": 3,
       "score": 68.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T03:13:16Z",
+      "pushedAt": "2026-12-17T08:46:51Z",
       "sourceTopics": [
         "qoder-skill"
       ],
@@ -794,10 +801,10 @@
       },
       "detailPath": "data/details/retreatisadvance__ddd__development.json",
       "catalogStatus": "active",
-      "catalogDelta": "new"
+      "catalogDelta": "stable"
     },
     {
-      "rank": 2272,
+      "rank": 2286,
       "id": 1374050034,
       "name": "douyin-yunying-zhushou",
       "fullName": "why20261/douyin-yunying-zhushou",
@@ -842,7 +849,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2284,
+      "rank": 2299,
       "id": 1379044989,
       "name": "douyin-creator-match",
       "fullName": "why20261/douyin-creator-match",
@@ -887,96 +894,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2285,
-      "id": 1387201380,
-      "name": "kuaishou-video-search",
-      "fullName": "why20261/kuaishou-video-search",
-      "owner": "why20261",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
-      "url": "https://github.com/why20261/kuaishou-video-search",
-      "description": "快手高赞视频搜索工具。支持关键词获取快手实时高赞视频数据，助力创作者发现热门趋势、获取创作灵感。",
-      "summary": "kuaishou-video-search：快手高赞视频搜索工具。支持关键词获取快手实时高赞视频数据，助力创作者发现热门趋势、获取创作灵感。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
-      "category": "内容创作",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "内容生产",
-        "视觉创作",
-        "多媒体工作流"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/why20261/kuaishou-video-search.git",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 2,
-      "score": 67.9,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-14T08:26:45Z",
-      "sourceTopics": [
-        "qoder-skill",
-        "trae-skill",
-        "workbuddy-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "OpenClaw"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/kuaishou-video-search",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/why20261__kuaishou__video__search.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2286,
-      "id": 1371011552,
-      "name": "douyin-comments-insight-analysis",
-      "fullName": "why20261/douyin-comments-insight-analysis",
-      "owner": "why20261",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
-      "url": "https://github.com/why20261/douyin-comments-insight-analysis",
-      "description": "输入抖音作品链接，获取抖音评论内容，通过情绪分布、需求痛点、高价值评论等进行洞察分析，适合产品、客服、舆情和内容团队。用于抖音评论采集、评论分析、用户需求洞察、口碑监测、竞品反馈、评论区复盘等任务。提供4个能力：①关键词搜索（可按点赞/最新排序、时间窗、时长、图文类型筛选）②博主主页作品抓取 ③视频/图文评论抓取 ④实时热榜。输出结构化 JSON（含作者、互动数据、标签、链接）。",
-      "summary": "douyin-comments-insight-analysis：输入抖音作品链接，获取抖音评论内容，通过情绪分布、需求痛点、高价值评论等进行洞察分析，适合产品、客服、舆情和内容团队。用于抖音评论采集、评论分析、用户需求洞察、口碑监测、竞品反馈、评论区复盘等任务。提供4个能力：①关键词搜索（可按点赞/最新。适合在 Claude、Codex 相关工作流里先做选型判断。",
-      "category": "自动化",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "重复任务",
-        "浏览器操作",
-        "跨工具集成"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/why20261/douyin-comments-insight-analysis.git",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 2,
-      "score": 67.9,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-15T04:35:53Z",
-      "sourceTopics": [
-        "qoder-skill",
-        "trae-skill",
-        "workbuddy-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/douyin-comments-insight-analysis",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/why20261__douyin__comments__insight__analysis.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2287,
+      "rank": 2300,
       "id": 1362504765,
       "name": "douyin-daily-surge",
       "fullName": "why20261/douyin-daily-surge",
@@ -1021,51 +939,96 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2288,
-      "id": 1394578281,
-      "name": "tiktok-data-research",
-      "fullName": "why20261/tiktok-data-research",
+      "rank": 2301,
+      "id": 1387201380,
+      "name": "kuaishou-video-search",
+      "fullName": "why20261/kuaishou-video-search",
       "owner": "why20261",
       "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
-      "url": "https://github.com/why20261/tiktok-data-research",
-      "description": "TikTok数据智能助手。自媒体从业者的数据获取工具，提供TikTok搜索、作品获取、实时评论数据等实时数据的批量获取，为后续的内容研究、选题分析、用户痛点、数据分析、市场调研、对标账号监控、舆情分析、TikTok增长等场景提供真实可靠的数据支撑。",
-      "summary": "tiktok-data-research：TikTok数据智能助手。自媒体从业者的数据获取工具，提供TikTok搜索、作品获取、实时评论数据等实时数据的批量获取，为后续的内容研究、选题分析、用户痛点、数据分析、市场调研、对标账号监控、舆情分析、TikTok增长等场景提供真实可靠的数。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
-      "category": "研究学习",
-      "categoryConfidence": "中",
+      "url": "https://github.com/why20261/kuaishou-video-search",
+      "description": "快手高赞视频搜索工具。支持关键词获取快手实时高赞视频数据，助力创作者发现热门趋势、获取创作灵感。",
+      "summary": "kuaishou-video-search：快手高赞视频搜索工具。支持关键词获取快手实时高赞视频数据，助力创作者发现热门趋势、获取创作灵感。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
+      "category": "内容创作",
+      "categoryConfidence": "高",
       "scenarios": [
-        "资料调研",
-        "知识检索",
-        "学习与推理"
+        "内容生产",
+        "视觉创作",
+        "多媒体工作流"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/why20261/tiktok-data-research.git",
+      "installCommand": "git clone https://github.com/why20261/kuaishou-video-search.git",
       "language": "JavaScript",
       "license": "MIT",
       "stars": 2,
       "score": 67.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-10T03:27:46Z",
+      "pushedAt": "2026-12-14T08:26:45Z",
       "sourceTopics": [
         "qoder-skill",
         "trae-skill",
         "workbuddy-skills"
       ],
       "platforms": [
+        "Claude",
         "Codex",
         "OpenClaw"
       ],
       "skillCount": 1,
       "isCollection": false,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/tiktok-data-research",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/kuaishou-video-search",
         "videoUrl": ""
       },
-      "detailPath": "data/details/why20261__tiktok__data__research.json",
+      "detailPath": "data/details/why20261__kuaishou__video__search.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 2289,
+      "rank": 2302,
+      "id": 1371011552,
+      "name": "douyin-comments-insight-analysis",
+      "fullName": "why20261/douyin-comments-insight-analysis",
+      "owner": "why20261",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
+      "url": "https://github.com/why20261/douyin-comments-insight-analysis",
+      "description": "输入抖音作品链接，获取抖音评论内容，通过情绪分布、需求痛点、高价值评论等进行洞察分析，适合产品、客服、舆情和内容团队。用于抖音评论采集、评论分析、用户需求洞察、口碑监测、竞品反馈、评论区复盘等任务。提供4个能力：①关键词搜索（可按点赞/最新排序、时间窗、时长、图文类型筛选）②博主主页作品抓取 ③视频/图文评论抓取 ④实时热榜。输出结构化 JSON（含作者、互动数据、标签、链接）。",
+      "summary": "douyin-comments-insight-analysis：输入抖音作品链接，获取抖音评论内容，通过情绪分布、需求痛点、高价值评论等进行洞察分析，适合产品、客服、舆情和内容团队。用于抖音评论采集、评论分析、用户需求洞察、口碑监测、竞品反馈、评论区复盘等任务。提供4个能力：①关键词搜索（可按点赞/最新。适合在 Claude、Codex 相关工作流里先做选型判断。",
+      "category": "自动化",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "重复任务",
+        "浏览器操作",
+        "跨工具集成"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/why20261/douyin-comments-insight-analysis.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 2,
+      "score": 67.9,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-15T04:35:53Z",
+      "sourceTopics": [
+        "qoder-skill",
+        "trae-skill",
+        "workbuddy-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/douyin-comments-insight-analysis",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/why20261__douyin__comments__insight__analysis.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 2303,
       "id": 1415278071,
       "name": "douyin-record-organizer",
       "fullName": "why20261/douyin-record-organizer",
@@ -1110,51 +1073,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2325,
-      "id": 1468394273,
-      "name": "douyin-public-data-fetcher-guaikei",
-      "fullName": "engheng-art/douyin-public-data-fetcher-guaikei",
-      "owner": "engheng-art",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/298263059?v=4",
-      "url": "https://github.com/engheng-art/douyin-public-data-fetcher-guaikei",
-      "description": "当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音平台。｜抖音公开数据只读：关键词搜视频/图文、用户搜索、博主作品、作品详情、评论、热榜，输出结构化 JSON",
-      "summary": "douyin-public-data-fetcher-guaikei：当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
-      "category": "Agent工具与平台",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "模型与客户端管理",
-        "Agent 编排",
-        "多平台协作"
-      ],
-      "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-      "installCommand": "git clone https://github.com/engheng-art/douyin-public-data-fetcher-guaikei.git",
-      "language": "JavaScript",
-      "license": "",
-      "stars": 1,
-      "score": 63,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-13T10:07:16Z",
-      "sourceTopics": [
-        "qoder-skill",
-        "trae-skill"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "OpenClaw"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/engheng-art/douyin-public-data-fetcher-guaikei",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/engheng__art__douyin__public__data__fetcher__guaikei.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2345,
+      "rank": 2365,
       "id": 1360046414,
       "name": "douyin-bluesea-collector",
       "fullName": "why20261/douyin-bluesea-collector",
@@ -1200,7 +1119,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2346,
+      "rank": 2366,
       "id": 1373902651,
       "name": "xiaohongshu-yunying-zhushou",
       "fullName": "why20261/xiaohongshu-yunying-zhushou",
@@ -1245,7 +1164,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2347,
+      "rank": 2367,
       "id": 1363482234,
       "name": "douyin-searchs-pro",
       "fullName": "why20261/douyin-searchs-pro",
@@ -1291,7 +1210,51 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2351,
+      "rank": 2368,
+      "id": 1394578281,
+      "name": "tiktok-data-research",
+      "fullName": "why20261/tiktok-data-research",
+      "owner": "why20261",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
+      "url": "https://github.com/why20261/tiktok-data-research",
+      "description": "TikTok数据智能助手。自媒体从业者的数据获取工具，提供TikTok搜索、作品获取、实时评论数据等实时数据的批量获取，为后续的内容研究、选题分析、用户痛点、数据分析、市场调研、对标账号监控、舆情分析、TikTok增长等场景提供真实可靠的数据支撑。",
+      "summary": "tiktok-data-research：TikTok数据智能助手。自媒体从业者的数据获取工具，提供TikTok搜索、作品获取、实时评论数据等实时数据的批量获取，为后续的内容研究、选题分析、用户痛点、数据分析、市场调研、对标账号监控、舆情分析、TikTok增长等场景提供真实可靠的数。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
+      "category": "研究学习",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "资料调研",
+        "知识检索",
+        "学习与推理"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/why20261/tiktok-data-research.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 2,
+      "score": 60.9,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-10T03:27:46Z",
+      "sourceTopics": [
+        "qoder-skill",
+        "trae-skill",
+        "workbuddy-skills"
+      ],
+      "platforms": [
+        "Codex",
+        "OpenClaw"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/tiktok-data-research",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/why20261__tiktok__data__research.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 2372,
       "id": 1244005016,
       "name": "svelte-edge",
       "fullName": "fifidayone/svelte-edge",

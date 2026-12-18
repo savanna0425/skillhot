@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2361,
+    "repositories": 2382,
     "sourceTopics": 28,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-09-18",
+    "activeHighStarCutoff": "2026-09-19",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -45,16 +45,16 @@
           "url": "https://github.com/topics/skills"
         },
         {
-          "name": "education",
-          "displayName": "Education",
-          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
-          "url": "https://github.com/topics/education"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "education",
+          "displayName": "Education",
+          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
+          "url": "https://github.com/topics/education"
         },
         {
           "name": "learning",
@@ -80,16 +80,16 @@
       "page": 2,
       "topics": [
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
         },
         {
           "name": "skill-md",
@@ -110,6 +110,12 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
+          "name": "ai-skill",
+          "displayName": "ai-skill",
+          "description": "",
+          "url": "https://github.com/topics/ai-skill"
+        },
+        {
           "name": "learning-by-doing",
           "displayName": "Learning by Doing",
           "description": "Learn skills through hands-on practice, real-world experience, and active problem solving.",
@@ -122,22 +128,16 @@
           "url": "https://github.com/topics/openclaw-skill"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
           "name": "openclaw-skills",
           "displayName": "openclaw-skills",
           "description": "",
           "url": "https://github.com/topics/openclaw-skills"
+        },
+        {
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/topics/skills-sh"
         },
         {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
+          "name": "workbuddy-skill",
+          "displayName": "workbuddy-skill",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skill"
         },
         {
           "name": "alexa-skill",
@@ -163,16 +163,16 @@
           "url": "https://github.com/topics/alexa-skill"
         },
         {
-          "name": "workbuddy-skill",
-          "displayName": "workbuddy-skill",
-          "description": "",
-          "url": "https://github.com/topics/workbuddy-skill"
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
         },
         {
           "name": "qoder-skill",
@@ -193,16 +193,16 @@
           "url": "https://github.com/topics/workbuddy-skills"
         },
         {
+          "name": "sports",
+          "displayName": "Sports",
+          "description": "Any physical activity or a game featuring skills or fitness.",
+          "url": "https://github.com/topics/sports"
+        },
+        {
           "name": "hermes-skill",
           "displayName": "hermes-skill",
           "description": "",
           "url": "https://github.com/topics/hermes-skill"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
         }
       ]
     }
@@ -281,24 +281,28 @@
       "url": "https://github.com/topics/skill-md"
     },
     {
-      "name": "openclaw-skill",
-      "url": "https://github.com/topics/openclaw-skill"
-    },
-    {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill"
+    },
+    {
+      "name": "openclaw-skill",
+      "url": "https://github.com/topics/openclaw-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
+    },
+    {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw"
     },
     {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
     },
     {
       "name": "qoder-skill",
@@ -315,10 +319,6 @@
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill"
-    },
-    {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
     }
   ],
   "topics": [
@@ -326,168 +326,175 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 90,
-      "stars": 4195169
+      "activeRepositories": 89,
+      "stars": 4206209
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
       "activeRepositories": 82,
-      "stars": 2624340
+      "stars": 2628690
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 85,
-      "stars": 1699765
+      "activeRepositories": 84,
+      "stars": 1705490
     },
     {
       "name": "skill",
       "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 53,
-      "stars": 563560
+      "activeRepositories": 51,
+      "stars": 564419
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 73,
-      "stars": 498040
+      "activeRepositories": 71,
+      "stars": 500058
     },
     {
       "name": "codex-skills",
       "url": "https://github.com/topics/codex-skills",
       "repositories": 100,
-      "activeRepositories": 70,
-      "stars": 451002
+      "activeRepositories": 69,
+      "stars": 452035
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 61,
-      "stars": 247749
+      "activeRepositories": 59,
+      "stars": 249043
     },
     {
       "name": "ai-skills",
       "url": "https://github.com/topics/ai-skills",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 243751
+      "activeRepositories": 60,
+      "stars": 244497
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 91,
       "activeRepositories": 47,
-      "stars": 256039
+      "stars": 256196
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 52,
-      "activeRepositories": 42,
-      "stars": 65473
+      "repositories": 55,
+      "activeRepositories": 46,
+      "stars": 65853
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 31,
-      "activeRepositories": 21,
-      "stars": 84237
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 84459
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 131859
+      "stars": 132783
     },
     {
       "name": "claude-skill",
       "url": "https://github.com/topics/claude-skill",
       "repositories": 30,
       "activeRepositories": 14,
-      "stars": 120888
+      "stars": 121163
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
-      "activeRepositories": 25,
-      "stars": 112127
+      "activeRepositories": 24,
+      "stars": 112503
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 79130
+      "stars": 79361
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 13,
-      "stars": 33699
+      "stars": 33783
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
       "activeRepositories": 18,
-      "stars": 32098
+      "stars": 32141
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
       "repositories": 30,
       "activeRepositories": 20,
-      "stars": 5405
+      "stars": 5411
     },
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill",
       "repositories": 28,
       "activeRepositories": 15,
-      "stars": 52366
+      "stars": 52493
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1597840
+      "stars": 1602180
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 20,
-      "activeRepositories": 13,
-      "stars": 5238
+      "activeRepositories": 12,
+      "stars": 5265
     },
     {
       "name": "workbuddy-skills",
       "url": "https://github.com/topics/workbuddy-skills",
       "repositories": 18,
-      "activeRepositories": 17,
-      "stars": 1062
+      "activeRepositories": 16,
+      "stars": 1066
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 556
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 17,
-      "activeRepositories": 17,
+      "repositories": 16,
+      "activeRepositories": 16,
       "stars": 60
     },
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill",
-      "repositories": 16,
-      "activeRepositories": 16,
+      "repositories": 15,
+      "activeRepositories": 15,
       "stars": 240
     },
     {
@@ -509,32 +516,32 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 67
+      "count": 70
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 559
+      "count": 569
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 108
+      "count": 107
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 251
+      "count": 259
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 70
+      "count": 69
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 140
+      "count": 139
     },
     {
       "name": "自动化",
@@ -544,7 +551,7 @@
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 42
+      "count": 44
     },
     {
       "name": "记忆与上下文",
@@ -554,12 +561,12 @@
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 300
+      "count": 301
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 79
+      "count": 80
     },
     {
       "name": "技能开发",
@@ -574,12 +581,12 @@
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 326
     }
   ],
   "skills": [
     {
-      "rank": 107,
+      "rank": 104,
       "id": 1321408165,
       "name": "stickman-video-director",
       "fullName": "doorlessai/stickman-video-director",
@@ -599,10 +606,10 @@
       "installCommand": "git clone https://github.com/doorlessai/stickman-video-director.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 12204,
-      "score": 148.1,
+      "stars": 12360,
+      "score": 148.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T04:54:24Z",
+      "pushedAt": "2026-12-17T12:02:51Z",
       "sourceTopics": [
         "agent-skills",
         "claude-skills",
@@ -623,7 +630,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 120,
+      "rank": 117,
       "id": 1468649172,
       "name": "100x-engineer-skill",
       "fullName": "DeadInternetStudios/100x-engineer-skill",
@@ -643,10 +650,10 @@
       "installCommand": "npx skills add DeadInternetStudios/100x-engineer-skill --skill '*' -g\n100x install",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 7548,
-      "score": 147.1,
+      "stars": 7701,
+      "score": 147.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T13:10:51Z",
+      "pushedAt": "2026-12-18T00:07:47Z",
       "sourceTopics": [
         "ai-skills",
         "ai-agent-skills",
@@ -670,7 +677,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 187,
+      "rank": 186,
       "id": 1210223495,
       "name": "nihaixia",
       "fullName": "jangviktor-web/nihaixia",
@@ -690,7 +697,7 @@
       "installCommand": "openclaw skills install @jangviktor-web/nihaixia\ngit clone https://github.com/jangviktor-web/nihaixia.git\ncp -r nihaixia/ ~/.openclaw/skills/nihaixia/",
       "language": "Python",
       "license": "",
-      "stars": 4569,
+      "stars": 4578,
       "score": 141.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-11T17:16:15Z",
@@ -717,7 +724,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 197,
+      "rank": 196,
       "id": 1251775733,
       "name": "ian-xiaohei-illustrations",
       "fullName": "helloianneo/ian-xiaohei-illustrations",
@@ -737,7 +744,7 @@
       "installCommand": "git clone https://github.com/helloianneo/ian-xiaohei-illustrations.git\ncd ian-xiaohei-illustrations",
       "language": "",
       "license": "MIT",
-      "stars": 13575,
+      "stars": 13585,
       "score": 141.2,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T02:45:00Z",
@@ -759,7 +766,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 213,
+      "rank": 211,
       "id": 1151667698,
       "name": "godogen",
       "fullName": "htdt/godogen",
@@ -779,8 +786,8 @@
       "installCommand": "npx skills add htdt/godogen",
       "language": "Python",
       "license": "MIT",
-      "stars": 7737,
-      "score": 140.3,
+      "stars": 7746,
+      "score": 140.4,
       "activity": "本月活跃",
       "pushedAt": "2026-11-21T19:59:32Z",
       "sourceTopics": [
@@ -806,7 +813,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 258,
+      "rank": 259,
       "id": 1332823511,
       "name": "appllama-skills",
       "fullName": "Appllama/appllama-skills",
@@ -826,7 +833,7 @@
       "installCommand": "npx skills@latest add appllama/appllama-skills",
       "language": "",
       "license": "MIT",
-      "stars": 6220,
+      "stars": 6230,
       "score": 138.1,
       "activity": "本月活跃",
       "pushedAt": "2026-11-21T04:50:38Z",
@@ -852,7 +859,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 278,
+      "rank": 279,
       "id": 1217942969,
       "name": "GPT-Image2-Skill",
       "fullName": "wuyoscar/GPT-Image2-Skill",
@@ -872,7 +879,7 @@
       "installCommand": "Restart Codex after installation so the new skills are loaded.\n</details>\n<details>",
       "language": "Python",
       "license": "MIT",
-      "stars": 6366,
+      "stars": 6377,
       "score": 137.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T13:44:28Z",
@@ -916,7 +923,7 @@
       "installCommand": "git clone https://github.com/browser-act/skills.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 6457,
+      "stars": 6459,
       "score": 130.5,
       "activity": "近期活跃",
       "pushedAt": "2026-11-04T10:27:29Z",
@@ -946,7 +953,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 428,
+      "rank": 402,
       "id": 1485695793,
       "name": "explainer-video",
       "fullName": "doorlessai/explainer-video",
@@ -966,10 +973,10 @@
       "installCommand": "git clone https://github.com/doorlessai/explainer-video.git",
       "language": "HTML",
       "license": "MIT",
-      "stars": 2851,
-      "score": 129,
+      "stars": 3293,
+      "score": 130.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T10:26:59Z",
+      "pushedAt": "2026-12-18T05:23:44Z",
       "sourceTopics": [
         "claude-skills",
         "codex-skill"
@@ -991,7 +998,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 433,
+      "rank": 432,
       "id": 1266923310,
       "name": "pixel2motion",
       "fullName": "nolangz/pixel2motion",
@@ -1011,7 +1018,7 @@
       "installCommand": "python3 -m venv .venv\n.venv/bin/pip install pillow numpy playwright\n.venv/bin/python -m playwright install chromium",
       "language": "Python",
       "license": "MIT",
-      "stars": 2805,
+      "stars": 2809,
       "score": 128.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-10T16:00:20Z",
@@ -1034,7 +1041,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 446,
+      "rank": 445,
       "id": 1245952606,
       "name": "image-to-editable-ppt-skill",
       "fullName": "ningzimu/image-to-editable-ppt-skill",
@@ -1054,8 +1061,8 @@
       "installCommand": "git clone https://github.com/ningzimu/image-to-editable-ppt-skill.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3726,
-      "score": 127.7,
+      "stars": 3737,
+      "score": 127.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-12T17:31:19Z",
       "sourceTopics": [
@@ -1077,7 +1084,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 447,
+      "rank": 446,
       "id": 1326654671,
       "name": "oil-motion",
       "fullName": "oil-oil/oil-motion",
@@ -1097,7 +1104,7 @@
       "installCommand": "git clone https://github.com/oil-oil/oil-motion.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3362,
+      "stars": 3366,
       "score": 127.7,
       "activity": "本月活跃",
       "pushedAt": "2026-12-05T12:21:38Z",
@@ -1122,7 +1129,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 448,
+      "rank": 447,
       "id": 1420259750,
       "name": "Claude-Guardian",
       "fullName": "Claude-Guardian/Claude-Guardian",
@@ -1142,7 +1149,7 @@
       "installCommand": "git clone https://github.com/DUNHKpcc/Claude-Guardian.git\n(\nset -eu",
       "language": "Python",
       "license": "GPL-3.0",
-      "stars": 2536,
+      "stars": 2537,
       "score": 127.7,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T13:24:41Z",
@@ -1165,7 +1172,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 457,
+      "rank": 458,
       "id": 1250818845,
       "name": "nihaisha-nishi-tcm",
       "fullName": "JuneYaooo/nihaisha-nishi-tcm",
@@ -1209,7 +1216,51 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 567,
+      "rank": 483,
+      "id": 1298998324,
+      "name": "beautify-github-readme",
+      "fullName": "oil-oil/beautify-github-readme",
+      "owner": "oil-oil",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/57465570?v=4",
+      "url": "https://github.com/oil-oil/beautify-github-readme",
+      "description": "README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。",
+      "summary": "beautify-github-readme：README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "Agent工具与平台",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "模型与客户端管理",
+        "Agent 编排",
+        "多平台协作"
+      ],
+      "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
+      "installCommand": "npx skills add oil-oil/beautify-github-readme",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 2098,
+      "score": 125.8,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T14:49:57Z",
+      "sourceTopics": [
+        "skill",
+        "codex-skill"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/oil-oil/beautify-github-readme",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/oil__oil__beautify__github__readme.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 568,
       "id": 1184866064,
       "name": "codex-autoresearch",
       "fullName": "leo-lilinxiao/codex-autoresearch",
@@ -1229,7 +1280,7 @@
       "installCommand": "git clone https://github.com/leo-lilinxiao/codex-autoresearch.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3379,
+      "stars": 3385,
       "score": 123.7,
       "activity": "本月活跃",
       "pushedAt": "2026-11-18T19:14:45Z",
@@ -1251,7 +1302,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 577,
+      "rank": 574,
       "id": 1194181229,
       "name": "awesome-codex-plugins",
       "fullName": "hashgraph-online/awesome-codex-plugins",
@@ -1271,8 +1322,8 @@
       "installCommand": "git clone https://github.com/hashgraph-online/awesome-codex-plugins.git",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 1693,
-      "score": 123.5,
+      "stars": 1698,
+      "score": 123.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T20:14:21Z",
       "sourceTopics": [
@@ -1315,10 +1366,10 @@
       "installCommand": "git clone https://github.com/XiaoMaColtAI/math-modeling-skill.git",
       "language": "Python",
       "license": "",
-      "stars": 2038,
+      "stars": 2041,
       "score": 121.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T07:38:18Z",
+      "pushedAt": "2026-12-17T20:23:27Z",
       "sourceTopics": [
         "codex-skill"
       ],
@@ -1338,7 +1389,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 725,
+      "rank": 727,
       "id": 1338470635,
       "name": "ip-as-logo-skill",
       "fullName": "s1dashu/ip-as-logo-skill",
@@ -1358,7 +1409,7 @@
       "installCommand": "npx skills@latest add s1dashu/ip-as-logo-skill",
       "language": "",
       "license": "MIT",
-      "stars": 6907,
+      "stars": 6912,
       "score": 119.2,
       "activity": "近期活跃",
       "pushedAt": "2026-11-06T17:50:39Z",
@@ -1380,7 +1431,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 733,
+      "rank": 734,
       "id": 1340743476,
       "name": "lanshu-create-ai-presenter-video",
       "fullName": "cclank/lanshu-create-ai-presenter-video",
@@ -1400,7 +1451,7 @@
       "installCommand": "git clone https://github.com/cclank/lanshu-create-ai-presenter-video.git \\\n\"$HOME/.codex/skills/lanshu-create-ai-presenter-video\"",
       "language": "HTML",
       "license": "MIT",
-      "stars": 3135,
+      "stars": 3136,
       "score": 118.9,
       "activity": "本月活跃",
       "pushedAt": "2026-11-26T23:54:41Z",
@@ -1426,51 +1477,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 737,
-      "id": 1298998324,
-      "name": "beautify-github-readme",
-      "fullName": "oil-oil/beautify-github-readme",
-      "owner": "oil-oil",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/57465570?v=4",
-      "url": "https://github.com/oil-oil/beautify-github-readme",
-      "description": "README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。",
-      "summary": "beautify-github-readme：README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "Agent工具与平台",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "模型与客户端管理",
-        "Agent 编排",
-        "多平台协作"
-      ],
-      "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-      "installCommand": "npx skills add oil-oil/beautify-github-readme",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 2098,
-      "score": 118.8,
-      "activity": "本月活跃",
-      "pushedAt": "2026-12-05T12:21:43Z",
-      "sourceTopics": [
-        "skill",
-        "codex-skill"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/oil-oil/beautify-github-readme",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/oil__oil__beautify__github__readme.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 739,
+      "rank": 740,
       "id": 1220914655,
       "name": "ian-handdrawn-ppt",
       "fullName": "helloianneo/ian-handdrawn-ppt",
@@ -1512,7 +1519,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 752,
+      "rank": 745,
       "id": 1446179806,
       "name": "youtube-research-skills",
       "fullName": "TubeLabHQ/youtube-research-skills",
@@ -1532,8 +1539,8 @@
       "installCommand": "npx skills add TubeLabHQ/youtube-research-skills",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 1532,
-      "score": 118.5,
+      "stars": 1551,
+      "score": 118.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T16:03:36Z",
       "sourceTopics": [
@@ -1557,7 +1564,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 786,
+      "rank": 788,
       "id": 1298346646,
       "name": "codex-first-customer-finder-skill",
       "fullName": "Kappaemme-git/codex-first-customer-finder-skill",
@@ -1577,7 +1584,7 @@
       "installCommand": "git clone https://github.com/Kappaemme-git/codex-first-customer-finder-skill.git\ncd codex-first-customer-finder-skill\nnode scripts/install.js",
       "language": "Python",
       "license": "MIT",
-      "stars": 1455,
+      "stars": 1460,
       "score": 118,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T11:15:07Z",
@@ -1598,7 +1605,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 866,
+      "rank": 876,
       "id": 1206357666,
       "name": "hyperresearch",
       "fullName": "jordan-gibbs/hyperresearch",
@@ -1618,7 +1625,7 @@
       "installCommand": "git clone https://github.com/jordan-gibbs/hyperresearch.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 5347,
+      "stars": 5351,
       "score": 116.5,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T19:05:10Z",
@@ -1640,7 +1647,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 908,
+      "rank": 919,
       "id": 1306722822,
       "name": "goutoujunshi",
       "fullName": "shengjidaguai-china/goutoujunshi",
@@ -1660,7 +1667,7 @@
       "installCommand": "git clone https://github.com/shengjidaguai-china/goutoujunshi.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 10859,
+      "stars": 10885,
       "score": 115.9,
       "activity": "近期活跃",
       "pushedAt": "2026-09-20T12:23:53Z",
@@ -1681,7 +1688,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1020,
+      "rank": 1023,
       "id": 1170939774,
       "name": "Agentic-SEO-Skill",
       "fullName": "Bhanunamikaze/Agentic-SEO-Skill",
@@ -1701,8 +1708,8 @@
       "installCommand": "git clone https://github.com/Bhanunamikaze/Agentic-SEO-Skill.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 1159,
-      "score": 112.6,
+      "stars": 1162,
+      "score": 112.7,
       "activity": "近期活跃",
       "pushedAt": "2026-10-14T13:06:40Z",
       "sourceTopics": [
@@ -1748,10 +1755,10 @@
       "installCommand": "git clone https://github.com/hang-jin/editaplot.git",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 1440,
-      "score": 109.9,
+      "stars": 1457,
+      "score": 110,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T12:27:31Z",
+      "pushedAt": "2026-12-17T07:46:05Z",
       "sourceTopics": [
         "codex-skill"
       ],
@@ -1769,7 +1776,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1122,
+      "rank": 1121,
       "id": 1277597194,
       "name": "anti-defensive-writing",
       "fullName": "Kiterlin/anti-defensive-writing",
@@ -1789,8 +1796,8 @@
       "installCommand": "git clone https://github.com/Kiterlin/anti-defensive-writing.git",
       "language": "PowerShell",
       "license": "MIT",
-      "stars": 2663,
-      "score": 109.2,
+      "stars": 2667,
+      "score": 109.3,
       "activity": "近期活跃",
       "pushedAt": "2026-10-17T14:11:48Z",
       "sourceTopics": [
@@ -1810,7 +1817,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1218,
+      "rank": 1216,
       "id": 1240191065,
       "name": "agents-best-practices",
       "fullName": "DenisSergeevitch/agents-best-practices",
@@ -1830,8 +1837,8 @@
       "installCommand": "git clone https://github.com/DenisSergeevitch/agents-best-practices.git",
       "language": "",
       "license": "MIT",
-      "stars": 2465,
-      "score": 108.4,
+      "stars": 2466,
+      "score": 108.5,
       "activity": "近期活跃",
       "pushedAt": "2026-10-19T00:12:05Z",
       "sourceTopics": [
@@ -1852,7 +1859,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1715,
+      "rank": 1717,
       "id": 1254102663,
       "name": "female-portrait-director",
       "fullName": "liyue-aigc/female-portrait-director",
@@ -1872,7 +1879,7 @@
       "installCommand": "git clone https://github.com/liyue-aigc/female-portrait-director.git",
       "language": "",
       "license": "MIT",
-      "stars": 1841,
+      "stars": 1844,
       "score": 97.4,
       "activity": "活跃",
       "pushedAt": "2026-07-15T13:22:05Z",

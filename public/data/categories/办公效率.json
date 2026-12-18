@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:03:21.256Z",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2361,
+    "repositories": 2382,
     "sourceTopics": 28,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-09-18",
+    "activeHighStarCutoff": "2026-09-19",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -45,16 +45,16 @@
           "url": "https://github.com/topics/skills"
         },
         {
-          "name": "education",
-          "displayName": "Education",
-          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
-          "url": "https://github.com/topics/education"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "education",
+          "displayName": "Education",
+          "description": "The act or process of imparting or acquiring particular knowledge or skills, as for a profession.",
+          "url": "https://github.com/topics/education"
         },
         {
           "name": "learning",
@@ -80,16 +80,16 @@
       "page": 2,
       "topics": [
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
         },
         {
           "name": "skill-md",
@@ -110,6 +110,12 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
+          "name": "ai-skill",
+          "displayName": "ai-skill",
+          "description": "",
+          "url": "https://github.com/topics/ai-skill"
+        },
+        {
           "name": "learning-by-doing",
           "displayName": "Learning by Doing",
           "description": "Learn skills through hands-on practice, real-world experience, and active problem solving.",
@@ -122,22 +128,16 @@
           "url": "https://github.com/topics/openclaw-skill"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
           "name": "openclaw-skills",
           "displayName": "openclaw-skills",
           "description": "",
           "url": "https://github.com/topics/openclaw-skills"
+        },
+        {
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
         }
       ]
     },
@@ -151,10 +151,10 @@
           "url": "https://github.com/topics/skills-sh"
         },
         {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
+          "name": "workbuddy-skill",
+          "displayName": "workbuddy-skill",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skill"
         },
         {
           "name": "alexa-skill",
@@ -163,16 +163,16 @@
           "url": "https://github.com/topics/alexa-skill"
         },
         {
-          "name": "workbuddy-skill",
-          "displayName": "workbuddy-skill",
-          "description": "",
-          "url": "https://github.com/topics/workbuddy-skill"
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
         },
         {
           "name": "qoder-skill",
@@ -193,16 +193,16 @@
           "url": "https://github.com/topics/workbuddy-skills"
         },
         {
+          "name": "sports",
+          "displayName": "Sports",
+          "description": "Any physical activity or a game featuring skills or fitness.",
+          "url": "https://github.com/topics/sports"
+        },
+        {
           "name": "hermes-skill",
           "displayName": "hermes-skill",
           "description": "",
           "url": "https://github.com/topics/hermes-skill"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
         }
       ]
     }
@@ -281,24 +281,28 @@
       "url": "https://github.com/topics/skill-md"
     },
     {
-      "name": "openclaw-skill",
-      "url": "https://github.com/topics/openclaw-skill"
-    },
-    {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill"
+    },
+    {
+      "name": "openclaw-skill",
+      "url": "https://github.com/topics/openclaw-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
+    },
+    {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw"
     },
     {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
     },
     {
       "name": "qoder-skill",
@@ -315,10 +319,6 @@
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill"
-    },
-    {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
     }
   ],
   "topics": [
@@ -326,168 +326,175 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 90,
-      "stars": 4195169
+      "activeRepositories": 89,
+      "stars": 4206209
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
       "activeRepositories": 82,
-      "stars": 2624340
+      "stars": 2628690
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 85,
-      "stars": 1699765
+      "activeRepositories": 84,
+      "stars": 1705490
     },
     {
       "name": "skill",
       "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 53,
-      "stars": 563560
+      "activeRepositories": 51,
+      "stars": 564419
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 73,
-      "stars": 498040
+      "activeRepositories": 71,
+      "stars": 500058
     },
     {
       "name": "codex-skills",
       "url": "https://github.com/topics/codex-skills",
       "repositories": 100,
-      "activeRepositories": 70,
-      "stars": 451002
+      "activeRepositories": 69,
+      "stars": 452035
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 61,
-      "stars": 247749
+      "activeRepositories": 59,
+      "stars": 249043
     },
     {
       "name": "ai-skills",
       "url": "https://github.com/topics/ai-skills",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 243751
+      "activeRepositories": 60,
+      "stars": 244497
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 91,
       "activeRepositories": 47,
-      "stars": 256039
+      "stars": 256196
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 52,
-      "activeRepositories": 42,
-      "stars": 65473
+      "repositories": 55,
+      "activeRepositories": 46,
+      "stars": 65853
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 31,
-      "activeRepositories": 21,
-      "stars": 84237
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 84459
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 131859
+      "stars": 132783
     },
     {
       "name": "claude-skill",
       "url": "https://github.com/topics/claude-skill",
       "repositories": 30,
       "activeRepositories": 14,
-      "stars": 120888
+      "stars": 121163
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
-      "activeRepositories": 25,
-      "stars": 112127
+      "activeRepositories": 24,
+      "stars": 112503
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh",
       "repositories": 30,
       "activeRepositories": 23,
-      "stars": 79130
+      "stars": 79361
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 13,
-      "stars": 33699
+      "stars": 33783
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
       "activeRepositories": 18,
-      "stars": 32098
+      "stars": 32141
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
       "repositories": 30,
       "activeRepositories": 20,
-      "stars": 5405
+      "stars": 5411
     },
     {
       "name": "hermes-skill",
       "url": "https://github.com/topics/hermes-skill",
       "repositories": 28,
       "activeRepositories": 15,
-      "stars": 52366
+      "stars": 52493
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1597840
+      "stars": 1602180
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 20,
-      "activeRepositories": 13,
-      "stars": 5238
+      "activeRepositories": 12,
+      "stars": 5265
     },
     {
       "name": "workbuddy-skills",
       "url": "https://github.com/topics/workbuddy-skills",
       "repositories": 18,
-      "activeRepositories": 17,
-      "stars": 1062
+      "activeRepositories": 16,
+      "stars": 1066
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 556
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 17,
-      "activeRepositories": 17,
+      "repositories": 16,
+      "activeRepositories": 16,
       "stars": 60
     },
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill",
-      "repositories": 16,
-      "activeRepositories": 16,
+      "repositories": 15,
+      "activeRepositories": 15,
       "stars": 240
     },
     {
@@ -509,32 +516,32 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 67
+      "count": 70
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 559
+      "count": 569
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 108
+      "count": 107
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 251
+      "count": 259
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 70
+      "count": 69
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 140
+      "count": 139
     },
     {
       "name": "自动化",
@@ -544,7 +551,7 @@
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 42
+      "count": 44
     },
     {
       "name": "记忆与上下文",
@@ -554,12 +561,12 @@
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 300
+      "count": 301
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 79
+      "count": 80
     },
     {
       "name": "技能开发",
@@ -574,12 +581,12 @@
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 326
     }
   ],
   "skills": [
     {
-      "rank": 13,
+      "rank": 14,
       "id": 1201173969,
       "name": "caveman",
       "fullName": "JuliusBrussee/caveman",
@@ -599,7 +606,7 @@
       "installCommand": "npx @caveman-ai/cli@latest",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 127125,
+      "stars": 127325,
       "score": 164.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T05:14:27Z",
@@ -624,7 +631,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 14,
+      "rank": 15,
       "id": 1126947080,
       "name": "obsidian-skills",
       "fullName": "obsidianmd/obsidian-skills",
@@ -644,7 +651,7 @@
       "installCommand": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills",
       "language": "Shell",
       "license": "MIT",
-      "stars": 59094,
+      "stars": 59190,
       "score": 164.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T17:54:00Z",
@@ -692,7 +699,7 @@
       "installCommand": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
       "language": "Shell",
       "license": "MIT",
-      "stars": 28630,
+      "stars": 28654,
       "score": 161,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T04:56:50Z",
@@ -741,7 +748,7 @@
       "installCommand": "Plus analyze-only, generate-from-analysis, and update/fold-in workflows. After a conversion, the converter can publish the generated skill to GitHub (`--private` by default) so any host installs it with `npx skills add`.\n▶️ **All modes and examples → [docs/usage.md](docs/usage.md)**\n💬 **In practice → [use cases](https://github.com/virgiliojr94/book-to-skill",
       "language": "Python",
       "license": "MIT",
-      "stars": 40484,
+      "stars": 40531,
       "score": 152.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-13T21:21:54Z",
@@ -766,7 +773,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 125,
+      "rank": 123,
       "id": 1182212878,
       "name": "OfficeCLI",
       "fullName": "iOfficeAI/OfficeCLI",
@@ -786,7 +793,7 @@
       "installCommand": "curl -fsSL https://raw.githubusercontent.com/iOfficeAI/OfficeCLI/main/install.sh | bash\nofficecli create deck.pptx\nofficecli watch deck.pptx",
       "language": "C#",
       "license": "Apache-2.0",
-      "stars": 34101,
+      "stars": 34127,
       "score": 146.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T16:30:11Z",
@@ -812,7 +819,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 144,
+      "rank": 141,
       "id": 1232669890,
       "name": "SkillOpt",
       "fullName": "microsoft/SkillOpt",
@@ -832,10 +839,10 @@
       "installCommand": "pip install -e \".[webui]\"\npython -m skillopt_webui.app",
       "language": "Python",
       "license": "MIT",
-      "stars": 20028,
-      "score": 145.2,
+      "stars": 20053,
+      "score": 145.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T02:11:48Z",
+      "pushedAt": "2026-12-18T02:11:53Z",
       "sourceTopics": [
         "agent-skills"
       ],
@@ -857,7 +864,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 148,
+      "rank": 146,
       "id": 1053118194,
       "name": "ai-agent-book",
       "fullName": "bojieli/ai-agent-book",
@@ -877,7 +884,7 @@
       "installCommand": "git clone https://github.com/bojieli/ai-agent-book.git\ncd ai-agent-book",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 61643,
+      "stars": 61710,
       "score": 145,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T04:07:42Z",
@@ -896,7 +903,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 156,
+      "rank": 155,
       "id": 965615190,
       "name": "BMAD-METHOD",
       "fullName": "bmad-code-org/BMAD-METHOD",
@@ -916,10 +923,10 @@
       "installCommand": "npx bmad-method\nnpx bmad-method install -m method -t claude-code -y",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 56890,
+      "stars": 56968,
       "score": 144.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T17:04:38Z",
+      "pushedAt": "2026-12-18T02:55:35Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -939,7 +946,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 177,
+      "rank": 176,
       "id": 1092047360,
       "name": "claude-howto",
       "fullName": "luongnv89/claude-howto",
@@ -959,7 +966,7 @@
       "installCommand": "git clone https://github.com/luongnv89/claude-howto.git\ncd claude-howto\nmkdir -p /path/to/your-project/.claude/commands",
       "language": "Python",
       "license": "MIT",
-      "stars": 48040,
+      "stars": 48049,
       "score": 142.4,
       "activity": "本周活跃",
       "pushedAt": "2026-12-12T14:32:53Z",
@@ -978,7 +985,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 178,
+      "rank": 177,
       "id": 1171026502,
       "name": "cli",
       "fullName": "googleworkspace/cli",
@@ -998,7 +1005,7 @@
       "installCommand": "npm install -g @googleworkspace/cli",
       "language": "Rust",
       "license": "Apache-2.0",
-      "stars": 32807,
+      "stars": 32812,
       "score": 142.4,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T16:08:39Z",
@@ -1040,10 +1047,10 @@
       "installCommand": "git clone https://github.com/handsomestWei/patent-disclosure-skill.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 14395,
+      "stars": 14422,
       "score": 141.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T03:59:18Z",
+      "pushedAt": "2026-12-18T03:59:39Z",
       "sourceTopics": [
         "skill"
       ],
@@ -1061,7 +1068,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 198,
+      "rank": 197,
       "id": 254832799,
       "name": "hackingtool",
       "fullName": "Z4nzu/hackingtool",
@@ -1081,7 +1088,7 @@
       "installCommand": "git clone https://github.com/Z4nzu/hackingtool.git\ncd hackingtool\npipx install .",
       "language": "Python",
       "license": "MIT",
-      "stars": 82740,
+      "stars": 82767,
       "score": 141,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T14:13:33Z",
@@ -1100,7 +1107,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 203,
+      "rank": 202,
       "id": 712111618,
       "name": "marker",
       "fullName": "datalab-to/marker",
@@ -1120,7 +1127,7 @@
       "installCommand": "pip install marker-pdf",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 41285,
+      "stars": 41291,
       "score": 140.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T01:36:16Z",
@@ -1160,10 +1167,10 @@
       "installCommand": "claude plugin marketplace add AgriciDaniel/claude-obsidian\nclaude plugin install claude-obsidian@agricidaniel-claude-obsidian",
       "language": "Python",
       "license": "MIT",
-      "stars": 17186,
+      "stars": 17198,
       "score": 139.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-13T12:46:36Z",
+      "pushedAt": "2026-12-17T12:16:03Z",
       "sourceTopics": [
         "agent-skills",
         "claude-code-skill"
@@ -1187,7 +1194,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 242,
+      "rank": 244,
       "id": 285864199,
       "name": "go-zero",
       "fullName": "zeromicro/go-zero",
@@ -1207,10 +1214,10 @@
       "installCommand": "go install github.com/zeromicro/go-zero/tools/goctl@latest\nbrew install goctl\ndocker pull kevinwan/goctl",
       "language": "Go",
       "license": "MIT",
-      "stars": 33474,
+      "stars": 33479,
       "score": 138.6,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T02:02:26Z",
+      "pushedAt": "2026-12-17T19:46:52Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1228,7 +1235,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 249,
+      "rank": 251,
       "id": 543101941,
       "name": "univer",
       "fullName": "dream-num/univer",
@@ -1248,10 +1255,10 @@
       "installCommand": "pnpm add @univerjs/presets @univerjs/preset-sheets-core",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 32668,
+      "stars": 32676,
       "score": 138.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:26:47Z",
+      "pushedAt": "2026-12-18T05:19:01Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1267,7 +1274,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 276,
+      "rank": 277,
       "id": 253975496,
       "name": "Resume-Matcher",
       "fullName": "srbhr/Resume-Matcher",
@@ -1287,7 +1294,7 @@
       "installCommand": "git clone https://github.com/srbhr/Resume-Matcher.git\ncd Resume-Matcher\ncd apps/backend",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 29627,
+      "stars": 29637,
       "score": 137.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T20:19:30Z",
@@ -1309,7 +1316,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 305,
+      "rank": 304,
       "id": 1123956658,
       "name": "plannotator",
       "fullName": "backnotprop/plannotator",
@@ -1329,10 +1336,10 @@
       "installCommand": "The installer downloads the binary from GitHub Releases. A full install can also contact GitHub for release resolution and agent files, and npm for Pi or selected extra skills. Pinning `--version` skips only GitHub API release resolution, not the release download. See the [privacy policy](https://plannotator.ai/privacy) for the complete network boundaries.\nW",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 17487,
-      "score": 135.8,
+      "stars": 17543,
+      "score": 135.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:52:39Z",
+      "pushedAt": "2026-12-18T05:28:39Z",
       "sourceTopics": [
         "skills"
       ],
@@ -1355,7 +1362,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 358,
+      "rank": 360,
       "id": 143328315,
       "name": "mindshub",
       "fullName": "mindsdb/mindshub",
@@ -1375,7 +1382,7 @@
       "installCommand": "git clone --recurse-submodules https://github.com/mindsdb/minds.git\ncd minds",
       "language": "Makefile",
       "license": "MIT",
-      "stars": 39913,
+      "stars": 39919,
       "score": 133.4,
       "activity": "本月活跃",
       "pushedAt": "2026-11-25T22:13:45Z",
@@ -1396,7 +1403,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 375,
+      "rank": 377,
       "id": 1033778670,
       "name": "AionUi",
       "fullName": "iOfficeAI/AionUi",
@@ -1416,7 +1423,7 @@
       "installCommand": "brew install aionui",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 34891,
+      "stars": 34914,
       "score": 132,
       "activity": "近期活跃",
       "pushedAt": "2026-11-05T05:31:20Z",
@@ -1443,7 +1450,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 431,
+      "rank": 430,
       "id": 1210155353,
       "name": "SenseNova-Skills",
       "fullName": "OpenSenseNova/SenseNova-Skills",
@@ -1463,7 +1470,7 @@
       "installCommand": "git clone https://github.com/OpenSenseNova/SenseNova-Skills.git --depth=1\nmkdir -p ~/.openclaw/skills\ncp -r SenseNova-Skills/skills/* ~/.openclaw/skills/",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 6096,
+      "stars": 6097,
       "score": 128.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T07:35:35Z",
@@ -1484,7 +1491,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 482,
+      "rank": 487,
       "id": 1216173720,
       "name": "Kami",
       "fullName": "tw93/Kami",
@@ -1504,7 +1511,7 @@
       "installCommand": "npx skills add tw93/kami -a claude-code codex cursor -g -y",
       "language": "HTML",
       "license": "MIT",
-      "stars": 12850,
+      "stars": 12861,
       "score": 125.6,
       "activity": "本月活跃",
       "pushedAt": "2026-12-05T05:45:28Z",
@@ -1527,7 +1534,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 500,
+      "rank": 504,
       "id": 1249703818,
       "name": "mailflare",
       "fullName": "coworkinc/mailflare",
@@ -1547,10 +1554,10 @@
       "installCommand": "npx skills add coworkinc/skills",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 9238,
+      "stars": 9273,
       "score": 125.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T15:10:54Z",
+      "pushedAt": "2026-12-17T15:01:36Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1568,7 +1575,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 530,
+      "rank": 531,
       "id": 1115161703,
       "name": "gogcli",
       "fullName": "openclaw/gogcli",
@@ -1588,7 +1595,7 @@
       "installCommand": "brew install openclaw/tap/gogcli\ngog --version",
       "language": "Go",
       "license": "MIT",
-      "stars": 8665,
+      "stars": 8667,
       "score": 124.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-12T02:29:46Z",
@@ -1607,7 +1614,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 534,
+      "rank": 535,
       "id": 918778709,
       "name": "fast-agent",
       "fullName": "evalstate/fast-agent",
@@ -1630,7 +1637,7 @@
       "stars": 4003,
       "score": 124.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T21:55:26Z",
+      "pushedAt": "2026-12-17T06:14:07Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1644,48 +1651,6 @@
         "videoUrl": ""
       },
       "detailPath": "data/details/evalstate__fast__agent.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 539,
-      "id": 1187817252,
-      "name": "My-Brain-Is-Full-Crew",
-      "fullName": "gnekt/My-Brain-Is-Full-Crew",
-      "owner": "gnekt",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/39567665?v=4",
-      "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
-      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
-      "summary": "My-Brain-Is-Full-Crew：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、OpenCode 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "cd /path/to/your-vault\ngit clone https://github.com/gnekt/My-Brain-Is-Full-Crew.git\ncd My-Brain-Is-Full-Crew",
-      "language": "Shell",
-      "license": "NOASSERTION",
-      "stars": 3974,
-      "score": 124.4,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-09T15:54:17Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "OpenCode",
-        "Antigravity"
-      ],
-      "skillCount": 14,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/gnekt/My-Brain-Is-Full-Crew",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/gnekt__my__brain__is__full__crew.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
@@ -1710,10 +1675,10 @@
       "installCommand": "git clone https://github.com/logancyang/obsidian-copilot.git",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 8126,
-      "score": 123.8,
+      "stars": 8130,
+      "score": 123.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T01:29:20Z",
+      "pushedAt": "2026-12-18T05:00:14Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -1752,7 +1717,7 @@
       "installCommand": "hermes gateway run                  # terminal 1\ncd ~/hermes-workspace && pnpm dev   # terminal 2",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 6894,
+      "stars": 6895,
       "score": 123.1,
       "activity": "本月活跃",
       "pushedAt": "2026-12-04T22:03:49Z",
@@ -1774,7 +1739,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 635,
+      "rank": 633,
       "id": 1092407718,
       "name": "macro",
       "fullName": "macro-inc/macro",
@@ -1794,10 +1759,10 @@
       "installCommand": "git clone https://github.com/macro-inc/macro.git",
       "language": "Rust",
       "license": "AGPL-3.0",
-      "stars": 7051,
+      "stars": 7071,
       "score": 122.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T23:43:02Z",
+      "pushedAt": "2026-12-18T02:28:35Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -1813,7 +1778,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 645,
+      "rank": 642,
       "id": 1396117711,
       "name": "OpenDots",
       "fullName": "CopilotKit/OpenDots",
@@ -1833,10 +1798,10 @@
       "installCommand": "git clone https://github.com/CopilotKit/OpenDots.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 6939,
+      "stars": 6941,
       "score": 122.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T09:58:14Z",
+      "pushedAt": "2026-12-18T00:51:57Z",
       "sourceTopics": [],
       "platforms": [
         "GitHub Copilot"
@@ -1852,7 +1817,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 663,
+      "rank": 664,
       "id": 627925034,
       "name": "AiNiee",
       "fullName": "NEKOparapa/AiNiee",
@@ -1872,10 +1837,10 @@
       "installCommand": "git clone https://github.com/NEKOparapa/AiNiee.git",
       "language": "Python",
       "license": "AGPL-3.0",
-      "stars": 6633,
+      "stars": 6636,
       "score": 121.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-12T12:25:48Z",
+      "pushedAt": "2026-12-17T11:55:01Z",
       "sourceTopics": [],
       "platforms": [
         "OpenCode"
@@ -1891,7 +1856,48 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 690,
+      "rank": 689,
+      "id": 741450201,
+      "name": "AutoRAG",
+      "fullName": "Marker-Inc-Korea/AutoRAG",
+      "owner": "Marker-Inc-Korea",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
+      "summary": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "bun install -g @autorag/librarian   # or: npm install -g @autorag/librarian\nautorag lite init --search-paths \"$HOME/Documents\" --workspace \"$HOME/.autorag/workspace\"\nautorag refresh --json",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 6350,
+      "score": 121.3,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T16:18:13Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Marker-Inc-Korea/AutoRAG",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/marker__inc__korea__autorag.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 693,
       "id": 403559729,
       "name": "yao",
       "fullName": "YaoApp/yao",
@@ -1911,7 +1917,7 @@
       "installCommand": "git clone https://github.com/YaoApp/yao.git",
       "language": "Go",
       "license": "NOASSERTION",
-      "stars": 8394,
+      "stars": 8395,
       "score": 121.2,
       "activity": "本月活跃",
       "pushedAt": "2026-12-06T10:19:35Z",
@@ -1932,48 +1938,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 691,
-      "id": 741450201,
-      "name": "AutoRAG",
-      "fullName": "Marker-Inc-Korea/AutoRAG",
-      "owner": "Marker-Inc-Korea",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
-      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
-      "summary": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "bun install -g @autorag/librarian   # or: npm install -g @autorag/librarian\nautorag lite init --search-paths \"$HOME/Documents\" --workspace \"$HOME/.autorag/workspace\"\nautorag refresh --json",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "stars": 6327,
-      "score": 121.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:56:30Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/Marker-Inc-Korea/AutoRAG",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/marker__inc__korea__autorag.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 708,
+      "rank": 711,
       "id": 1202549948,
       "name": "obsidian-wiki",
       "fullName": "Ar9av/obsidian-wiki",
@@ -1993,7 +1958,7 @@
       "installCommand": "pip install obsidian-wiki\nobsidian-wiki setup --vault ~/brain",
       "language": "Python",
       "license": "MIT",
-      "stars": 4014,
+      "stars": 4021,
       "score": 120.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T08:52:23Z",
@@ -2017,7 +1982,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 720,
+      "rank": 725,
       "id": 1204828304,
       "name": "llm_wiki",
       "fullName": "nashsu/llm_wiki",
@@ -2037,7 +2002,7 @@
       "installCommand": "git clone https://github.com/nashsu/llm_wiki.git\ncd llm_wiki\nnpm install",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 22302,
+      "stars": 22325,
       "score": 119.4,
       "activity": "近期活跃",
       "pushedAt": "2026-10-21T11:17:29Z",
@@ -2057,7 +2022,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 728,
+      "rank": 729,
       "id": 1143312686,
       "name": "natively-cluely-ai-assistant",
       "fullName": "Natively-AI-assistant/natively-cluely-ai-assistant",
@@ -2077,10 +2042,10 @@
       "installCommand": "brew install --cask Natively-AI-assistant/tap/natively",
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "stars": 3543,
+      "stars": 3549,
       "score": 119.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:58:31Z",
+      "pushedAt": "2026-12-18T00:36:06Z",
       "sourceTopics": [
         "claude-skills"
       ],
@@ -2102,7 +2067,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 735,
+      "rank": 737,
       "id": 632871628,
       "name": "agenta",
       "fullName": "Agenta-AI/agenta",
@@ -2122,10 +2087,10 @@
       "installCommand": "git clone https://github.com/Agenta-AI/agenta.git",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 4996,
+      "stars": 4998,
       "score": 118.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T17:24:38Z",
+      "pushedAt": "2026-12-17T21:14:02Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -2144,7 +2109,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 746,
+      "rank": 747,
       "id": 798235565,
       "name": "x",
       "fullName": "ant-design/x",
@@ -2164,7 +2129,7 @@
       "installCommand": "$ npm i -g utoo\n$ ut [install]\n$ ut start # Method 1: Start via main package script",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4880,
+      "stars": 4882,
       "score": 118.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-17T02:57:02Z",
@@ -2183,7 +2148,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 783,
+      "rank": 784,
       "id": 138194612,
       "name": "Knowledge-Base",
       "fullName": "slowmist/Knowledge-Base",
@@ -2222,7 +2187,46 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 820,
+      "rank": 803,
+      "id": 40307075,
+      "name": "awesome-newsletters",
+      "fullName": "zudochkin/awesome-newsletters",
+      "owner": "zudochkin",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/283295?v=4",
+      "url": "https://github.com/zudochkin/awesome-newsletters",
+      "description": "A list of amazing Newsletters",
+      "summary": "awesome-newsletters 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+      "category": "办公效率",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/zudochkin/awesome-newsletters.git",
+      "language": "",
+      "license": "",
+      "stars": 4518,
+      "score": 117.7,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T18:42:47Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": true,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/zudochkin/awesome-newsletters",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/zudochkin__awesome__newsletters.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 816,
       "id": 1281033762,
       "name": "edgeever",
       "fullName": "tianma-if/edgeever",
@@ -2242,10 +2246,10 @@
       "installCommand": "git clone https://github.com/tianma-if/edgeever.git",
       "language": "TypeScript",
       "license": "AGPL-3.0",
-      "stars": 4393,
-      "score": 117.4,
+      "stars": 4427,
+      "score": 117.5,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:36:53Z",
+      "pushedAt": "2026-12-18T01:38:12Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -2262,6 +2266,48 @@
     },
     {
       "rank": 826,
+      "id": 1187817252,
+      "name": "My-Brain-Is-Full-Crew",
+      "fullName": "gnekt/My-Brain-Is-Full-Crew",
+      "owner": "gnekt",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/39567665?v=4",
+      "url": "https://github.com/gnekt/My-Brain-Is-Full-Crew",
+      "description": "Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI, Antigravity CLI and OpenCode, in any language.",
+      "summary": "My-Brain-Is-Full-Crew：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、OpenCode 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "cd /path/to/your-vault\ngit clone https://github.com/gnekt/My-Brain-Is-Full-Crew.git\ncd My-Brain-Is-Full-Crew",
+      "language": "Shell",
+      "license": "NOASSERTION",
+      "stars": 3975,
+      "score": 117.4,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-09T15:54:17Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "OpenCode",
+        "Antigravity"
+      ],
+      "skillCount": 14,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/gnekt/My-Brain-Is-Full-Crew",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/gnekt__my__brain__is__full__crew.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 831,
       "id": 971992642,
       "name": "53AIHub",
       "fullName": "53AI/53AIHub",
@@ -2281,7 +2327,7 @@
       "installCommand": "git clone https://github.com/53ai/53aihub.git\ncd 53aihub",
       "language": "Go",
       "license": "NOASSERTION",
-      "stars": 4348,
+      "stars": 4334,
       "score": 117.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-12T07:28:49Z",
@@ -2300,7 +2346,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 830,
+      "rank": 832,
       "id": 1187709537,
       "name": "dingtalk-workspace-cli",
       "fullName": "DingTalk-Real-AI/dingtalk-workspace-cli",
@@ -2320,10 +2366,10 @@
       "installCommand": "```powershell\n$env:DWS_NO_SKILLS = \"1\"\nnpm install -g dingtalk-workspace-cli",
       "language": "Go",
       "license": "Apache-2.0",
-      "stars": 4317,
+      "stars": 4321,
       "score": 117.3,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T03:06:59Z",
+      "pushedAt": "2026-12-18T03:51:56Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -2339,7 +2385,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 836,
+      "rank": 839,
       "id": 1215974868,
       "name": "mercury-agent",
       "fullName": "cosmicstack-labs/mercury-agent",
@@ -2359,10 +2405,10 @@
       "installCommand": "Or with npm on Node.js 22+: `npm i -g @cosmicstack/mercury-agent`\n**2. Run it.**",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 4276,
+      "stars": 4301,
       "score": 117.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T21:11:22Z",
+      "pushedAt": "2026-12-17T22:12:44Z",
       "sourceTopics": [],
       "platforms": [
         "Gemini CLI"
@@ -2378,7 +2424,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 863,
+      "rank": 869,
       "id": 70271182,
       "name": "OpenOutreach",
       "fullName": "eracle/OpenOutreach",
@@ -2398,7 +2444,7 @@
       "installCommand": "git clone https://github.com/eracle/OpenOutreach.git",
       "language": "Python",
       "license": "Apache-2.0",
-      "stars": 4062,
+      "stars": 4067,
       "score": 116.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T16:43:31Z",
@@ -2417,7 +2463,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 905,
+      "rank": 914,
       "id": 979799945,
       "name": "docmd",
       "fullName": "docmd-io/docmd",
@@ -2437,10 +2483,10 @@
       "installCommand": "git clone https://github.com/docmd-io/docmd.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 2592,
+      "stars": 2593,
       "score": 116,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T17:12:03Z",
+      "pushedAt": "2026-12-17T15:19:40Z",
       "sourceTopics": [
         "ai-skills"
       ],
@@ -2458,7 +2504,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 925,
+      "rank": 936,
       "id": 1054812421,
       "name": "Infographic",
       "fullName": "antvis/Infographic",
@@ -2478,7 +2524,7 @@
       "installCommand": "git clone https://github.com/antvis/Infographic.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 7258,
+      "stars": 7261,
       "score": 115.7,
       "activity": "本月活跃",
       "pushedAt": "2026-12-02T04:57:19Z",
@@ -2497,7 +2543,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 938,
+      "rank": 949,
       "id": 973788136,
       "name": "google_workspace_mcp",
       "fullName": "taylorwilsdon/google_workspace_mcp",
@@ -2517,7 +2563,7 @@
       "installCommand": "git clone https://github.com/taylorwilsdon/google_workspace_mcp.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3671,
+      "stars": 3673,
       "score": 115.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T21:05:36Z",
@@ -2537,7 +2583,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 943,
+      "rank": 954,
       "id": 1277578741,
       "name": "codex-orange-book",
       "fullName": "bozhouDev/codex-orange-book",
@@ -2557,7 +2603,7 @@
       "installCommand": "git clone https://github.com/bozhouDev/codex-orange-book.git",
       "language": "HTML",
       "license": "MIT",
-      "stars": 3633,
+      "stars": 3635,
       "score": 115.5,
       "activity": "本周活跃",
       "pushedAt": "2026-12-11T02:46:43Z",
@@ -2576,48 +2622,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 989,
-      "id": 1415214046,
-      "name": "new-term-radar",
-      "fullName": "zhuyansen/new-term-radar",
-      "owner": "zhuyansen",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/24306647?v=4",
-      "url": "https://github.com/zhuyansen/new-term-radar",
-      "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
-      "summary": "new-term-radar：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/zhuyansen/new-term-radar.git",
-      "language": "Python",
-      "license": "MIT",
-      "stars": 2291,
-      "score": 114.7,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-14T07:05:05Z",
-      "sourceTopics": [
-        "claude-skills"
-      ],
-      "platforms": [
-        "Claude"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/zhuyansen/new-term-radar",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/zhuyansen__new__term__radar.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 991,
+      "rank": 994,
       "id": 1421238802,
       "name": "dyz-gongwen-skills",
       "fullName": "duyunzhoudyz/dyz-gongwen-skills",
@@ -2637,8 +2642,8 @@
       "installCommand": "git clone https://github.com/duyunzhoudyz/dyz-gongwen-skills.git",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 1062,
-      "score": 114.7,
+      "stars": 1067,
+      "score": 114.8,
       "activity": "本周活跃",
       "pushedAt": "2026-12-14T12:12:27Z",
       "sourceTopics": [
@@ -2660,7 +2665,48 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1090,
+      "rank": 996,
+      "id": 1415214046,
+      "name": "new-term-radar",
+      "fullName": "zhuyansen/new-term-radar",
+      "owner": "zhuyansen",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/24306647?v=4",
+      "url": "https://github.com/zhuyansen/new-term-radar",
+      "description": "Daily radar for new AI terms: names of new models, products and repos, caught on X, Hugging Face, GitHub and sitemaps before keyword tools list them.",
+      "summary": "new-term-radar：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/zhuyansen/new-term-radar.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 2293,
+      "score": 114.7,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-14T07:05:05Z",
+      "sourceTopics": [
+        "claude-skills"
+      ],
+      "platforms": [
+        "Claude"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/zhuyansen/new-term-radar",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/zhuyansen__new__term__radar.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1092,
       "id": 1371218594,
       "name": "mr-mak-workspace",
       "fullName": "witnesstodark/mr-mak-workspace",
@@ -2680,8 +2726,8 @@
       "installCommand": "git clone https://github.com/witnesstodark/mr-mak-workspace.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 971,
-      "score": 109.8,
+      "stars": 976,
+      "score": 109.9,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T07:43:35Z",
       "sourceTopics": [],
@@ -2700,7 +2746,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1108,
+      "rank": 1114,
       "id": 1265947881,
       "name": "reticle",
       "fullName": "reticlehq/reticle",
@@ -2720,10 +2766,10 @@
       "installCommand": "git clone https://github.com/reticlehq/reticle.git",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 1373,
+      "stars": 1374,
       "score": 109.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:53:50Z",
+      "pushedAt": "2026-12-17T08:38:24Z",
       "sourceTopics": [
         "skills-sh"
       ],
@@ -2761,10 +2807,10 @@
       "installCommand": "git clone https://github.com/busabase/busabase.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 929,
-      "score": 109.3,
+      "stars": 930,
+      "score": 109.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-15T07:59:33Z",
+      "pushedAt": "2026-12-17T17:12:45Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -2781,7 +2827,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1118,
+      "rank": 1125,
       "id": 321631117,
       "name": "dedao-dl",
       "fullName": "yann0917/dedao-dl",
@@ -2801,7 +2847,7 @@
       "installCommand": "git clone https://github.com/yann0917/dedao-dl.git",
       "language": "Go",
       "license": "MIT",
-      "stars": 927,
+      "stars": 928,
       "score": 109.3,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T19:38:13Z",
@@ -2820,46 +2866,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1123,
-      "id": 980905149,
-      "name": "voiden",
-      "fullName": "VoidenHQ/voiden",
-      "owner": "VoidenHQ",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/207947048?v=4",
-      "url": "https://github.com/VoidenHQ/voiden",
-      "description": "Design, Test and Document APIs in plain Markdown. Compose Requests with API blocks. Reuse, Replace & Version everything just like code. Offline, Truly Git Native, No Lock-in.",
-      "summary": "voiden：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/VoidenHQ/voiden.git",
-      "language": "TypeScript",
-      "license": "Apache-2.0",
-      "stars": 1993,
-      "score": 109.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-15T12:01:36Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Agent Skills"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/VoidenHQ/voiden",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/voidenhq__voiden.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1151,
+      "rank": 1131,
       "id": 1402021312,
       "name": "Lyapunov",
       "fullName": "ManfredCh/Lyapunov",
@@ -2879,10 +2886,10 @@
       "installCommand": "git clone https://github.com/ManfredCh/Lyapunov.git",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 1949,
-      "score": 109,
+      "stars": 1986,
+      "score": 109.2,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T04:22:08Z",
+      "pushedAt": "2026-12-17T12:02:25Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -2898,7 +2905,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1191,
+      "rank": 1195,
       "id": 1157286147,
       "name": "latex-document-skill",
       "fullName": "ndpvt-web/latex-document-skill",
@@ -2921,7 +2928,7 @@
       "stars": 874,
       "score": 108.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T13:02:26Z",
+      "pushedAt": "2026-12-17T07:56:56Z",
       "sourceTopics": [],
       "platforms": [
         "Claude"
@@ -2937,7 +2944,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1201,
+      "rank": 1203,
       "id": 934147482,
       "name": "MuseBot",
       "fullName": "yincongcyincong/MuseBot",
@@ -2957,7 +2964,7 @@
       "installCommand": "git clone https://github.com/yincongcyincong/MuseBot.git",
       "language": "Go",
       "license": "MIT",
-      "stars": 1867,
+      "stars": 1872,
       "score": 108.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-16T02:17:40Z",
@@ -2976,7 +2983,46 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1235,
+      "rank": 1225,
+      "id": 1487029964,
+      "name": "Vidu-S3",
+      "fullName": "shengshu-ai/Vidu-S3",
+      "owner": "shengshu-ai",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/133188292?v=4",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "summary": "Vidu-S3：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/shengshu-ai/Vidu-S3.git",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 1838,
+      "score": 108.4,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-10T06:09:27Z",
+      "sourceTopics": [],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/shengshu-ai/Vidu-S3",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/shengshu__ai__vidu__s3.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1244,
       "id": 298824567,
       "name": "EGamePlay",
       "fullName": "m969/EGamePlay",
@@ -3017,46 +3063,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1238,
-      "id": 1487029964,
-      "name": "Vidu-S3",
-      "fullName": "shengshu-ai/Vidu-S3",
-      "owner": "shengshu-ai",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/133188292?v=4",
-      "url": "https://github.com/shengshu-ai/Vidu-S3",
-      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-      "summary": "Vidu-S3：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/shengshu-ai/Vidu-S3.git",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "stars": 1804,
-      "score": 108.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-10T06:09:27Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Agent Skills"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/shengshu-ai/Vidu-S3",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/shengshu__ai__vidu__s3.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1243,
+      "rank": 1248,
       "id": 1251086916,
       "name": "harness-anything",
       "fullName": "yb2460/harness-anything",
@@ -3076,7 +3083,7 @@
       "installCommand": "git clone https://github.com/yb2460/harness-anything.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 3502,
+      "stars": 3520,
       "score": 108.1,
       "activity": "近期活跃",
       "pushedAt": "2026-10-09T17:59:28Z",
@@ -3095,7 +3102,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1255,
+      "rank": 1261,
       "id": 1173545104,
       "name": "muesli",
       "fullName": "Muesli-HQ/muesli",
@@ -3115,10 +3122,10 @@
       "installCommand": "git clone https://github.com/Muesli-HQ/muesli.git",
       "language": "Swift",
       "license": "MIT",
-      "stars": 1763,
+      "stars": 1769,
       "score": 108,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T21:40:24Z",
+      "pushedAt": "2026-12-18T04:58:50Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -3154,10 +3161,10 @@
       "installCommand": "git clone https://github.com/hhyqhh/inno-agent.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 1741,
-      "score": 107.8,
+      "stars": 1755,
+      "score": 107.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-15T11:06:27Z",
+      "pushedAt": "2026-12-17T06:18:53Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -3173,7 +3180,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1297,
+      "rank": 1303,
       "id": 660706360,
       "name": "Agently",
       "fullName": "AgentEra/Agently",
@@ -3213,7 +3220,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1343,
+      "rank": 1349,
       "id": 1233976060,
       "name": "huashu-md-html",
       "fullName": "alchaincyf/huashu-md-html",
@@ -3233,7 +3240,7 @@
       "installCommand": "git clone https://github.com/alchaincyf/huashu-md-html.git",
       "language": "CSS",
       "license": "MIT",
-      "stars": 959,
+      "stars": 958,
       "score": 106.7,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T03:58:44Z",
@@ -3257,7 +3264,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1348,
+      "rank": 1354,
       "id": 1217028120,
       "name": "claude-skill-social-post",
       "fullName": "Hao0321/claude-skill-social-post",
@@ -3277,7 +3284,7 @@
       "installCommand": "git clone https://github.com/Hao0321/claude-skill-social-post.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 940,
+      "stars": 944,
       "score": 106.5,
       "activity": "本月活跃",
       "pushedAt": "2026-11-23T17:55:06Z",
@@ -3298,46 +3305,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1400,
-      "id": 40307075,
-      "name": "awesome-newsletters",
-      "fullName": "zudochkin/awesome-newsletters",
-      "owner": "zudochkin",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/283295?v=4",
-      "url": "https://github.com/zudochkin/awesome-newsletters",
-      "description": "A list of amazing Newsletters",
-      "summary": "awesome-newsletters 是一个面向 Agent Skills 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-      "category": "办公效率",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/zudochkin/awesome-newsletters.git",
-      "language": "",
-      "license": "",
-      "stars": 4517,
-      "score": 102.7,
-      "activity": "近期活跃",
-      "pushedAt": "2026-10-01T13:40:00Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Agent Skills"
-      ],
-      "skillCount": 1,
-      "isCollection": true,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/zudochkin/awesome-newsletters",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/zudochkin__awesome__newsletters.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1423,
+      "rank": 1432,
       "id": 948430889,
       "name": "BuildingAI",
       "fullName": "BidingCC/BuildingAI",
@@ -3376,7 +3344,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1427,
+      "rank": 1435,
       "id": 1079141596,
       "name": "mcp-server-excel",
       "fullName": "sbroenne/mcp-server-excel",
@@ -3396,10 +3364,10 @@
       "installCommand": "git clone https://github.com/sbroenne/mcp-server-excel.git",
       "language": "C#",
       "license": "MIT",
-      "stars": 995,
+      "stars": 996,
       "score": 102.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T23:38:54Z",
+      "pushedAt": "2026-12-17T08:23:46Z",
       "sourceTopics": [],
       "platforms": [
         "Claude",
@@ -3416,7 +3384,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1449,
+      "rank": 1455,
       "id": 1244234333,
       "name": "ling-stack",
       "fullName": "ling-stack-org/ling-stack",
@@ -3455,15 +3423,15 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1464,
-      "id": 1475266930,
-      "name": "OpenUltron",
-      "fullName": "codeWithNitish01/OpenUltron",
-      "owner": "codeWithNitish01",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/268613056?v=4",
-      "url": "https://github.com/codeWithNitish01/OpenUltron",
-      "description": "Your own voice AI assistant (\"Ultron\") for your PC, for $0. It knows your voice and answers only you, not the TV or a stranger. Live neural-orb HUD, offline wake word, free NVIDIA Nemotron/OpenRouter brain, local Ollama fallback. Built on Stanford's OpenJarvis.",
-      "summary": "OpenUltron：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "rank": 1456,
+      "id": 1403317270,
+      "name": "NeoRead",
+      "fullName": "cynicalight/NeoRead",
+      "owner": "cynicalight",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/62256044?v=4",
+      "url": "https://github.com/cynicalight/NeoRead",
+      "description": "Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.",
+      "summary": "NeoRead 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
       "category": "办公效率",
       "categoryConfidence": "中",
       "scenarios": [
@@ -3472,29 +3440,29 @@
         "个人生产力"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/codeWithNitish01/OpenUltron.git",
-      "language": "Python",
-      "license": "Apache-2.0",
-      "stars": 972,
-      "score": 101.8,
+      "installCommand": "git clone https://github.com/cynicalight/NeoRead.git",
+      "language": "TypeScript",
+      "license": "",
+      "stars": 981,
+      "score": 101.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T04:09:36Z",
+      "pushedAt": "2026-12-18T05:03:59Z",
       "sourceTopics": [],
       "platforms": [
-        "Agent Skills"
+        "Codex"
       ],
       "skillCount": 1,
-      "isCollection": false,
+      "isCollection": true,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/codeWithNitish01/OpenUltron",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/cynicalight/NeoRead",
         "videoUrl": ""
       },
-      "detailPath": "data/details/codewithnitish01__openultron.json",
+      "detailPath": "data/details/cynicalight__neoread.json",
       "catalogStatus": "active",
-      "catalogDelta": "new"
+      "catalogDelta": "stable"
     },
     {
-      "rank": 1523,
+      "rank": 1530,
       "id": 936151330,
       "name": "llms-txt-hub",
       "fullName": "thedaviddias/llms-txt-hub",
@@ -3514,10 +3482,10 @@
       "installCommand": "git clone https://github.com/thedaviddias/llms-txt-hub.git",
       "language": "TypeScript",
       "license": "NOASSERTION",
-      "stars": 937,
+      "stars": 938,
       "score": 101.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T02:10:45Z",
+      "pushedAt": "2026-12-18T01:41:06Z",
       "sourceTopics": [],
       "platforms": [
         "Cursor"
@@ -3533,7 +3501,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1539,
+      "rank": 1549,
       "id": 1235324410,
       "name": "octo-cli",
       "fullName": "Mininglamp-OSS/octo-cli",
@@ -3572,46 +3540,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1548,
-      "id": 1403317270,
-      "name": "NeoRead",
-      "fullName": "cynicalight/NeoRead",
-      "owner": "cynicalight",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/62256044?v=4",
-      "url": "https://github.com/cynicalight/NeoRead",
-      "description": "Local-first EPUB & PDF reader for books and papers — layout-aware translation, local OCR, annotations, paper library, and source-grounded AI reading.",
-      "summary": "NeoRead 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-      "category": "办公效率",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/cynicalight/NeoRead.git",
-      "language": "TypeScript",
-      "license": "",
-      "stars": 917,
-      "score": 101.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-12-17T05:59:51Z",
-      "sourceTopics": [],
-      "platforms": [
-        "Codex"
-      ],
-      "skillCount": 1,
-      "isCollection": true,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/cynicalight/NeoRead",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/cynicalight__neoread.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1559,
+      "rank": 1565,
       "id": 1131830479,
       "name": "ObsidianUI",
       "fullName": "Atharvsinh-codez/ObsidianUI",
@@ -3631,7 +3560,7 @@
       "installCommand": "git clone https://github.com/Atharvsinh-codez/ObsidianUI.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 909,
+      "stars": 911,
       "score": 101.1,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T13:27:58Z",
@@ -3650,7 +3579,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1566,
+      "rank": 1574,
       "id": 1221689260,
       "name": "obsidian-llm-wiki",
       "fullName": "GD4AI/obsidian-llm-wiki",
@@ -3670,10 +3599,10 @@
       "installCommand": "git clone https://github.com/GD4AI/obsidian-llm-wiki.git",
       "language": "TypeScript",
       "license": "Apache-2.0",
-      "stars": 903,
+      "stars": 905,
       "score": 101.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-16T15:55:29Z",
+      "pushedAt": "2026-12-17T15:31:38Z",
       "sourceTopics": [],
       "platforms": [
         "Agent Skills"
@@ -3689,7 +3618,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1632,
+      "rank": 1638,
       "id": 683066449,
       "name": "IncarnaMind",
       "fullName": "IncarnaMind/IncarnaMind",
@@ -3712,7 +3641,7 @@
       "stars": 862,
       "score": 100.6,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-17T06:02:05Z",
+      "pushedAt": "2026-12-17T19:56:52Z",
       "sourceTopics": [],
       "platforms": [
         "Claude"
@@ -3728,7 +3657,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1671,
+      "rank": 1673,
       "id": 1464213796,
       "name": "OmniCAD-Skill",
       "fullName": "Haruhi764/OmniCAD-Skill",
@@ -3748,8 +3677,8 @@
       "installCommand": "git clone https://github.com/Haruhi764/OmniCAD-Skill.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 502,
-      "score": 100,
+      "stars": 506,
+      "score": 100.1,
       "activity": "本月活跃",
       "pushedAt": "2026-12-07T13:11:28Z",
       "sourceTopics": [
@@ -3769,7 +3698,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1675,
+      "rank": 1679,
       "id": 1343411249,
       "name": "huashu-excel",
       "fullName": "alchaincyf/huashu-excel",
@@ -3789,7 +3718,7 @@
       "installCommand": "git clone https://github.com/alchaincyf/huashu-excel.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 496,
+      "stars": 497,
       "score": 99.9,
       "activity": "本月活跃",
       "pushedAt": "2026-12-08T03:58:26Z",
@@ -3813,7 +3742,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1706,
+      "rank": 1711,
       "id": 1279660735,
       "name": "noodle",
       "fullName": "noodle-rest/noodle",
@@ -3854,7 +3783,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1755,
+      "rank": 1754,
       "id": 1197949913,
       "name": "pdf-to-markdown",
       "fullName": "PSPDFKit/pdf-to-markdown",
@@ -3895,7 +3824,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1803,
+      "rank": 1791,
       "id": 1419108762,
       "name": "artcraft-skills",
       "fullName": "midasmatterhorn/artcraft-skills",
@@ -3915,8 +3844,8 @@
       "installCommand": "git clone https://github.com/midasmatterhorn/artcraft-skills.git",
       "language": "PowerShell",
       "license": "MIT",
-      "stars": 141,
-      "score": 94.3,
+      "stars": 145,
+      "score": 94.6,
       "activity": "本周活跃",
       "pushedAt": "2026-12-15T14:14:06Z",
       "sourceTopics": [
@@ -3940,7 +3869,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1865,
+      "rank": 1863,
       "id": 1231980017,
       "name": "han",
       "fullName": "testdouble/han",
@@ -3979,7 +3908,48 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1908,
+      "rank": 1878,
+      "id": 1203725733,
+      "name": "tencentmeeting-cli",
+      "fullName": "TencentCloud/tencentmeeting-cli",
+      "owner": "TencentCloud",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/20101770?v=4",
+      "url": "https://github.com/TencentCloud/tencentmeeting-cli",
+      "description": "腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。",
+      "summary": "tencentmeeting-cli：腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。适合在 Agent Skills 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/TencentCloud/tencentmeeting-cli.git",
+      "language": "Go",
+      "license": "NOASSERTION",
+      "stars": 266,
+      "score": 92.6,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T13:56:59Z",
+      "sourceTopics": [
+        "workbuddy-skill"
+      ],
+      "platforms": [
+        "Agent Skills"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/TencentCloud/tencentmeeting-cli",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/tencentcloud__tencentmeeting__cli.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1912,
       "id": 1335560273,
       "name": "simplified-technical-english",
       "fullName": "0xpili/simplified-technical-english",
@@ -3999,7 +3969,7 @@
       "installCommand": "git clone https://github.com/0xpili/simplified-technical-english.git",
       "language": "Python",
       "license": "NOASSERTION",
-      "stars": 1049,
+      "stars": 1050,
       "score": 91.6,
       "activity": "活跃",
       "pushedAt": "2026-08-16T02:16:57Z",
@@ -4020,7 +3990,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1943,
+      "rank": 1945,
       "id": 1362509712,
       "name": "gongwen-gbt9704-skill",
       "fullName": "mizzlelover/gongwen-gbt9704-skill",
@@ -4040,7 +4010,7 @@
       "installCommand": "git clone https://github.com/mizzlelover/gongwen-gbt9704-skill.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 890,
+      "stars": 892,
       "score": 89.9,
       "activity": "活跃",
       "pushedAt": "2026-09-13T00:12:46Z",
@@ -4062,7 +4032,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1977,
+      "rank": 1983,
       "id": 1141336664,
       "name": "DDC_Skills_for_AI_Agents_in_Construction",
       "fullName": "datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction",
@@ -4082,7 +4052,7 @@
       "installCommand": "git clone https://github.com/datadrivenconstruction/DDC_Skills_for_AI_Agents_in_Construction.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 501,
+      "stars": 503,
       "score": 88,
       "activity": "近期活跃",
       "pushedAt": "2026-10-19T16:57:53Z",
@@ -4102,7 +4072,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1995,
+      "rank": 2001,
       "id": 1232030145,
       "name": "wesight",
       "fullName": "freestylefly/wesight",
@@ -4143,7 +4113,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1996,
+      "rank": 2002,
       "id": 1324679594,
       "name": "gooey-pi",
       "fullName": "am-will/gooey-pi",
@@ -4163,7 +4133,7 @@
       "installCommand": "git clone https://github.com/am-will/gooey-pi.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 987,
+      "stars": 986,
       "score": 87,
       "activity": "近期活跃",
       "pushedAt": "2026-10-25T05:02:03Z",
@@ -4182,7 +4152,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2013,
+      "rank": 2019,
       "id": 1235131147,
       "name": "ref-downloader",
       "fullName": "ltczding-gif/ref-downloader",
@@ -4224,7 +4194,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2024,
+      "rank": 2033,
       "id": 1325252853,
       "name": "agents-office",
       "fullName": "ajsahni/agents-office",
@@ -4244,7 +4214,7 @@
       "installCommand": "git clone https://github.com/ajsahni/agents-office.git",
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "stars": 926,
+      "stars": 928,
       "score": 86.3,
       "activity": "近期活跃",
       "pushedAt": "2026-10-08T10:29:52Z",
@@ -4263,7 +4233,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2034,
+      "rank": 2042,
       "id": 965872694,
       "name": "mda",
       "fullName": "sno-ai/mda",
@@ -4304,48 +4274,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2059,
-      "id": 1203725733,
-      "name": "tencentmeeting-cli",
-      "fullName": "TencentCloud/tencentmeeting-cli",
-      "owner": "TencentCloud",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/20101770?v=4",
-      "url": "https://github.com/TencentCloud/tencentmeeting-cli",
-      "description": "腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。",
-      "summary": "tencentmeeting-cli：腾讯会议命令行工具（CLI），基于腾讯会议开放平台 OAuth2 授权，支持会议管理、录制管理、参会报告等功能。适合在 Agent Skills 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/TencentCloud/tencentmeeting-cli.git",
-      "language": "Go",
-      "license": "NOASSERTION",
-      "stars": 264,
-      "score": 85.5,
-      "activity": "本月活跃",
-      "pushedAt": "2026-12-08T12:27:56Z",
-      "sourceTopics": [
-        "workbuddy-skill"
-      ],
-      "platforms": [
-        "Agent Skills"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/TencentCloud/tencentmeeting-cli",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/tencentcloud__tencentmeeting__cli.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2097,
+      "rank": 2103,
       "id": 1081523808,
       "name": "obsidian-plugin-skill",
       "fullName": "gapmiss/obsidian-plugin-skill",
@@ -4387,7 +4316,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2103,
+      "rank": 2109,
       "id": 696409935,
       "name": "aria-docs",
       "fullName": "nisabmohd/aria-docs",
@@ -4428,7 +4357,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2105,
+      "rank": 2111,
       "id": 1402429665,
       "name": "beyondwords",
       "fullName": "beyondtahir/beyondwords",
@@ -4469,7 +4398,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2134,
+      "rank": 2143,
       "id": 1156897289,
       "name": "MinerU-Skill",
       "fullName": "Nebutra/MinerU-Skill",
@@ -4511,7 +4440,52 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2158,
+      "rank": 2148,
+      "id": 1357973286,
+      "name": "douyin-daily-hot-keywords",
+      "fullName": "why20261/douyin-daily-hot-keywords",
+      "owner": "why20261",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
+      "url": "https://github.com/why20261/douyin-daily-hot-keywords",
+      "description": "抖音每日最热作品查询工具。当用户查询抖音热榜、抖音日榜、抖音高赞作品、抖音赛道排名、抖音热门内容时使用。触发词：抖音热榜、抖音日榜、抖音排名、抖音爆款、抖音高赞、抖音最热、抖音TOP榜、抖音赛道榜单。支持四大能力：   (1) 关键词搜索视频/图文，可按点赞数、发布时间、时长、内容类型筛选排序；   (2) 实时热榜查询，获取抖音热搜词条与热度数据；   (3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表；   (4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。",
+      "summary": "douyin-daily-hot-keywords：抖音每日最热作品查询工具。当用户查询抖音热榜、抖音日榜、抖音高赞作品、抖音赛道排名、抖音热门内容时使用。触发词：抖音热榜、抖音日榜、抖音排名、抖音爆款、抖音高赞、抖音最热、抖音TOP榜、抖音赛道榜单。支持四大能力： (1) 关键词搜索视频/。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/why20261/douyin-daily-hot-keywords.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 14,
+      "score": 79.1,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-17T09:06:23Z",
+      "sourceTopics": [
+        "workbuddy-skill",
+        "qoder-skill",
+        "trae-skill",
+        "workbuddy-skills"
+      ],
+      "platforms": [
+        "Codex",
+        "OpenClaw"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/douyin-daily-hot-keywords",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/why20261__douyin__daily__hot__keywords.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 2169,
       "id": 1228586120,
       "name": "docx-cli",
       "fullName": "kklimuk/docx-cli",
@@ -4553,7 +4527,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2159,
+      "rank": 2170,
       "id": 1293007433,
       "name": "vibe-resume-skill",
       "fullName": "KevinYoung-Kw/vibe-resume-skill",
@@ -4596,7 +4570,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2195,
+      "rank": 2206,
       "id": 1147121400,
       "name": "api-gateway-skill",
       "fullName": "maton-ai/api-gateway-skill",
@@ -4638,7 +4612,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2201,
+      "rank": 2213,
       "id": 1213082786,
       "name": "word-format-skill",
       "fullName": "yeap531/word-format-skill",
@@ -4679,7 +4653,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2226,
+      "rank": 2236,
       "id": 1444094662,
       "name": "kitviet",
       "fullName": "mochistudio-vn/kitviet",
@@ -4699,8 +4673,8 @@
       "installCommand": "git clone https://github.com/mochistudio-vn/kitviet.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 25,
-      "score": 72.1,
+      "stars": 26,
+      "score": 72.4,
       "activity": "本月活跃",
       "pushedAt": "2026-11-30T03:24:03Z",
       "sourceTopics": [
@@ -4721,7 +4695,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2231,
+      "rank": 2242,
       "id": 1181154909,
       "name": "naming",
       "fullName": "glacierphonk/naming",
@@ -4762,52 +4736,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2235,
-      "id": 1357973286,
-      "name": "douyin-daily-hot-keywords",
-      "fullName": "why20261/douyin-daily-hot-keywords",
-      "owner": "why20261",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
-      "url": "https://github.com/why20261/douyin-daily-hot-keywords",
-      "description": "抖音每日最热作品查询工具。当用户查询抖音热榜、抖音日榜、抖音高赞作品、抖音赛道排名、抖音热门内容时使用。触发词：抖音热榜、抖音日榜、抖音排名、抖音爆款、抖音高赞、抖音最热、抖音TOP榜、抖音赛道榜单。支持四大能力：   (1) 关键词搜索视频/图文，可按点赞数、发布时间、时长、内容类型筛选排序；   (2) 实时热榜查询，获取抖音热搜词条与热度数据；   (3) 博主作品抓取，按主页链接或 sec_uid 获取公开作品列表；   (4) 视频评论分析，按视频链接或 aweme_id 获取评论内容与互动数据。",
-      "summary": "douyin-daily-hot-keywords：抖音每日最热作品查询工具。当用户查询抖音热榜、抖音日榜、抖音高赞作品、抖音赛道排名、抖音热门内容时使用。触发词：抖音热榜、抖音日榜、抖音排名、抖音爆款、抖音高赞、抖音最热、抖音TOP榜、抖音赛道榜单。支持四大能力： (1) 关键词搜索视频/。适合在 Codex、OpenClaw 相关工作流里先做选型判断。",
-      "category": "办公效率",
-      "categoryConfidence": "中",
-      "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/why20261/douyin-daily-hot-keywords.git",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 13,
-      "score": 71.7,
-      "activity": "本月活跃",
-      "pushedAt": "2026-12-03T04:54:22Z",
-      "sourceTopics": [
-        "workbuddy-skill",
-        "qoder-skill",
-        "trae-skill",
-        "workbuddy-skills"
-      ],
-      "platforms": [
-        "Codex",
-        "OpenClaw"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/douyin-daily-hot-keywords",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/why20261__douyin__daily__hot__keywords.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2282,
+      "rank": 2297,
       "id": 1214444660,
       "name": "travel-guidebook",
       "fullName": "geekjourneyx/travel-guidebook",
@@ -4849,7 +4778,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2296,
+      "rank": 2310,
       "id": 1432750236,
       "name": "agent-skills",
       "fullName": "e1dred/agent-skills",
@@ -4872,7 +4801,7 @@
       "stars": 1,
       "score": 67,
       "activity": "本周活跃",
-      "pushedAt": "2026-12-15T01:48:07Z",
+      "pushedAt": "2026-12-18T01:10:05Z",
       "sourceTopics": [
         "agentic-skills"
       ],
@@ -4890,7 +4819,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2303,
+      "rank": 2317,
       "id": 1370794371,
       "name": "pdf-translate",
       "fullName": "lxsssssss/pdf-translate",
@@ -4934,7 +4863,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2309,
+      "rank": 2324,
       "id": 1162073225,
       "name": "wp-mcp-ultimate",
       "fullName": "AgriciDaniel/wp-mcp-ultimate",
@@ -4975,7 +4904,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2323,
+      "rank": 2339,
       "id": 1341789592,
       "name": "burning-girl",
       "fullName": "michiamoalena/burning-girl",
@@ -5016,6 +4945,47 @@
       "detailPath": "data/details/michiamoalena__burning__girl.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
+    },
+    {
+      "rank": 2369,
+      "id": 1495063225,
+      "name": "Agent-email",
+      "fullName": "aw742/Agent-email",
+      "owner": "aw742",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/368570619?v=4",
+      "url": "https://github.com/aw742/Agent-email",
+      "description": "Allow your agents to manage their own email accounts, so they can be part of a mixed working group. Any agent or AI platform is supported, and any SMTP/IMAP mailbox works — Gmail is simply the default. It originates from my work with the OpenClaw community, to avoid using gogcli or other heavyweight choices. It includes MCP-Server. ",
+      "summary": "Agent-email：文档、表格、邮件、日历、笔记与个人生产力。适合在 OpenClaw 相关工作流里先做选型判断。",
+      "category": "办公效率",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "文档与表格",
+        "邮件与日历",
+        "个人生产力"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/aw742/Agent-email.git",
+      "language": "Python",
+      "license": "MIT-0",
+      "stars": 3,
+      "score": 60.7,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-16T03:49:09Z",
+      "sourceTopics": [
+        "ai-agent-skills"
+      ],
+      "platforms": [
+        "OpenClaw"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/aw742/Agent-email",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/aw742__agent__email.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
     }
   ]
 }

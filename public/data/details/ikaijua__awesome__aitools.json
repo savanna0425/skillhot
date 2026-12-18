@@ -1,5 +1,5 @@
 {
-  "rank": 493,
+  "rank": 499,
   "id": 622424201,
   "name": "Awesome-AITools",
   "fullName": "ikaijua/Awesome-AITools",
@@ -8,7 +8,7 @@
   "url": "https://github.com/ikaijua/Awesome-AITools",
   "homepage": "https://ikaijua.github.io/Awesome-AITools-Site/",
   "description": "This repo collects awesome AI tools. Welcome everyone to recommend more awesome AI tools together!",
-  "summary": "Awesome-AITools 是一个面向 Claude、Gemini CLI 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "summary": "Awesome-AITools 是一个面向 Claude、Codex、Gemini CLI 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/ikaijua/Awesome-AITools.git",
   "language": "Python",
   "license": "CC-BY-4.0",
-  "stars": 6445,
-  "forks": 1316,
-  "openIssues": 134,
+  "stars": 6449,
+  "forks": 1323,
+  "openIssues": 149,
   "score": 125.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-17T00:42:43Z",
-  "updatedAt": "2026-12-17T00:33:31Z",
+  "pushedAt": "2026-12-17T12:51:48Z",
+  "updatedAt": "2026-12-18T04:45:22Z",
   "createdAt": "2023-04-02T04:06:56Z",
   "sourceTopics": [
     "claude-skills"
@@ -61,6 +61,7 @@
   ],
   "platforms": [
     "Claude",
+    "Codex",
     "Gemini CLI"
   ],
   "skillCount": 232,
@@ -93,13 +94,13 @@
       "许可证为 CC-BY-4.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-17T06:03:21.256Z",
-    "sourceHash": "b7a4d866a4583b29",
+    "generatedAt": "2026-12-18T05:33:41.996Z",
+    "sourceHash": "1b23907c81ddc281",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "Awesome-AITools 是一个面向 Claude、Gemini CLI 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "plainIntro": "Awesome-AITools 是一个面向 Claude、Codex、Gemini CLI 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
     "whatItIs": "Awesome-AITools 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
@@ -117,7 +118,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Claude、Gemini CLI 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
