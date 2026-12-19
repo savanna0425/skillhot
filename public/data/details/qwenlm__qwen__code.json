@@ -1,5 +1,5 @@
 {
-  "rank": 263,
+  "rank": 132,
   "id": 1008713177,
   "name": "qwen-code",
   "fullName": "QwenLM/qwen-code",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/141221163?v=4",
   "url": "https://github.com/QwenLM/qwen-code",
   "homepage": "https://qwenlm.github.io/qwen-code-docs/en/users/overview",
-  "description": "An open-source AI coding agent that lives in your terminal.",
-  "summary": "qwen-code：一个运行在终端中的开源 AI 编程代理。适合在 Gemini CLI 相关工作流里先做选型判断。",
+  "description": "Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.",
+  "summary": "qwen-code：聚焦软件开发、代码质量与工程交付。适合在 Gemini CLI 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "高",
@@ -22,13 +22,13 @@
   "installCommand": "> Restart your terminal after installation to ensure environment variables take effect.\n<details>\n<summary>NPM / Homebrew</summary>",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 31450,
-  "forks": 3655,
-  "openIssues": 2699,
-  "score": 137.9,
+  "stars": 31470,
+  "forks": 3661,
+  "openIssues": 2681,
+  "score": 146,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-18T05:32:16Z",
-  "updatedAt": "2026-12-18T05:15:39Z",
+  "pushedAt": "2026-12-19T05:22:03Z",
+  "updatedAt": "2026-12-19T05:18:36Z",
   "createdAt": "2025-06-26T01:37:46Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -63,7 +63,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "一个运行在终端中的开源 AI 编程代理",
+    "summary": "qwen-code 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -82,13 +82,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-18T05:33:41.996Z",
-    "sourceHash": "863718b25e78b664",
+    "generatedAt": "2026-12-19T05:25:29.906Z",
+    "sourceHash": "4376fe230c99e1a0",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "qwen-code：一个运行在终端中的开源 AI 编程代理。适合在 Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "qwen-code：聚焦软件开发、代码质量与工程交付。适合在 Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "qwen-code 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",

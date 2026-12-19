@@ -8,7 +8,7 @@
   "url": "https://github.com/ai-collection/ai-collection",
   "homepage": "https://www.thataicollection.com/",
   "description": "The Generative AI Landscape - A Collection of Awesome Generative AI Applications",
-  "summary": "ai-collection 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "summary": "ai-collection 是一个面向 Claude、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/ai-collection/ai-collection.git",
   "language": "",
   "license": "MIT",
-  "stars": 9319,
-  "forks": 1050,
+  "stars": 9318,
+  "forks": 1052,
   "openIssues": 33,
   "score": 125.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-16T19:52:00Z",
-  "updatedAt": "2026-12-18T03:56:01Z",
+  "pushedAt": "2026-12-18T05:53:35Z",
+  "updatedAt": "2026-12-18T16:30:56Z",
   "createdAt": "2023-01-03T06:02:03Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -50,7 +50,8 @@
     "software-development"
   ],
   "platforms": [
-    "Codex"
+    "Claude",
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": true,
@@ -82,13 +83,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-18T05:33:41.996Z",
-    "sourceHash": "6a6de051923b0eb9",
+    "generatedAt": "2026-12-19T05:25:29.906Z",
+    "sourceHash": "67a90787c5b0aee3",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "ai-collection 是一个面向 Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "plainIntro": "ai-collection 是一个面向 Claude、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
     "whatItIs": "ai-collection 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -106,7 +107,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Codex 等 Agent 工具链的人。"
+      "正在使用 Claude、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

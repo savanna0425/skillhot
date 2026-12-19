@@ -1,17 +1,17 @@
 {
-  "rank": 689,
+  "rank": 683,
   "id": 741450201,
   "name": "AutoRAG",
   "fullName": "Marker-Inc-Korea/AutoRAG",
   "owner": "Marker-Inc-Korea",
   "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
   "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-  "homepage": "dazziapp.com",
-  "description": "Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)",
+  "homepage": "https://dazziapp.com",
+  "description": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.",
   "summary": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
@@ -19,16 +19,16 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "bun install -g @autorag/librarian   # or: npm install -g @autorag/librarian\nautorag lite init --search-paths \"$HOME/Documents\" --workspace \"$HOME/.autorag/workspace\"\nautorag refresh --json",
+  "installCommand": "git clone https://github.com/Marker-Inc-Korea/AutoRAG.git",
   "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 6350,
-  "forks": 578,
-  "openIssues": 167,
+  "stars": 6385,
+  "forks": 583,
+  "openIssues": 163,
   "score": 121.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-17T16:18:13Z",
-  "updatedAt": "2026-12-18T05:32:39Z",
+  "pushedAt": "2026-12-18T17:50:35Z",
+  "updatedAt": "2026-12-19T05:06:45Z",
   "createdAt": "2024-01-10T12:25:00Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -58,7 +58,9 @@
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor"
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -90,8 +92,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-18T05:33:41.996Z",
-    "sourceHash": "7f6db9d681b36afa",
+    "generatedAt": "2026-12-19T05:25:29.906Z",
+    "sourceHash": "3e0838add997d476",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

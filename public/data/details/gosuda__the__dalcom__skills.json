@@ -1,5 +1,5 @@
 {
-  "rank": 1107,
+  "rank": 667,
   "id": 1436531087,
   "name": "The-Dalcom-Skills",
   "fullName": "gosuda/The-Dalcom-Skills",
@@ -7,11 +7,11 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/171768281?v=4",
   "url": "https://github.com/gosuda/The-Dalcom-Skills",
   "homepage": "https://github.com/gosuda/dstack",
-  "description": "Dstack Skills for Agentic Engineering",
-  "summary": "The-Dalcom-Skills：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "An opinionated software factory for coding agents. Fix the invariants, set the constraints, ask for one change and inspect the evidence before you publish.",
+  "summary": "The-Dalcom-Skills：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -19,26 +19,55 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/gosuda/The-Dalcom-Skills.git",
+  "installCommand": "Run `claude plugin list` to verify; both entries should show enabled. The output below is a dated example recorded on 2026-12-18 at version 3.0.0, not a claim about your installed version:",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 955,
+  "stars": 954,
   "forks": 1,
-  "openIssues": 18,
-  "score": 109.6,
+  "openIssues": 9,
+  "score": 121.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-14T05:10:43Z",
-  "updatedAt": "2026-12-17T18:25:27Z",
+  "pushedAt": "2026-12-19T05:10:07Z",
+  "updatedAt": "2026-12-18T17:41:47Z",
   "createdAt": "2026-10-28T02:56:15Z",
-  "sourceTopics": [],
+  "sourceTopics": [
+    "claude-code-skills",
+    "codex-skills",
+    "antigravity-skill"
+  ],
   "discoveredBy": [
+    "GitHub Topics",
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
-  "platforms": [
-    "Agent Skills"
+  "repoTopics": [
+    "agentic-engineering",
+    "agy-plugin",
+    "agy-skill",
+    "antigravity-plugin",
+    "antigravity-skill",
+    "claude-code-plugin",
+    "claude-code-skills",
+    "claude-skills",
+    "clean-code",
+    "clean-code-practices",
+    "codebase-cleanup",
+    "codex-plugin",
+    "codex-skills",
+    "coding-agents",
+    "offensive-programming",
+    "opinionated",
+    "skills",
+    "skills-library",
+    "software-factory",
+    "swe-factory"
   ],
-  "skillCount": 1,
+  "platforms": [
+    "Claude",
+    "Codex",
+    "Cursor",
+    "Antigravity"
+  ],
+  "skillCount": 320,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/gosuda/The-Dalcom-Skills",
@@ -68,13 +97,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-18T05:33:41.996Z",
-    "sourceHash": "e84058e6d4649810",
+    "generatedAt": "2026-12-19T05:25:29.906Z",
+    "sourceHash": "753af0d32d6c2b9f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "The-Dalcom-Skills：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "The-Dalcom-Skills：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
     "whatItIs": "The-Dalcom-Skills 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -92,7 +121,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -102,7 +131,7 @@
       "通常通过 Skill、脚本、CLI、模板或工作流说明接入开发环境。",
       "Agent 会根据仓库提供的方法处理具体开发任务。",
       "最终质量仍需要你用测试、构建和代码评审来确认。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 320+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先读 README 的安装步骤和示例任务。",

@@ -1,5 +1,5 @@
 {
-  "rank": 1656,
+  "rank": 846,
   "id": 1482277955,
   "name": "unslop-godot",
   "fullName": "DeadInternetStudios/unslop-godot",
@@ -19,20 +19,21 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/DeadInternetStudios/unslop-godot.git",
+  "installCommand": "To update, pull the latest changes in the tool checkout and rerun your install command with `--update`. This replaces the installed skill folder when the versions differ. Save any local edits to that folder first.\nOther agents can load [the skill folder](skills/unslop-godot/) directly. To build an uploadable archive, run `npm run build:skill` in the tool che",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 390,
+  "stars": 1342,
   "forks": 21,
   "openIssues": 0,
-  "score": 100.4,
+  "score": 117.1,
   "activity": "本周活跃",
   "pushedAt": "2026-12-16T21:47:00Z",
-  "updatedAt": "2026-12-18T05:04:39Z",
+  "updatedAt": "2026-12-18T23:49:50Z",
   "createdAt": "2026-12-03T14:50:15Z",
   "sourceTopics": [
     "ai-agent-skills",
-    "claude-code-skill"
+    "claude-code-skill",
+    "codex-skill"
   ],
   "discoveredBy": [
     "GitHub Topics"
@@ -94,8 +95,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-18T05:33:41.996Z",
-    "sourceHash": "ef278ff6b6f3e53b",
+    "generatedAt": "2026-12-19T05:25:29.906Z",
+    "sourceHash": "30f1ae05028fb4ee",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
