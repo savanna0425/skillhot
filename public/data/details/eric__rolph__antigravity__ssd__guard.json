@@ -1,5 +1,5 @@
 {
-  "rank": 2115,
+  "rank": 2109,
   "id": 1495473733,
   "name": "antigravity-ssd-guard",
   "fullName": "eric-rolph/antigravity-ssd-guard",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/98206559?v=4",
   "url": "https://github.com/eric-rolph/antigravity-ssd-guard",
   "homepage": "https://discuss.ai.google.dev/t/antigravity-is-about-to-kill-my-ssd/208954",
-  "description": "Stop Google Antigravity from killing your SSD: temporary plugin, PreToolUse hooks, rules, auditor & patch verifier mitigating the LogProgress full-buffer task-*.log rewrite bug (O(T^2) write amplification on macOS, Windows & Linux)",
+  "description": "[PATCHED UPSTREAM] Patch verifier, disk-write auditor, safe log cleaner & legacy guardrails for Google Antigravity LogProgress SSD bug (fixed in App v2.40.1/v2.41.1+ & CLI v1.5.31+).",
   "summary": "antigravity-ssd-guard：聚焦软件开发、代码质量与工程交付。适合在 Antigravity 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/eric-rolph/antigravity-ssd-guard.git",
   "language": "Python",
   "license": "MIT",
-  "stars": 86,
+  "stars": 87,
   "forks": 0,
   "openIssues": 0,
-  "score": 81.6,
+  "score": 81.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T20:37:16Z",
-  "updatedAt": "2026-12-18T21:45:51Z",
+  "pushedAt": "2026-12-19T07:53:57Z",
+  "updatedAt": "2026-12-19T07:53:57Z",
   "createdAt": "2026-12-13T20:37:04Z",
   "sourceTopics": [
     "antigravity-skill"
@@ -91,8 +91,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-19T05:25:29.906Z",
-    "sourceHash": "067863374b0bee63",
+    "generatedAt": "2026-12-20T05:15:11.383Z",
+    "sourceHash": "cead06e1ef444b6f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

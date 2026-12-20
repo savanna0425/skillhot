@@ -1,5 +1,5 @@
 {
-  "rank": 712,
+  "rank": 319,
   "id": 18840003,
   "name": "react-starter-kit",
   "fullName": "kriasoft/react-starter-kit",
@@ -8,7 +8,7 @@
   "url": "https://github.com/kriasoft/react-starter-kit",
   "homepage": "https://reactstarter.com",
   "description": "Modern React starter kit with Bun, TypeScript, Tailwind CSS, tRPC, Stripe, and Cloudflare Workers. Production-ready monorepo for building fast web apps.",
-  "summary": "react-starter-kit：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "summary": "react-starter-kit：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "中",
@@ -24,11 +24,11 @@
   "license": "MIT",
   "stars": 23747,
   "forks": 4193,
-  "openIssues": 15,
-  "score": 120,
-  "activity": "近期活跃",
-  "pushedAt": "2026-11-09T04:14:46Z",
-  "updatedAt": "2026-12-19T01:40:18Z",
+  "openIssues": 12,
+  "score": 135,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-19T23:59:13Z",
+  "updatedAt": "2026-12-19T22:51:31Z",
   "createdAt": "2014-04-16T13:08:18Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -58,8 +58,7 @@
   ],
   "platforms": [
     "Claude",
-    "Codex",
-    "Gemini CLI"
+    "Codex"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -91,13 +90,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-19T05:25:29.906Z",
-    "sourceHash": "eae5b01b026ca65a",
+    "generatedAt": "2026-12-20T05:15:11.383Z",
+    "sourceHash": "7575b10e59ea3684",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "react-starter-kit：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "react-starter-kit：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex 相关工作流里先做选型判断。",
     "whatItIs": "react-starter-kit 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -115,7 +114,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

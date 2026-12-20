@@ -1,5 +1,5 @@
 {
-  "rank": 720,
+  "rank": 1039,
   "id": 1183286798,
   "name": "ux-ui-agent-skills",
   "fullName": "plugin87/ux-ui-agent-skills",
@@ -19,16 +19,16 @@
     "体验质量检查"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "`uninstall` also deletes the plugin's data folder, which holds the gate\nreceipts and the `/observe` history.\n**34 of the gates open a real browser.** They use the Chrome installed on the",
+  "installCommand": "git clone https://github.com/plugin87/ux-ui-agent-skills.git",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 3334,
+  "stars": 3337,
   "forks": 325,
   "openIssues": 10,
-  "score": 119.6,
-  "activity": "本月活跃",
+  "score": 111.6,
+  "activity": "近期活跃",
   "pushedAt": "2026-11-18T07:37:51Z",
-  "updatedAt": "2026-12-19T01:58:26Z",
+  "updatedAt": "2026-12-20T04:52:11Z",
   "createdAt": "2026-03-16T13:08:49Z",
   "sourceTopics": [
     "claude-skills"
@@ -59,10 +59,9 @@
     "Codex",
     "Cursor",
     "Gemini CLI",
-    "GitHub Copilot",
-    "Antigravity"
+    "GitHub Copilot"
   ],
-  "skillCount": 26,
+  "skillCount": 1,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/plugin87/ux-ui-agent-skills",
@@ -92,8 +91,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-19T05:25:29.906Z",
-    "sourceHash": "be38d18c2a91b435",
+    "generatedAt": "2026-12-20T05:15:11.383Z",
+    "sourceHash": "2540ace666d96a97",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -126,7 +125,7 @@
       "通常通过文档、Skill、CLI 或示例约束 Agent 的设计输出。",
       "用户把它接入目标工具后，在界面任务中调用对应流程。",
       "具体生成效果取决于你的模型能力、素材质量和项目约束。",
-      "仓库信息显示它包含 26+ 项能力或技能线索，适合先按目录筛选。"
+      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
       "先看 README 中的示例截图或输出案例。",

@@ -1,71 +1,69 @@
 {
-  "rank": 1905,
-  "id": 95999191,
-  "name": "markvis",
-  "fullName": "geekplux/markvis",
-  "owner": "geekplux",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/3816105?v=4",
-  "url": "https://github.com/geekplux/markvis",
-  "homepage": "https://markvis.js.org/",
-  "description": "Charts as text in Markdown. Where they cannot draw, the numbers stay as a table.",
-  "summary": "markvis：SQL、数据处理、统计、可视化与商业分析。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 699,
+  "id": 1403649056,
+  "name": "dossier",
+  "fullName": "AienTech/dossier",
+  "owner": "AienTech",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/2676700?v=4",
+  "url": "https://github.com/AienTech/dossier",
+  "homepage": "https://dossier.aien.me",
+  "description": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+  "summary": "dossier：SQL、数据处理、统计、可视化与商业分析。适合在 Claude 相关工作流里先做选型判断。",
   "category": "数据分析",
   "categoryDescription": "SQL、数据处理、统计、可视化与商业分析",
-  "categoryConfidence": "中",
-  "categoryReason": "pandas|jupyter|chart|dataset|etl|data pipeline",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "数据处理",
     "SQL 与表格",
     "分析与可视化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/geekplux/markvis.git",
+  "installCommand": "git clone https://github.com/AienTech/dossier.git",
   "language": "TypeScript",
-  "license": "MIT",
-  "stars": 1600,
-  "forks": 60,
-  "openIssues": 0,
-  "score": 92,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-26T23:15:56Z",
-  "updatedAt": "2026-12-16T22:05:55Z",
-  "createdAt": "2017-07-02T03:04:42Z",
+  "license": "AGPL-3.0",
+  "stars": 6181,
+  "forks": 1223,
+  "openIssues": 20,
+  "score": 121,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-13T22:17:12Z",
+  "updatedAt": "2026-12-20T04:39:25Z",
+  "createdAt": "2026-10-03T21:26:15Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "chart",
-    "charts",
-    "cli",
-    "data-visualization",
-    "github-action",
+    "caprover",
+    "cover-letter",
+    "docker",
+    "job-application-tracker",
+    "job-search",
     "llm",
-    "markdown",
-    "markdown-it",
-    "markdown-it-plugin",
-    "mdx",
-    "react",
-    "rehype",
-    "remark",
-    "svg",
-    "visualization"
+    "local-llm",
+    "nextjs",
+    "ollama",
+    "postgresql",
+    "resume",
+    "self-hosted",
+    "typescript"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/geekplux/markvis",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/AienTech/dossier",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/geekplux/markvis#readme",
-  "detailPath": "data/details/geekplux__markvis.json",
+  "readmeUrl": "https://github.com/AienTech/dossier#readme",
+  "detailPath": "data/details/aientech__dossier.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "markvis：SQL、数据处理、统计、可视化与商业分析。",
+    "summary": "dossier：SQL、数据处理、统计、可视化与商业分析。",
     "useCases": [
       "数据处理",
       "SQL 与表格",
@@ -81,17 +79,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-19T05:25:29.906Z",
-    "sourceHash": "6cccf97098943c67",
+    "generatedAt": "2026-12-20T05:15:11.383Z",
+    "sourceHash": "b596c4776486e8ad",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "markvis：SQL、数据处理、统计、可视化与商业分析。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "markvis 可以先理解为一个「数据分析辅助项目」。它围绕「数据处理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "dossier：SQL、数据处理、统计、可视化与商业分析。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "dossier 可以先理解为一个「数据分析辅助项目」。它围绕「数据处理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "SQL、表格、统计、可视化或数据清洗步骤容易重复。",
       "非数据团队成员看不懂数据处理流程。",
@@ -108,7 +106,7 @@
       "需要快速探索数据的开发者、分析师和运营人员。",
       "希望用 Agent 生成分析脚本、图表或报告的人。",
       "想把常见数据流程标准化的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "要求严格审计、合规或生产级数据治理但尚未核验的场景。",
@@ -131,7 +129,7 @@
       "数据任务的输入、处理和输出更清楚。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
