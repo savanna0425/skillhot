@@ -1,5 +1,5 @@
 {
-  "rank": 866,
+  "rank": 780,
   "id": 1497571407,
   "name": "DeskDive",
   "fullName": "lymvista/DeskDive",
@@ -8,7 +8,7 @@
   "url": "https://github.com/lymvista/DeskDive",
   "homepage": "https://lymvista.github.io/DeskDive/",
   "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-  "summary": "DeskDive：聚焦软件开发、代码质量与工程交付。适合在 Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "summary": "DeskDive：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/lymvista/DeskDive.git",
   "language": "Rust",
   "license": "Apache-2.0",
-  "stars": 4093,
-  "forks": 447,
-  "openIssues": 63,
-  "score": 116.7,
+  "stars": 4619,
+  "forks": 502,
+  "openIssues": 78,
+  "score": 118,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-20T01:40:05Z",
-  "updatedAt": "2026-12-20T05:13:51Z",
+  "pushedAt": "2026-12-21T05:00:18Z",
+  "updatedAt": "2026-12-21T05:44:07Z",
   "createdAt": "2026-12-15T09:45:49Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -55,8 +55,12 @@
     "windows"
   ],
   "platforms": [
+    "Claude",
     "Codex",
-    "Gemini CLI"
+    "Cursor",
+    "Gemini CLI",
+    "OpenCode",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -88,13 +92,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-20T05:15:11.383Z",
-    "sourceHash": "405fc0aabfe8b841",
+    "generatedAt": "2026-12-21T05:51:55.005Z",
+    "sourceHash": "e5ffeeb6c38903a6",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "DeskDive：聚焦软件开发、代码质量与工程交付。适合在 Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "DeskDive：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
     "whatItIs": "DeskDive 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -112,7 +116,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Codex、Gemini CLI 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

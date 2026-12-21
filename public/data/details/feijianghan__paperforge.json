@@ -1,5 +1,5 @@
 {
-  "rank": 1424,
+  "rank": 1116,
   "id": 1270316430,
   "name": "PaperForge",
   "fullName": "FeijiangHan/PaperForge",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/88610657?v=4",
   "url": "https://github.com/FeijiangHan/PaperForge",
   "homepage": "",
-  "description": "An active paper-reading skill that reconstructs author reasoning, explains methods mechanistically, stress-tests assumptions, and generates follow-up research ideas. （用AI读论文两年半，我认为最好用的prompt）",
-  "summary": "PaperForge：用AI读论文两年半，我认为最好用的prompt）。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, challenge assumptions, and discover new research ideas.",
+  "summary": "PaperForge：支持资料研究、知识检索或学习任务。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "中",
@@ -23,20 +23,40 @@
   "language": "",
   "license": "",
   "stars": 932,
-  "forks": 34,
+  "forks": 35,
   "openIssues": 2,
-  "score": 102.4,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-30T02:17:28Z",
-  "updatedAt": "2026-12-19T11:26:20Z",
+  "score": 109.4,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-20T16:01:11Z",
+  "updatedAt": "2026-12-20T16:00:33Z",
   "createdAt": "2026-06-15T15:38:37Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "academic-research",
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "arxiv",
+    "arxiv-papers",
+    "chatgpt",
+    "claude-skills",
+    "codex-skill",
+    "llm",
+    "paper-reading",
+    "paper-summary",
+    "prompt-engineering",
+    "prompt-gallery",
+    "research",
+    "research-assistant",
+    "research-paper",
+    "scientific-research"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -49,7 +69,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "用AI读论文两年半，我认为最好用的prompt）",
+    "summary": "PaperForge 支持资料研究、知识检索或学习任务。",
     "useCases": [
       "资料调研",
       "知识检索",
@@ -68,13 +88,13 @@
       "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-20T05:15:11.383Z",
-    "sourceHash": "fb4f5530e7abb4bc",
+    "generatedAt": "2026-12-21T05:51:55.005Z",
+    "sourceHash": "1244e210b580ec16",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "PaperForge：用AI读论文两年半，我认为最好用的prompt）。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "PaperForge：支持资料研究、知识检索或学习任务。适合在 Claude、Codex 相关工作流里先做选型判断。",
     "whatItIs": "PaperForge 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
@@ -92,7 +112,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",

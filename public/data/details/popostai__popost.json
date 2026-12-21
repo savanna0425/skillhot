@@ -1,5 +1,5 @@
 {
-  "rank": 687,
+  "rank": 458,
   "id": 1463802251,
   "name": "popost",
   "fullName": "PopostAI/popost",
@@ -22,16 +22,19 @@
   "installCommand": "<!-- install:end -->\nA standard npm install then keeps itself up to date in the background (new patch and minor releases, checked against the registry before they are installed; only Skill copies that already exist are refreshed; `popost update` does it on request, `POPOST_NO_AUTO_UPDATE=1` turns it off).\nThen send a reference and a simple brief:",
   "language": "TypeScript",
   "license": "NOASSERTION",
-  "stars": 6307,
-  "forks": 471,
-  "openIssues": 1,
-  "score": 121.2,
+  "stars": 7380,
+  "forks": 513,
+  "openIssues": 2,
+  "score": 126.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-20T04:04:06Z",
-  "updatedAt": "2026-12-20T05:12:49Z",
+  "pushedAt": "2026-12-20T14:35:37Z",
+  "updatedAt": "2026-12-21T05:47:56Z",
   "createdAt": "2026-11-19T07:20:33Z",
-  "sourceTopics": [],
+  "sourceTopics": [
+    "agent-skills"
+  ],
   "discoveredBy": [
+    "GitHub Topics",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
@@ -73,7 +76,7 @@
   "readmeUrl": "https://github.com/PopostAI/popost#readme",
   "detailPath": "data/details/popostai__popost.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "popost：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
@@ -94,8 +97,8 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-20T05:15:11.383Z",
-    "sourceHash": "c2dfc30cb662898e",
+    "generatedAt": "2026-12-21T05:51:55.005Z",
+    "sourceHash": "a07025ed21d49b70",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
