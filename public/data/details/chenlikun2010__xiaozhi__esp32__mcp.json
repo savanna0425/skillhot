@@ -1,14 +1,14 @@
 {
-  "rank": 2304,
-  "id": 1309069751,
-  "name": "skill-vault",
-  "fullName": "pugliabi/skill-vault",
-  "owner": "pugliabi",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/180028394?v=4",
-  "url": "https://github.com/pugliabi/skill-vault",
-  "homepage": "",
-  "description": "A full Agent Skill sync, pull, and management application and CLI tool. ",
-  "summary": "skill-vault：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2241,
+  "id": 1233584868,
+  "name": "xiaozhi-esp32-mcp",
+  "fullName": "chenlikun2010/xiaozhi-esp32-mcp",
+  "owner": "chenlikun2010",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/153154205?v=4",
+  "url": "https://github.com/chenlikun2010/xiaozhi-esp32-mcp",
+  "homepage": "https://facaiai.cn",
+  "description": "小智 ESP32 的 MCP 服务管理平台 | 支持 MCP 2.0 Tasks & Skills 协议、服务市场、WebSocket 实例管理与开箱即用工具生态",
+  "summary": "xiaozhi-esp32-mcp：小智 ESP32 的 MCP 服务管理平台 | 支持 MCP 2.0 Tasks & Skills 协议、服务市场、WebSocket 实例管理与开箱即用工具生态。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,28 +19,34 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/pugliabi/skill-vault.git",
+  "installCommand": "git clone https://github.com/chenlikun2010/xiaozhi-esp32-mcp.git",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 10,
-  "forks": 1,
-  "openIssues": 5,
-  "score": 66.2,
-  "activity": "本月活跃",
-  "pushedAt": "2026-11-20T17:44:32Z",
-  "updatedAt": "2026-12-02T12:25:03Z",
-  "createdAt": "2026-07-22T17:12:37Z",
+  "stars": 7,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 71.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-22T05:06:16Z",
+  "updatedAt": "2026-12-22T05:00:33Z",
+  "createdAt": "2026-05-09T05:53:19Z",
   "sourceTopics": [
-    "agentic-skills"
+    "mcp-skills"
   ],
   "discoveredBy": [
     "GitHub Topics"
   ],
   "repoTopics": [
-    "agentic-ai",
-    "agentic-skill",
-    "agentic-skills",
-    "skills"
+    "ai-agent",
+    "esp32",
+    "iot",
+    "mcp",
+    "mcp-server",
+    "mcp-skills",
+    "mcp-tasks",
+    "model-context-protocol",
+    "xiaozhi",
+    "xiaozhi-esp32"
   ],
   "platforms": [
     "Agent Skills"
@@ -48,15 +54,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/pugliabi/skill-vault",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/chenlikun2010/xiaozhi-esp32-mcp",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/pugliabi/skill-vault#readme",
-  "detailPath": "data/details/pugliabi__skill__vault.json",
+  "readmeUrl": "https://github.com/chenlikun2010/xiaozhi-esp32-mcp#readme",
+  "detailPath": "data/details/chenlikun2010__xiaozhi__esp32__mcp.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "skill-vault：尚未归入主要类别的实用项目。",
+    "summary": "小智 ESP32 的 MCP 服务管理平台 | 支持 MCP 2.0 Tasks & Skills 协议、服务市场、WebSocket 实例管理与开箱即用工具生态",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -75,14 +81,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "f3059ce21c6ec9bf",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "4c34f899e85408b7",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "skill-vault：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "skill-vault 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "xiaozhi-esp32-mcp：小智 ESP32 的 MCP 服务管理平台 | 支持 MCP 2.0 Tasks & Skills 协议、服务市场、WebSocket 实例管理与开箱即用工具生态。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "xiaozhi-esp32-mcp 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",

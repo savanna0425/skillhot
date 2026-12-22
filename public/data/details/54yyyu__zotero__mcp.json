@@ -1,5 +1,5 @@
 {
-  "rank": 996,
+  "rank": 672,
   "id": 953089294,
   "name": "zotero-mcp",
   "fullName": "54yyyu/zotero-mcp",
@@ -8,7 +8,7 @@
   "url": "https://github.com/54yyyu/zotero-mcp",
   "homepage": "https://stevenyuyy.com/zotero-mcp/",
   "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-  "summary": "zotero-mcp 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+  "summary": "zotero-mcp 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "中",
@@ -19,16 +19,16 @@
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/54yyyu/zotero-mcp.git",
+  "installCommand": "uv tool install zotero-mcp-server     # or: pip install zotero-mcp-server",
   "language": "Python",
   "license": "MIT",
-  "stars": 6504,
-  "forks": 526,
-  "openIssues": 86,
-  "score": 114.5,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-12T22:56:52Z",
-  "updatedAt": "2026-12-21T02:55:10Z",
+  "stars": 6521,
+  "forks": 527,
+  "openIssues": 88,
+  "score": 121.6,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-22T01:23:02Z",
+  "updatedAt": "2026-12-22T06:46:03Z",
   "createdAt": "2025-03-22T14:47:42Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -48,7 +48,12 @@
     "zotero-plugin"
   ],
   "platforms": [
-    "Claude"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": true,
@@ -80,13 +85,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "5d6cbbc6f6c551b1",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "74769d27119df178",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "zotero-mcp 是一个面向 Claude 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "plainIntro": "zotero-mcp 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
     "whatItIs": "zotero-mcp 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
@@ -104,7 +109,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",

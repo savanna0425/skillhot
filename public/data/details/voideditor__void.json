@@ -1,77 +1,71 @@
 {
-  "rank": 1213,
-  "id": 1496612577,
-  "name": "opentv",
-  "fullName": "nexu-io/opentv",
-  "owner": "nexu-io",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/263625318?v=4",
-  "url": "https://github.com/nexu-io/opentv",
-  "homepage": "",
-  "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
-  "summary": "opentv：红果 & TikTok。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "rank": 285,
+  "id": 855528273,
+  "name": "void",
+  "fullName": "voideditor/void",
+  "owner": "voideditor",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/181171420?v=4",
+  "url": "https://github.com/voideditor/void",
+  "homepage": "https://voideditor.com",
+  "description": "",
+  "summary": "void：聚焦软件开发、代码质量与工程交付。适合在 Claude、Cursor、GitHub Copilot 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "高",
-  "categoryReason": "software development|coding|codebase|developer|enginee",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/nexu-io/opentv.git",
-  "language": "TypeScript",
-  "license": "Apache-2.0",
-  "stars": 1849,
-  "forks": 384,
-  "openIssues": 42,
-  "score": 108.5,
+  "installCommand": "git clone https://github.com/voideditor/void.git",
+  "language": "JavaScript",
+  "license": "MIT",
+  "stars": 28678,
+  "forks": 2663,
+  "openIssues": 5,
+  "score": 137,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-21T05:44:37Z",
-  "updatedAt": "2026-12-21T05:49:04Z",
-  "createdAt": "2026-12-14T16:35:31Z",
+  "pushedAt": "2026-12-22T06:43:59Z",
+  "updatedAt": "2026-12-22T03:27:21Z",
+  "createdAt": "2024-09-11T02:37:00Z",
   "sourceTopics": [],
   "discoveredBy": [
+    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agent-skills",
-    "ai-agents",
-    "ai-video",
-    "claude-code",
-    "codex",
-    "deepseek",
-    "deepseek-harness",
-    "dramabox",
-    "dsh",
-    "dsh-plugin",
-    "ffmpeg",
-    "higgsfield-alternative",
-    "libtv-alternative",
-    "local-first",
-    "mcp",
-    "minimax",
-    "motion-comic",
-    "reelshort",
-    "short-drama",
-    "video-generation"
+    "chatgpt",
+    "claude",
+    "copilot",
+    "cursor",
+    "developer-tools",
+    "editor",
+    "llm",
+    "open-source",
+    "openai",
+    "visual-studio-code",
+    "vscode",
+    "vscode-extension"
   ],
   "platforms": [
     "Claude",
-    "Codex"
+    "Cursor",
+    "GitHub Copilot"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/nexu-io/opentv",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/voideditor/void",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/nexu-io/opentv#readme",
-  "detailPath": "data/details/nexu__io__opentv.json",
+  "readmeUrl": "https://github.com/voideditor/void#readme",
+  "detailPath": "data/details/voideditor__void.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "红果 & TikTok.",
+    "summary": "void 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -87,17 +81,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "7de54dbfd8b87bce",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "b22b63ea7ef3ffec",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "opentv：红果 & TikTok。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "opentv 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "void：聚焦软件开发、代码质量与工程交付。适合在 Claude、Cursor、GitHub Copilot 相关工作流里先做选型判断。",
+    "whatItIs": "void 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -114,7 +108,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude、Codex 等 Agent 工具链的人。"
+      "正在使用 Claude、Cursor、GitHub Copilot 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -137,7 +131,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,17 +1,17 @@
 {
-  "rank": 1841,
-  "id": 1380797051,
-  "name": "threejs-architecture-effects",
-  "fullName": "lhlGitHub/threejs-architecture-effects",
-  "owner": "lhlGitHub",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/25813255?v=4",
-  "url": "https://github.com/lhlGitHub/threejs-architecture-effects",
-  "homepage": "",
-  "description": "An Agent Skill for building interactive, self-assembling 3D architecture with Three.js.  一个用 Three.js 生成可交互、可动态建造 3D 建筑的 Agent Skill。",
-  "summary": "threejs-architecture-effects：An Agent Skill for building interactive, self-assembling 3D architecture with Three.js. 一个用 Three.js 生成可交互、可动态建造 3D 建筑的。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 681,
+  "id": 1130004860,
+  "name": "destructive_command_guard",
+  "fullName": "Dicklesworthstone/destructive_command_guard",
+  "owner": "Dicklesworthstone",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/35050222?v=4",
+  "url": "https://github.com/Dicklesworthstone/destructive_command_guard",
+  "homepage": "https://dcg-tool.com",
+  "description": "A fast Rust safety hook that blocks destructive shell, git, and filesystem commands before AI coding agents run them. 50+ security packs (databases, Kubernetes, Docker, cloud, Terraform), heredoc/inline-script scanning, CI scan mode, and explain mode; works with Claude Code, Codex, Gemini, Copilot, Cursor, and more.",
+  "summary": "destructive_command_guard：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -19,37 +19,49 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/lhlGitHub/threejs-architecture-effects.git",
-  "language": "TypeScript",
-  "license": "MIT",
-  "stars": 873,
-  "forks": 93,
-  "openIssues": 0,
-  "score": 93.7,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-22T03:27:27Z",
-  "updatedAt": "2026-12-21T05:21:42Z",
-  "createdAt": "2026-09-22T03:01:05Z",
+  "installCommand": "brew install dicklesworthstone/tap/dcg\ndcg install",
+  "language": "Rust",
+  "license": "NOASSERTION",
+  "stars": 6455,
+  "forks": 276,
+  "openIssues": 17,
+  "score": 121.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-22T03:46:44Z",
+  "updatedAt": "2026-12-21T20:29:16Z",
+  "createdAt": "2026-01-07T22:27:34Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "ai-agents",
+    "cli",
+    "developer-tools",
+    "git",
+    "rust",
+    "safety"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "GitHub Copilot",
+    "OpenCode"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/lhlGitHub/threejs-architecture-effects",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/Dicklesworthstone/destructive_command_guard",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/lhlGitHub/threejs-architecture-effects#readme",
-  "detailPath": "data/details/lhlgithub__threejs__architecture__effects.json",
+  "readmeUrl": "https://github.com/Dicklesworthstone/destructive_command_guard#readme",
+  "detailPath": "data/details/dicklesworthstone__destructive__command__guard.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "An Agent Skill for building interactive, self-assembling 3D architecture with Three.js. 一个用 Three.js 生成可交互、可动态建造 3D 建筑的 ",
+    "summary": "destructive_command_guard 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -65,17 +77,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "a9bf55390824fc4e",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "b0e99b7da0a2c00d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "threejs-architecture-effects：An Agent Skill for building interactive, self-assembling 3D architecture with Three.js. 一个用 Three.js 生成可交互、可动态建造 3D 建筑的。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "threejs-architecture-effects 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "destructive_command_guard：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "destructive_command_guard 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -92,7 +104,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -115,7 +127,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

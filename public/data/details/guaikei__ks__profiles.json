@@ -1,17 +1,17 @@
 {
-  "rank": 679,
-  "id": 741450201,
-  "name": "AutoRAG",
-  "fullName": "Marker-Inc-Korea/AutoRAG",
-  "owner": "Marker-Inc-Korea",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/74290595?v=4",
-  "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-  "homepage": "https://dazziapp.com",
-  "description": "Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.",
-  "summary": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 2329,
+  "id": 1457301796,
+  "name": "ks-profiles",
+  "fullName": "guaikei/ks-profiles",
+  "owner": "guaikei",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/352780297?v=4",
+  "url": "https://github.com/guaikei/ks-profiles",
+  "homepage": "https://www.guaikei.com",
+  "description": "快手账号档案数据：关键词搜索 / 作者账号字段 / 博主资料字段 / 评论者字段，公开数据只读，输出结构化 JSON (Kuaishou profile data: keyword search, author account fields, creator profile fields, commenter fields, public read-only, structured JSON)",
+  "summary": "ks-profiles：快手账号档案数据：关键词搜索 / 作者账号字段 / 博主资料字段 / 评论者字段，公开数据只读，输出结构化 JSON (Kuaishou profile data: keyword search, author account fields。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
@@ -19,61 +19,62 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/Marker-Inc-Korea/AutoRAG.git",
-  "language": "TypeScript",
-  "license": "Apache-2.0",
-  "stars": 6418,
-  "forks": 586,
-  "openIssues": 166,
-  "score": 121.4,
+  "installCommand": "git clone https://github.com/guaikei/ks-profiles.git",
+  "language": "JavaScript",
+  "license": "",
+  "stars": 1,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 63,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-20T17:45:26Z",
-  "updatedAt": "2026-12-21T03:20:34Z",
-  "createdAt": "2024-01-10T12:25:00Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-21T07:52:52Z",
+  "updatedAt": "2026-12-18T22:44:13Z",
+  "createdAt": "2026-11-14T02:20:28Z",
+  "sourceTopics": [
+    "qoder-skill",
+    "trae-work-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agentic-rag",
-    "ai-agents",
-    "claude-code",
-    "document-parser",
-    "embeddings",
-    "file-search",
-    "finder-alternative",
-    "knowledge-base",
-    "local-first",
-    "local-first-ai",
-    "local-rag",
-    "macos",
-    "mcp-server",
-    "memory",
-    "rag",
-    "second-brain",
-    "semantic-search",
-    "semantic-search-ai",
-    "windows"
+    "agent-skills",
+    "ai-skills",
+    "analytics",
+    "author-fields",
+    "claude-code-skills",
+    "claude-skills",
+    "codex-skills",
+    "cursor-skills",
+    "kuaishou",
+    "kwai",
+    "openclaw-skill",
+    "openclaw-skills",
+    "profiles",
+    "qoder-skill",
+    "trae-skill",
+    "trae-work-skill",
+    "workbuddy-skill",
+    "workbuddy-skills"
   ],
   "platforms": [
     "Claude",
     "Codex",
     "Cursor",
-    "Gemini CLI",
-    "OpenCode"
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/Marker-Inc-Korea/AutoRAG",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/guaikei/ks-profiles",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/Marker-Inc-Korea/AutoRAG#readme",
-  "detailPath": "data/details/marker__inc__korea__autorag.json",
+  "readmeUrl": "https://github.com/guaikei/ks-profiles#readme",
+  "detailPath": "data/details/guaikei__ks__profiles.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "快手账号档案数据：关键词搜索 / 作者账号字段 / 博主资料字段 / 评论者字段，公开数据只读，输出结构化 JSON (Kuaishou profile data: keyword search, author account fields",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -89,17 +90,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "0d8cf859f8b6e150",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "91f2d78814b25b17",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "AutoRAG：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "AutoRAG 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ks-profiles：快手账号档案数据：关键词搜索 / 作者账号字段 / 博主资料字段 / 评论者字段，公开数据只读，输出结构化 JSON (Kuaishou profile data: keyword search, author account fields。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "ks-profiles 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -139,7 +140,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

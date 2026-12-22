@@ -1,14 +1,14 @@
 {
-  "rank": 2298,
-  "id": 1468394273,
-  "name": "douyin-public-data-fetcher-guaikei",
-  "fullName": "engheng-art/douyin-public-data-fetcher-guaikei",
-  "owner": "engheng-art",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/298263059?v=4",
-  "url": "https://github.com/engheng-art/douyin-public-data-fetcher-guaikei",
-  "homepage": "https://www.guaikei.com/",
-  "description": "当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音平台。｜抖音公开数据只读：关键词搜视频/图文、用户搜索、博主作品、作品详情、评论、热榜，输出结构化 JSON",
-  "summary": "douyin-public-data-fetcher-guaikei：当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
+  "rank": 2330,
+  "id": 1363634453,
+  "name": "douyin-comments-sentiment",
+  "fullName": "why20261/douyin-comments-sentiment",
+  "owner": "why20261",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/323855170?v=4",
+  "url": "https://github.com/why20261/douyin-comments-sentiment",
+  "homepage": "http://www.guaikei.com",
+  "description": "抖音短视频运营增长助手用于回答「抖音短视频怎么运营」、分析评论反馈、看情绪和舆情风险、看用户画像和意图，适合内容创作者、运营、品牌方、电商在明确业务目标、内容材料或分析对象后调用。 它会结合视频/笔记链接、粘贴抖音分享链接等输入，整理关键上下文，并输出情绪和舆情判断、用户画像和意图信号、运营建议和回复建议，便于继续执行、复盘或交付。",
+  "summary": "douyin-comments-sentiment：抖音短视频运营增长助手用于回答「抖音短视频怎么运营」、分析评论反馈、看情绪和舆情风险、看用户画像和意图，适合内容创作者、运营、品牌方、电商在明确业务目标、内容材料或分析对象后调用。 它会结合视频/笔记链接、粘贴抖音分享链接等输入，整理关键上。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "待复核",
@@ -19,20 +19,19 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/engheng-art/douyin-public-data-fetcher-guaikei.git",
+  "installCommand": "git clone https://github.com/why20261/douyin-comments-sentiment.git",
   "language": "JavaScript",
-  "license": "",
+  "license": "MIT",
   "stars": 1,
   "forks": 0,
   "openIssues": 0,
-  "score": 67,
+  "score": 63,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-13T10:07:16Z",
-  "updatedAt": "2026-11-23T12:08:23Z",
-  "createdAt": "2026-11-23T06:49:19Z",
+  "pushedAt": "2026-12-15T05:27:36Z",
+  "updatedAt": "2026-12-21T15:32:14Z",
+  "createdAt": "2026-09-10T06:44:58Z",
   "sourceTopics": [
     "qoder-skill",
-    "trae-skill",
     "trae-work-skill"
   ],
   "discoveredBy": [
@@ -40,22 +39,22 @@
   ],
   "repoTopics": [
     "claude-code-skill",
-    "claude-skill",
+    "claude-code-skills",
+    "claude-skills",
     "codex-skill",
     "codex-skills",
     "doubao-skill",
-    "doubao-skills",
-    "douyin",
-    "douyin-api",
-    "hermes-skill",
-    "hermes-skills",
+    "douyin-comments",
+    "douyin-skill",
     "openclaw-skill",
     "openclaw-skills",
     "qoder-skill",
-    "qoder-skills",
-    "qwen-skill",
+    "qoderwork-skill",
     "qwen-skills",
+    "skills-sh",
+    "skillsmp",
     "trae-skill",
+    "trae-skills",
     "trae-work-skill",
     "workbuddy-skill",
     "workbuddy-skills"
@@ -68,15 +67,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/engheng-art/douyin-public-data-fetcher-guaikei",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/why20261/douyin-comments-sentiment",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/engheng-art/douyin-public-data-fetcher-guaikei#readme",
-  "detailPath": "data/details/engheng__art__douyin__public__data__fetcher__guaikei.json",
+  "readmeUrl": "https://github.com/why20261/douyin-comments-sentiment#readme",
+  "detailPath": "data/details/why20261__douyin__comments__sentiment.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音",
+    "summary": "抖音短视频运营增长助手用于回答「抖音短视频怎么运营」、分析评论反馈、看情绪和舆情风险、看用户画像和意图，适合内容创作者、运营、品牌方、电商在明确业务目标、内容材料或分析对象后调用。 它会结合视频/笔记链接、粘贴抖音分享链接等输入，整理关键上",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -92,17 +91,17 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "f8de9df95eeab13b",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "8cd188c889626967",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "douyin-public-data-fetcher-guaikei：当用户需要搜索抖音关键词（视频/图文/用户）、获取博主作品列表、抓取视频评论或查询实时热榜时，使用本技能。覆盖短视频选题、竞品账号分析、评论区舆情、热点追踪四类任务；用户做内容调研而未点名平台时同样适用。不适用于发布视频、下载去水印或非抖音。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
-    "whatItIs": "douyin-public-data-fetcher-guaikei 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "douyin-comments-sentiment：抖音短视频运营增长助手用于回答「抖音短视频怎么运营」、分析评论反馈、看情绪和舆情风险、看用户画像和意图，适合内容创作者、运营、品牌方、电商在明确业务目标、内容材料或分析对象后调用。 它会结合视频/笔记链接、粘贴抖音分享链接等输入，整理关键上。适合在 Claude、Codex、OpenClaw 相关工作流里先做选型判断。",
+    "whatItIs": "douyin-comments-sentiment 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",
@@ -142,7 +141,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

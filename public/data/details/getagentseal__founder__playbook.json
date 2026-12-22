@@ -1,17 +1,17 @@
 {
-  "rank": 2071,
-  "id": 1488916420,
-  "name": "graviola-skills",
-  "fullName": "heuv-technologies/graviola-skills",
-  "owner": "heuv-technologies",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/361256318?v=4",
-  "url": "https://github.com/heuv-technologies/graviola-skills",
-  "homepage": "https://graviola.dev/",
-  "description": "Official Graviola AI-agent skills for investor research, fundraising, go-to-market experiments, recruiting, and hiring. Connect the Graviola people-search workspace through MCP to research people, compare evidence, and prepare outreach.",
-  "summary": "graviola-skills：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 1852,
+  "id": 1221209689,
+  "name": "founder-playbook",
+  "fullName": "getagentseal/founder-playbook",
+  "owner": "getagentseal",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/277308000?v=4",
+  "url": "https://github.com/getagentseal/founder-playbook",
+  "homepage": "",
+  "description": "15 proven business books distilled into AI-native skills. Works with Claude Code, ChatGPT, Gemini, Cursor.",
+  "summary": "founder-playbook：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Cursor、Gemini CLI 相关工作流里先做选型判断。",
   "category": "产品与商业",
   "categoryDescription": "产品管理、营销增长、销售、金融与商业工作流",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "product management|product manager|marketing|growth|se",
   "scenarios": [
     "产品管理",
@@ -19,56 +19,39 @@
     "商业决策"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/heuv-technologies/graviola-skills.git",
+  "installCommand": "git clone https://github.com/getagentseal/founder-playbook.git",
   "language": "",
-  "license": "",
-  "stars": 112,
-  "forks": 77,
-  "openIssues": 0,
-  "score": 85.1,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-08T19:15:51Z",
-  "updatedAt": "2026-12-14T19:36:24Z",
-  "createdAt": "2026-12-08T19:08:36Z",
-  "sourceTopics": [
-    "ai-skills"
-  ],
+  "license": "MIT",
+  "stars": 855,
+  "forks": 166,
+  "openIssues": 1,
+  "score": 93.5,
+  "activity": "近期活跃",
+  "pushedAt": "2026-10-06T21:44:36Z",
+  "updatedAt": "2026-12-22T03:46:35Z",
+  "createdAt": "2026-04-25T22:32:34Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "ai-agents",
-    "ai-skills",
-    "b2b",
-    "candidate-sourcing",
-    "claude-code",
-    "fundraising",
-    "go-to-market",
-    "graviola",
-    "hiring",
-    "investor-research",
-    "mcp",
-    "model-context-protocol",
-    "people-search",
-    "recruiting",
-    "sales-prospecting",
-    "skills"
-  ],
+  "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Claude",
+    "Cursor",
+    "Gemini CLI"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/heuv-technologies/graviola-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/getagentseal/founder-playbook",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/heuv-technologies/graviola-skills#readme",
-  "detailPath": "data/details/heuv__technologies__graviola__skills.json",
+  "readmeUrl": "https://github.com/getagentseal/founder-playbook#readme",
+  "detailPath": "data/details/getagentseal__founder__playbook.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "graviola-skills：产品管理、营销增长、销售、金融与商业工作流。",
+    "summary": "founder-playbook：产品管理、营销增长、销售、金融与商业工作流。",
     "useCases": [
       "产品管理",
       "营销增长",
@@ -84,17 +67,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-21T05:51:55.005Z",
-    "sourceHash": "ea65551536dcd4c2",
+    "generatedAt": "2026-12-22T06:50:55.891Z",
+    "sourceHash": "a07f9c3129d1d448",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "graviola-skills：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "graviola-skills 可以先理解为一个「产品与商业工作流项目」。它围绕「产品管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "founder-playbook：产品管理、营销增长、销售、金融与商业工作流。适合在 Claude、Cursor、Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "founder-playbook 可以先理解为一个「产品与商业工作流项目」。它围绕「产品管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "产品、营销、销售、增长或商业分析任务经常依赖大量模板和重复调研。",
       "团队想让 Agent 辅助决策，但需要更清晰的流程。",
@@ -111,7 +94,7 @@
       "产品经理、创业者、运营、市场和销售团队。",
       "想用 Agent 做用户研究、竞品分析或增长方案的人。",
       "需要把业务流程模板化的小团队。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Claude、Cursor、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作法律、财务或投资建议的人。",
@@ -134,7 +117,7 @@
       "团队讨论有更清楚的起点。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
