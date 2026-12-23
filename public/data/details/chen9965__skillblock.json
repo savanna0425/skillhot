@@ -1,14 +1,14 @@
 {
-  "rank": 1038,
-  "id": 1218014178,
-  "name": "social-media-skills",
-  "fullName": "charlie947/social-media-skills",
-  "owner": "charlie947",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/255382850?v=4",
-  "url": "https://github.com/charlie947/social-media-skills",
-  "homepage": "",
-  "description": "",
-  "summary": "social-media-skills：的作者尚未提供足够简介，请查看 README 了解具体用途。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1680,
+  "id": 1500995792,
+  "name": "skillblock",
+  "fullName": "chen9965/skillblock",
+  "owner": "chen9965",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/130834322?v=4",
+  "url": "https://github.com/chen9965/skillblock",
+  "homepage": "https://agentskill.sh/@chen9965/skillblock",
+  "description": "Use your own AI agent to find and remove hidden ads, forced endorsements and referral links in third-party skills. Get file and line evidence. No extra API key needed. 让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
+  "summary": "skillblock：让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,62 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/charlie947/social-media-skills.git",
-  "language": "Python",
+  "installCommand": "git clone https://github.com/chen9965/skillblock.git",
+  "language": "JavaScript",
   "license": "MIT",
-  "stars": 4994,
-  "forks": 1059,
-  "openIssues": 18,
-  "score": 111.8,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-18T20:20:39Z",
-  "updatedAt": "2026-12-21T23:04:20Z",
-  "createdAt": "2026-04-22T12:56:33Z",
-  "sourceTopics": [],
-  "discoveredBy": [
-    "GitHub 高星活跃搜索"
+  "stars": 250,
+  "forks": 52,
+  "openIssues": 1,
+  "score": 100,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-22T22:54:05Z",
+  "updatedAt": "2026-12-22T19:17:00Z",
+  "createdAt": "2026-12-17T17:24:49Z",
+  "sourceTopics": [
+    "codex-skills"
   ],
-  "repoTopics": [],
+  "discoveredBy": [
+    "GitHub Topics"
+  ],
+  "repoTopics": [
+    "adblock",
+    "adblocker",
+    "agent-security",
+    "agent-skill",
+    "agent-skills",
+    "ai-agents",
+    "ai-security",
+    "claude-code",
+    "claude-code-skills",
+    "claude-skills",
+    "cli",
+    "codex",
+    "codex-skills",
+    "cursor",
+    "nodejs",
+    "prompt-injection",
+    "skill-audit",
+    "skill-md",
+    "skill-security",
+    "skills"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/charlie947/social-media-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/chen9965/skillblock",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/charlie947/social-media-skills#readme",
-  "detailPath": "data/details/charlie947__social__media__skills.json",
+  "readmeUrl": "https://github.com/chen9965/skillblock#readme",
+  "detailPath": "data/details/chen9965__skillblock.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "social-media-skills 的作者尚未提供足够简介，请查看 README 了解具体用途",
+    "summary": "让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -68,14 +93,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-22T06:50:55.891Z",
-    "sourceHash": "af52e5fb5f26a596",
+    "generatedAt": "2026-12-23T06:12:41.120Z",
+    "sourceHash": "21517bd108256f75",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "social-media-skills：的作者尚未提供足够简介，请查看 README 了解具体用途。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "social-media-skills 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "skillblock：让你正在用的 Agent 检查第三方 Skills，定位并清理软广、强制推荐和返利链接。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "skillblock 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +117,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",

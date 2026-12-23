@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/83396016?v=4",
   "url": "https://github.com/leaferjs/leafer-ui",
   "homepage": "https://www.leaferjs.com",
-  "description": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era. ",
-  "summary": "leafer-ui：好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。An easy-to-use Canvas engine for building interactive and editable graphics。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "An easy-to-use Canvas engine for building interactive and editable graphics applications — an infinite canvas engine for the AI era. ",
+  "summary": "leafer-ui：帮助改进界面设计、用户体验与视觉质量。适合在 Cursor 相关工作流里先做选型判断。",
   "category": "UI设计",
   "categoryDescription": "界面、体验、设计系统与视觉质量工作流",
   "categoryConfidence": "中",
@@ -22,39 +22,55 @@
   "installCommand": "npm install leafer-ui",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 4536,
+  "stars": 4537,
   "forks": 202,
   "openIssues": 42,
   "score": 117.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-22T04:58:04Z",
-  "updatedAt": "2026-12-21T06:47:42Z",
+  "pushedAt": "2026-12-23T03:12:51Z",
+  "updatedAt": "2026-12-23T01:25:06Z",
   "createdAt": "2023-03-05T14:14:20Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
+    "ai-canvas",
+    "ai-design",
+    "ai-video",
     "canvas",
+    "canvas-editor",
+    "canvas-engine",
+    "canvas-framework",
+    "canvas-library",
+    "canvas2d",
+    "design-tools",
+    "graphics-editor",
+    "image-editor",
+    "industrial-visualization",
     "infinite-canvas",
     "leafer",
-    "leaferjs"
+    "leaferjs",
+    "scada",
+    "storyboard",
+    "video-canvas",
+    "whiteboard"
   ],
   "platforms": [
-    "Agent Skills"
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/leaferjs/leafer-ui",
-    "videoUrl": "https://www.bilibili.com/video/BV1E56vBwEiB"
+    "videoUrl": "https://www.youtube.com/watch?v=bJ6fHMQdATs"
   },
   "readmeUrl": "https://github.com/leaferjs/leafer-ui#readme",
   "detailPath": "data/details/leaferjs__leafer__ui.json",
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。An easy-to-use Canvas engine for building interactive and editable graphics ",
+    "summary": "leafer-ui 帮助改进界面设计、用户体验与视觉质量。",
     "useCases": [
       "界面设计",
       "设计系统",
@@ -73,13 +89,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-22T06:50:55.891Z",
-    "sourceHash": "987f26424170385b",
+    "generatedAt": "2026-12-23T06:12:41.120Z",
+    "sourceHash": "a6726f3cd95ab221",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "leafer-ui：好用的 Canvas 引擎，轻松构建可交互、可编辑的图形应用，AI 时代的无限画布引擎。An easy-to-use Canvas engine for building interactive and editable graphics。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "leafer-ui：帮助改进界面设计、用户体验与视觉质量。适合在 Cursor 相关工作流里先做选型判断。",
     "whatItIs": "leafer-ui 可以先理解为一个「界面与视觉质量工具」。它围绕「界面设计」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "让 Agent 做出来的页面缺少设计感，细节经常显得粗糙。",
@@ -97,7 +113,7 @@
       "用 Agent 做网页、App 原型或视觉材料的人。",
       "希望提高前端页面完成度的开发者。",
       "需要把设计规范沉淀为可复用流程的小团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想下载现成 UI 模板、不打算接入 Agent 工作流的人。",
