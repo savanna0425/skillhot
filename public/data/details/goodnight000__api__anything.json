@@ -1,5 +1,5 @@
 {
-  "rank": 786,
+  "rank": 776,
   "id": 1390721556,
   "name": "api-anything",
   "fullName": "goodnight000/api-anything",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npx -y api-anything call hacker-news search query=sqlite --fields title,url --max-tier 1",
+  "installCommand": "npx -y api-anything call 'https://www.google.com/maps/search/ramen+in+vancouver' --fields name,rating,reviews",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 4634,
-  "forks": 608,
-  "openIssues": 20,
-  "score": 118,
+  "stars": 4659,
+  "forks": 612,
+  "openIssues": 5,
+  "score": 118.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-23T01:56:28Z",
-  "updatedAt": "2026-12-23T06:10:49Z",
+  "pushedAt": "2026-12-23T23:54:01Z",
+  "updatedAt": "2026-12-24T05:11:49Z",
   "createdAt": "2026-09-27T11:44:26Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -88,8 +88,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-23T06:12:41.120Z",
-    "sourceHash": "6b1114fb9fa5b993",
+    "generatedAt": "2026-12-24T06:19:31.760Z",
+    "sourceHash": "8879531edb304ee5",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

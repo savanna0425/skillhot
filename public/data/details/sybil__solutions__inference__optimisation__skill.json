@@ -1,5 +1,5 @@
 {
-  "rank": 852,
+  "rank": 846,
   "id": 1460417668,
   "name": "inference-optimisation-skill",
   "fullName": "sybil-solutions/inference-optimisation-skill",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/sybil-solutions/inference-optimisation-skill.git",
+  "installCommand": "git clone https://github.com/sybil-solutions/inference-optimisation-skill\nmkdir -p ~/.claude/skills\ncp -r inference-optimisation-skill/skills/inference-optimisation ~/.claude/skills/",
   "language": "Python",
   "license": "MIT",
-  "stars": 3845,
+  "stars": 3852,
   "forks": 353,
-  "openIssues": 45,
+  "openIssues": 44,
   "score": 117.1,
   "activity": "本月活跃",
   "pushedAt": "2026-12-04T23:01:33Z",
-  "updatedAt": "2026-12-23T05:55:14Z",
+  "updatedAt": "2026-12-23T23:41:33Z",
   "createdAt": "2026-11-16T18:40:04Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -75,8 +75,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-23T06:12:41.120Z",
-    "sourceHash": "80e1dff51ee4d057",
+    "generatedAt": "2026-12-24T06:19:31.760Z",
+    "sourceHash": "aaeacec1a5ce8166",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
