@@ -1,5 +1,5 @@
 {
-  "rank": 263,
+  "rank": 262,
   "id": 753589979,
   "name": "karakeep",
   "fullName": "karakeep-app/karakeep",
@@ -8,7 +8,7 @@
   "url": "https://github.com/karakeep-app/karakeep",
   "homepage": "https://karakeep.com",
   "description": "A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search",
-  "summary": "karakeep：一款可自主托管的“一切皆书签”应用（支持链接、笔记和图片），具备基于 AI 的自动标签和全文检索功能。适合在 OpenClaw 相关工作流里先做选型判断。",
+  "summary": "karakeep：一款可自主托管的“一切皆书签”应用（支持链接、笔记和图片），具备基于 AI 的自动标签和全文检索功能。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/karakeep-app/karakeep.git",
   "language": "TypeScript",
   "license": "AGPL-3.0",
-  "stars": 31434,
-  "forks": 1766,
-  "openIssues": 759,
-  "score": 137.9,
+  "stars": 31481,
+  "forks": 1769,
+  "openIssues": 762,
+  "score": 138,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-23T00:18:02Z",
-  "updatedAt": "2026-12-24T06:03:51Z",
+  "pushedAt": "2026-12-24T13:48:18Z",
+  "updatedAt": "2026-12-25T05:19:50Z",
   "createdAt": "2024-02-06T12:28:31Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -44,6 +44,9 @@
     "self-hosted"
   ],
   "platforms": [
+    "Claude",
+    "Codex",
+    "Cursor",
     "OpenClaw"
   ],
   "skillCount": 1,
@@ -76,13 +79,13 @@
       "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "cc80b0ad6efd5ce7",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "6a0a924cffda18cc",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "karakeep：一款可自主托管的“一切皆书签”应用（支持链接、笔记和图片），具备基于 AI 的自动标签和全文检索功能。适合在 OpenClaw 相关工作流里先做选型判断。",
+    "plainIntro": "karakeep：一款可自主托管的“一切皆书签”应用（支持链接、笔记和图片），具备基于 AI 的自动标签和全文检索功能。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
     "whatItIs": "karakeep 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
@@ -100,7 +103,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 OpenClaw 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

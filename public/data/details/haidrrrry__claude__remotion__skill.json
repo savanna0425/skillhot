@@ -1,5 +1,5 @@
 {
-  "rank": 1091,
+  "rank": 841,
   "id": 1268250339,
   "name": "claude-remotion-skill",
   "fullName": "haidrrrry/claude-remotion-skill",
@@ -19,16 +19,16 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/haidrrrry/claude-remotion-skill.git",
+  "installCommand": "git clone https://github.com/haidrrrry/claude-remotion-skill.git\nmkdir -p ~/.claude/skills\ncp -r claude-remotion-skill/remotion-motion-graphics ~/.claude/skills/",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 1964,
-  "forks": 257,
-  "openIssues": 5,
-  "score": 110.1,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-08T11:13:40Z",
-  "updatedAt": "2026-12-24T05:58:44Z",
+  "stars": 1978,
+  "forks": 260,
+  "openIssues": 3,
+  "score": 117.2,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-24T22:01:11Z",
+  "updatedAt": "2026-12-25T04:28:17Z",
   "createdAt": "2026-06-13T10:04:30Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -87,8 +87,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "153172dd35b8f0de",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "1ce481207308f60b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

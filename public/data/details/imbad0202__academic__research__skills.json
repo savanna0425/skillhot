@@ -1,5 +1,5 @@
 {
-  "rank": 59,
+  "rank": 61,
   "id": 1167300963,
   "name": "academic-research-skills",
   "fullName": "Imbad0202/academic-research-skills",
@@ -8,7 +8,7 @@
   "url": "https://github.com/Imbad0202/academic-research-skills",
   "homepage": "https://buymeacoffee.com/crucify020v",
   "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
-  "summary": "academic-research-skills：Claude 代码学术研究技能：研究 → 写作 → 审查 → 修订 → 定稿。适合在 Claude、GitHub Copilot 相关工作流里先做选型判断。",
+  "summary": "academic-research-skills：Claude 代码学术研究技能：研究 → 写作 → 审查 → 修订 → 定稿。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "人工复核",
@@ -22,17 +22,16 @@
   "installCommand": "git clone https://github.com/Imbad0202/academic-research-skills.git",
   "language": "Python",
   "license": "NOASSERTION",
-  "stars": 61647,
-  "forks": 4675,
-  "openIssues": 52,
+  "stars": 61751,
+  "forks": 4679,
+  "openIssues": 50,
   "score": 153,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-24T04:21:56Z",
-  "updatedAt": "2026-12-24T06:15:06Z",
+  "pushedAt": "2026-12-25T03:05:48Z",
+  "updatedAt": "2026-12-25T06:14:58Z",
   "createdAt": "2026-02-26T06:31:01Z",
   "sourceTopics": [],
   "discoveredBy": [
-    "GitHub 搜索",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
@@ -47,6 +46,8 @@
   ],
   "platforms": [
     "Claude",
+    "Codex",
+    "Gemini CLI",
     "GitHub Copilot"
   ],
   "skillCount": 1,
@@ -79,13 +80,13 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "115d994a534a5910",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "25c911b214d0cef4",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "academic-research-skills：Claude 代码学术研究技能：研究 → 写作 → 审查 → 修订 → 定稿。适合在 Claude、GitHub Copilot 相关工作流里先做选型判断。",
+    "plainIntro": "academic-research-skills：Claude 代码学术研究技能：研究 → 写作 → 审查 → 修订 → 定稿。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "academic-research-skills 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
@@ -103,7 +104,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Claude、GitHub Copilot 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",

@@ -1,5 +1,5 @@
 {
-  "rank": 589,
+  "rank": 403,
   "id": 1219400421,
   "name": "agent-sprite-forge",
   "fullName": "0x0funky/agent-sprite-forge",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/148287731?v=4",
   "url": "https://github.com/0x0funky/agent-sprite-forge",
   "homepage": "",
-  "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
-  "summary": "agent-sprite-forge：为提示词生成 2D 精灵图、地图、透明 PNG 帧和动画 GIF 的 Agent 技能。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "summary": "agent-sprite-forge：尚未归入主要类别的实用项目。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills\nclaude plugin install agent-sprite-forge@agent-sprite-forge\npython -m pip install \"numpy>=1.26\" \"Pillow>=10.1\" \"scipy>=1.11\"",
   "language": "Python",
   "license": "MIT",
-  "stars": 6971,
-  "forks": 700,
+  "stars": 7133,
+  "forks": 717,
   "openIssues": 15,
-  "score": 123.3,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-05T05:00:59Z",
-  "updatedAt": "2026-12-24T06:17:56Z",
+  "score": 130.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-24T06:23:49Z",
+  "updatedAt": "2026-12-25T05:43:50Z",
   "createdAt": "2026-04-23T20:52:52Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -62,7 +62,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "为提示词生成 2D 精灵图、地图、透明 PNG 帧和动画 GIF 的 Agent 技能",
+    "summary": "agent-sprite-forge：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -81,13 +81,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "c974a78c6304c3e7",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "ea8a1afa3d556ddd",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agent-sprite-forge：为提示词生成 2D 精灵图、地图、透明 PNG 帧和动画 GIF 的 Agent 技能。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "agent-sprite-forge：尚未归入主要类别的实用项目。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "agent-sprite-forge 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",

@@ -1,5 +1,5 @@
 {
-  "rank": 557,
+  "rank": 564,
   "id": 1126784379,
   "name": "webnovel-writer",
   "fullName": "lingfengQAQ/webnovel-writer",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/75821188?v=4",
   "url": "https://github.com/lingfengQAQ/webnovel-writer",
   "homepage": "https://lingfengqaq.github.io/webnovel-writer/",
-  "description": "基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。",
-  "summary": "webnovel-writer：基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+  "description": "长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。",
+  "summary": "webnovel-writer：长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "python -m pip install -r requirements.txt\npython -m pip install -r webnovel-writer/scripts/requirements.txt",
   "language": "Python",
   "license": "GPL-3.0",
-  "stars": 8266,
-  "forks": 1322,
-  "openIssues": 39,
+  "stars": 8275,
+  "forks": 1323,
+  "openIssues": 40,
   "score": 124,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-19T15:12:52Z",
-  "updatedAt": "2026-12-24T03:27:10Z",
+  "pushedAt": "2026-12-24T11:06:27Z",
+  "updatedAt": "2026-12-25T00:58:40Z",
   "createdAt": "2026-01-02T15:15:58Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -58,7 +58,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作",
+    "summary": "长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -77,13 +77,13 @@
       "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "267f18d3f326db58",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "61d6be4e2678e3df",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "webnovel-writer：基于 Claude Code 的长篇网文辅助创作系统，解决 AI 写作中的「遗忘」和「幻觉」问题，支持 200 万字量级 连载创作。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
+    "plainIntro": "webnovel-writer：长篇网文 AI 辅助创作工作台，本地管理设定、大纲与书稿，防遗忘防幻觉、断更无损恢复，支持百万字级连载。适合在 Claude、Codex、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "webnovel-writer 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",

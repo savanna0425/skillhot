@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generatedAt": "2026-11-19T07:35:36.197Z",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
     "query": "skill",
     "topicPages": 3,
-    "repositories": 2333,
-    "sourceTopics": 28,
+    "repositories": 2379,
+    "sourceTopics": 29,
     "discoveryChannels": 4,
-    "activeHighStarCutoff": "2026-08-21",
+    "activeHighStarCutoff": "2026-09-26",
     "readmeEnriched": 850,
     "updateMode": "GitHub REST API + reviewed summaries + weighted deterministic classification"
   },
@@ -15,16 +15,16 @@
       "page": 1,
       "topics": [
         {
-          "name": "skill",
-          "displayName": "skill",
-          "description": "",
-          "url": "https://github.com/topics/skill"
-        },
-        {
           "name": "agent-skills",
           "displayName": "Agent Skills",
           "description": "Agent skills are reusable bundles of instructions and resources that an AI agent loads on demand.",
           "url": "https://github.com/topics/agent-skills"
+        },
+        {
+          "name": "skill",
+          "displayName": "skill",
+          "description": "",
+          "url": "https://github.com/topics/skill"
         },
         {
           "name": "portfolio",
@@ -33,16 +33,16 @@
           "url": "https://github.com/topics/portfolio"
         },
         {
-          "name": "skills",
-          "displayName": "skills",
-          "description": "",
-          "url": "https://github.com/topics/skills"
-        },
-        {
           "name": "claude-skills",
           "displayName": "claude-skills",
           "description": "",
           "url": "https://github.com/topics/claude-skills"
+        },
+        {
+          "name": "skills",
+          "displayName": "skills",
+          "description": "",
+          "url": "https://github.com/topics/skills"
         },
         {
           "name": "education",
@@ -51,16 +51,16 @@
           "url": "https://github.com/topics/education"
         },
         {
-          "name": "learning",
-          "displayName": "Learning",
-          "description": "Educational projects, roadmap guides, courses, and interactive tutorials to help developers build new skills.",
-          "url": "https://github.com/topics/learning"
-        },
-        {
           "name": "claude-skill",
           "displayName": "claude-skill",
           "description": "",
           "url": "https://github.com/topics/claude-skill"
+        },
+        {
+          "name": "learning",
+          "displayName": "Learning",
+          "description": "Educational projects, roadmap guides, courses, and interactive tutorials to help developers build new skills.",
+          "url": "https://github.com/topics/learning"
         },
         {
           "name": "codex-skill",
@@ -69,10 +69,10 @@
           "url": "https://github.com/topics/codex-skill"
         },
         {
-          "name": "leetcode",
-          "displayName": "LeetCode",
-          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
-          "url": "https://github.com/topics/leetcode"
+          "name": "claude-code-skill",
+          "displayName": "claude-code-skill",
+          "description": "",
+          "url": "https://github.com/topics/claude-code-skill"
         }
       ]
     },
@@ -80,16 +80,22 @@
       "page": 2,
       "topics": [
         {
-          "name": "claude-code-skill",
-          "displayName": "claude-code-skill",
-          "description": "",
-          "url": "https://github.com/topics/claude-code-skill"
-        },
-        {
           "name": "codex-skills",
           "displayName": "codex-skills",
           "description": "",
           "url": "https://github.com/topics/codex-skills"
+        },
+        {
+          "name": "leetcode",
+          "displayName": "LeetCode",
+          "description": "LeetCode offers a platform for improving coding skills and preparing for technical interviews.",
+          "url": "https://github.com/topics/leetcode"
+        },
+        {
+          "name": "skill-md",
+          "displayName": "skill-md",
+          "description": "",
+          "url": "https://github.com/topics/skill-md"
         },
         {
           "name": "claude-code-skills",
@@ -104,10 +110,10 @@
           "url": "https://github.com/topics/ai-skills"
         },
         {
-          "name": "skill-md",
-          "displayName": "skill-md",
+          "name": "ai-skill",
+          "displayName": "ai-skill",
           "description": "",
-          "url": "https://github.com/topics/skill-md"
+          "url": "https://github.com/topics/ai-skill"
         },
         {
           "name": "learning-by-doing",
@@ -116,45 +122,10 @@
           "url": "https://github.com/topics/learning-by-doing"
         },
         {
-          "name": "advent-of-code",
-          "displayName": "Advent of Code",
-          "description": "An Advent calendar of small programming puzzles.",
-          "url": "https://github.com/topics/advent-of-code"
-        },
-        {
-          "name": "ai-skill",
-          "displayName": "ai-skill",
-          "description": "",
-          "url": "https://github.com/topics/ai-skill"
-        },
-        {
-          "name": "alexa-skill",
-          "displayName": "alexa-skill",
-          "description": "",
-          "url": "https://github.com/topics/alexa-skill"
-        },
-        {
           "name": "openclaw-skill",
           "displayName": "openclaw-skill",
           "description": "",
           "url": "https://github.com/topics/openclaw-skill"
-        }
-      ]
-    },
-    {
-      "page": 3,
-      "topics": [
-        {
-          "name": "openclaw",
-          "displayName": "OpenClaw",
-          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
-          "url": "https://github.com/topics/openclaw"
-        },
-        {
-          "name": "skills-sh",
-          "displayName": "skills-sh",
-          "description": "",
-          "url": "https://github.com/topics/skills-sh"
         },
         {
           "name": "openclaw-skills",
@@ -163,17 +134,16 @@
           "url": "https://github.com/topics/openclaw-skills"
         },
         {
-          "name": "sports",
-          "displayName": "Sports",
-          "description": "Any physical activity or a game featuring skills or fitness.",
-          "url": "https://github.com/topics/sports"
-        },
-        {
-          "name": "genpark-skill",
-          "displayName": "genpark-skill",
-          "description": "",
-          "url": "https://github.com/topics/genpark-skill"
-        },
+          "name": "advent-of-code",
+          "displayName": "Advent of Code",
+          "description": "An Advent calendar of small programming puzzles.",
+          "url": "https://github.com/topics/advent-of-code"
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "topics": [
         {
           "name": "workbuddy-skill",
           "displayName": "workbuddy-skill",
@@ -181,10 +151,22 @@
           "url": "https://github.com/topics/workbuddy-skill"
         },
         {
-          "name": "hermes-skill",
-          "displayName": "hermes-skill",
+          "name": "skills-sh",
+          "displayName": "skills-sh",
           "description": "",
-          "url": "https://github.com/topics/hermes-skill"
+          "url": "https://github.com/topics/skills-sh"
+        },
+        {
+          "name": "openclaw",
+          "displayName": "OpenClaw",
+          "description": "An open source personal AI assistant for building agentic workflows, automations, and AI-powered tools.",
+          "url": "https://github.com/topics/openclaw"
+        },
+        {
+          "name": "alexa-skill",
+          "displayName": "alexa-skill",
+          "description": "",
+          "url": "https://github.com/topics/alexa-skill"
         },
         {
           "name": "qoder-skill",
@@ -197,6 +179,24 @@
           "displayName": "trae-skill",
           "description": "",
           "url": "https://github.com/topics/trae-skill"
+        },
+        {
+          "name": "workbuddy-skills",
+          "displayName": "workbuddy-skills",
+          "description": "",
+          "url": "https://github.com/topics/workbuddy-skills"
+        },
+        {
+          "name": "antigravity-skill",
+          "displayName": "antigravity-skill",
+          "description": "",
+          "url": "https://github.com/topics/antigravity-skill"
+        },
+        {
+          "name": "trae-work-skill",
+          "displayName": "trae-work-skill",
+          "description": "",
+          "url": "https://github.com/topics/trae-work-skill"
         },
         {
           "name": "cursor-skills",
@@ -289,24 +289,16 @@
       "url": "https://github.com/topics/openclaw-skill"
     },
     {
-      "name": "openclaw",
-      "url": "https://github.com/topics/openclaw"
+      "name": "workbuddy-skill",
+      "url": "https://github.com/topics/workbuddy-skill"
     },
     {
       "name": "skills-sh",
       "url": "https://github.com/topics/skills-sh"
     },
     {
-      "name": "genpark-skill",
-      "url": "https://github.com/topics/genpark-skill"
-    },
-    {
-      "name": "workbuddy-skill",
-      "url": "https://github.com/topics/workbuddy-skill"
-    },
-    {
-      "name": "hermes-skill",
-      "url": "https://github.com/topics/hermes-skill"
+      "name": "openclaw",
+      "url": "https://github.com/topics/openclaw"
     },
     {
       "name": "qoder-skill",
@@ -315,6 +307,18 @@
     {
       "name": "trae-skill",
       "url": "https://github.com/topics/trae-skill"
+    },
+    {
+      "name": "workbuddy-skills",
+      "url": "https://github.com/topics/workbuddy-skills"
+    },
+    {
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill"
+    },
+    {
+      "name": "trae-work-skill",
+      "url": "https://github.com/topics/trae-work-skill"
     },
     {
       "name": "cursor-skills",
@@ -326,176 +330,190 @@
       "name": "agent-skills",
       "url": "https://github.com/topics/agent-skills",
       "repositories": 100,
-      "activeRepositories": 93,
-      "stars": 3570971
+      "activeRepositories": 90,
+      "stars": 4292890
     },
     {
       "name": "skills",
       "url": "https://github.com/topics/skills",
       "repositories": 100,
-      "activeRepositories": 82,
-      "stars": 2472233
+      "activeRepositories": 77,
+      "stars": 2656602
     },
     {
       "name": "claude-skills",
       "url": "https://github.com/topics/claude-skills",
       "repositories": 100,
-      "activeRepositories": 81,
-      "stars": 1519378
-    },
-    {
-      "name": "skill",
-      "url": "https://github.com/topics/skill",
-      "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 535414
+      "activeRepositories": 82,
+      "stars": 1853017
     },
     {
       "name": "claude-code-skills",
       "url": "https://github.com/topics/claude-code-skills",
       "repositories": 100,
-      "activeRepositories": 76,
-      "stars": 467236
+      "activeRepositories": 74,
+      "stars": 654912
     },
     {
-      "name": "ai-skills",
-      "url": "https://github.com/topics/ai-skills",
+      "name": "skill",
+      "url": "https://github.com/topics/skill",
       "repositories": 100,
-      "activeRepositories": 59,
-      "stars": 218048
+      "activeRepositories": 52,
+      "stars": 572264
+    },
+    {
+      "name": "codex-skills",
+      "url": "https://github.com/topics/codex-skills",
+      "repositories": 100,
+      "activeRepositories": 68,
+      "stars": 504832
     },
     {
       "name": "claude-code-skill",
       "url": "https://github.com/topics/claude-code-skill",
       "repositories": 100,
-      "activeRepositories": 49,
-      "stars": 203824
+      "activeRepositories": 59,
+      "stars": 260585
     },
     {
-      "name": "codex-skills",
-      "url": "https://github.com/topics/codex-skills",
-      "repositories": 99,
+      "name": "ai-skills",
+      "url": "https://github.com/topics/ai-skills",
+      "repositories": 100,
       "activeRepositories": 64,
-      "stars": 439681
+      "stars": 253352
     },
     {
       "name": "openclaw-skills",
       "url": "https://github.com/topics/openclaw-skills",
       "repositories": 90,
-      "activeRepositories": 49,
-      "stars": 250557
+      "activeRepositories": 45,
+      "stars": 257338
     },
     {
       "name": "ai-agent-skills",
       "url": "https://github.com/topics/ai-agent-skills",
-      "repositories": 50,
-      "activeRepositories": 40,
-      "stars": 55248
+      "repositories": 53,
+      "activeRepositories": 43,
+      "stars": 72385
     },
     {
       "name": "agentic-skills",
       "url": "https://github.com/topics/agentic-skills",
-      "repositories": 34,
-      "activeRepositories": 26,
-      "stars": 81679
+      "repositories": 33,
+      "activeRepositories": 23,
+      "stars": 87850
     },
     {
       "name": "anthropic-skills",
       "url": "https://github.com/topics/anthropic-skills",
-      "repositories": 33,
-      "activeRepositories": 24,
-      "stars": 5180
-    },
-    {
-      "name": "claude-skill",
-      "url": "https://github.com/topics/claude-skill",
-      "repositories": 30,
-      "activeRepositories": 16,
-      "stars": 108008
+      "repositories": 32,
+      "activeRepositories": 22,
+      "stars": 5465
     },
     {
       "name": "codex-skill",
       "url": "https://github.com/topics/codex-skill",
       "repositories": 30,
-      "activeRepositories": 17,
-      "stars": 104978
+      "activeRepositories": 22,
+      "stars": 141079
+    },
+    {
+      "name": "cursor-skills",
+      "url": "https://github.com/topics/cursor-skills",
+      "repositories": 30,
+      "activeRepositories": 14,
+      "stars": 139351
+    },
+    {
+      "name": "claude-skill",
+      "url": "https://github.com/topics/claude-skill",
+      "repositories": 30,
+      "activeRepositories": 14,
+      "stars": 123674
     },
     {
       "name": "skill-md",
       "url": "https://github.com/topics/skill-md",
       "repositories": 30,
+      "activeRepositories": 26,
+      "stars": 115881
+    },
+    {
+      "name": "skills-sh",
+      "url": "https://github.com/topics/skills-sh",
+      "repositories": 30,
       "activeRepositories": 22,
-      "stars": 102269
+      "stars": 82016
     },
     {
       "name": "ai-skill",
       "url": "https://github.com/topics/ai-skill",
       "repositories": 30,
       "activeRepositories": 12,
-      "stars": 101503
-    },
-    {
-      "name": "skills-sh",
-      "url": "https://github.com/topics/skills-sh",
-      "repositories": 30,
-      "activeRepositories": 20,
-      "stars": 71021
+      "stars": 34319
     },
     {
       "name": "openclaw-skill",
       "url": "https://github.com/topics/openclaw-skill",
       "repositories": 30,
-      "activeRepositories": 19,
-      "stars": 29524
-    },
-    {
-      "name": "cursor-skills",
-      "url": "https://github.com/topics/cursor-skills",
-      "repositories": 28,
-      "activeRepositories": 9,
-      "stars": 129885
+      "activeRepositories": 17,
+      "stars": 32455
     },
     {
       "name": "openclaw",
       "url": "https://github.com/topics/openclaw",
       "repositories": 27,
       "activeRepositories": 21,
-      "stars": 1554547
+      "stars": 1705497
     },
     {
-      "name": "hermes-skill",
-      "url": "https://github.com/topics/hermes-skill",
-      "repositories": 26,
-      "activeRepositories": 18,
-      "stars": 48911
+      "name": "antigravity-skill",
+      "url": "https://github.com/topics/antigravity-skill",
+      "repositories": 21,
+      "activeRepositories": 21,
+      "stars": 1769
+    },
+    {
+      "name": "workbuddy-skills",
+      "url": "https://github.com/topics/workbuddy-skills",
+      "repositories": 21,
+      "activeRepositories": 19,
+      "stars": 1451
+    },
+    {
+      "name": "trae-skill",
+      "url": "https://github.com/topics/trae-skill",
+      "repositories": 20,
+      "activeRepositories": 20,
+      "stars": 294
     },
     {
       "name": "workbuddy-skill",
       "url": "https://github.com/topics/workbuddy-skill",
       "repositories": 19,
-      "activeRepositories": 13,
-      "stars": 4705
+      "activeRepositories": 10,
+      "stars": 5418
     },
     {
-      "name": "trae-skill",
-      "url": "https://github.com/topics/trae-skill",
-      "repositories": 8,
-      "activeRepositories": 8,
-      "stars": 194
+      "name": "trae-work-skill",
+      "url": "https://github.com/topics/trae-work-skill",
+      "repositories": 18,
+      "activeRepositories": 18,
+      "stars": 224
     },
     {
       "name": "qoder-skill",
       "url": "https://github.com/topics/qoder-skill",
-      "repositories": 7,
-      "activeRepositories": 7,
-      "stars": 27
+      "repositories": 16,
+      "activeRepositories": 16,
+      "stars": 60
     },
     {
       "name": "mcp-skills",
       "url": "https://github.com/topics/mcp-skills",
-      "repositories": 4,
-      "activeRepositories": 3,
-      "stars": 1888
+      "repositories": 6,
+      "activeRepositories": 4,
+      "stars": 747
     },
     {
       "name": "karpathy-skills",
@@ -509,84 +527,84 @@
     {
       "name": "UI设计",
       "description": "界面、体验、设计系统与视觉质量工作流",
-      "count": 59
+      "count": 68
     },
     {
       "name": "编程开发",
       "description": "开发、调试、评审、测试、架构与工程交付",
-      "count": 546
+      "count": 575
     },
     {
       "name": "办公效率",
       "description": "文档、表格、邮件、日历、笔记与个人生产力",
-      "count": 112
+      "count": 105
     },
     {
       "name": "内容创作",
       "description": "图片、视频、演示、写作、音频与社交内容生产",
-      "count": 233
+      "count": 256
     },
     {
       "name": "数据分析",
       "description": "SQL、数据处理、统计、可视化与商业分析",
-      "count": 63
+      "count": 65
     },
     {
       "name": "研究学习",
       "description": "科研、知识检索、文献、教学、学习与推理工作流",
-      "count": 143
+      "count": 136
     },
     {
       "name": "自动化",
       "description": "浏览器、网页抓取、工具集成与重复流程自动化",
-      "count": 106
+      "count": 99
     },
     {
       "name": "安全",
       "description": "安全审计、漏洞研究、威胁分析与合规",
-      "count": 46
+      "count": 44
     },
     {
       "name": "记忆与上下文",
       "description": "长期记忆、RAG、上下文压缩、知识图谱与检索",
-      "count": 102
+      "count": 95
     },
     {
       "name": "Agent工具与平台",
       "description": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-      "count": 295
+      "count": 300
     },
     {
       "name": "产品与商业",
       "description": "产品管理、营销增长、销售、金融与商业工作流",
-      "count": 81
+      "count": 82
     },
     {
       "name": "技能开发",
       "description": "创建、验证、安装、管理与分发 Skills 的基础设施",
-      "count": 40
+      "count": 37
     },
     {
       "name": "技能合集",
       "description": "官方或社区维护的 Skills、插件与资源目录",
-      "count": 180
+      "count": 188
     },
     {
       "name": "其他",
       "description": "尚未归入主要类别的实用项目",
-      "count": 327
+      "count": 329
     }
   ],
   "skills": [
     {
-      "rank": 9,
+      "rank": 10,
       "id": 1134426800,
       "name": "agentic-awesome-skills",
       "fullName": "sickn33/agentic-awesome-skills",
       "owner": "sickn33",
       "avatarUrl": "https://avatars.githubusercontent.com/u/184072420?v=4",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "2,955+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "summary": "agentic-awesome-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
       "category": "技能合集",
       "categoryConfidence": "高",
@@ -599,10 +617,10 @@
       "installCommand": "git clone https://github.com/sickn33/agentic-awesome-skills.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 49972,
-      "score": 166.8,
+      "stars": 54956,
+      "score": 167.8,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-19T07:28:48Z",
+      "pushedAt": "2026-12-24T19:20:31Z",
       "sourceTopics": [
         "agent-skills",
         "agentic-skills",
@@ -619,7 +637,7 @@
         "GitHub Copilot",
         "OpenCode"
       ],
-      "skillCount": 3022,
+      "skillCount": 3946,
       "isCollection": true,
       "media": {
         "socialPreview": "https://opengraph.githubassets.com/skillhot/sickn33/agentic-awesome-skills",
@@ -630,30 +648,30 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 15,
+      "rank": 19,
       "id": 1084853233,
-      "name": "awesome-agent-skills",
-      "fullName": "VoltAgent/awesome-agent-skills",
+      "name": "claude-code-skills",
+      "fullName": "VoltAgent/claude-code-skills",
       "owner": "VoltAgent",
       "avatarUrl": "https://avatars.githubusercontent.com/u/201282378?v=4",
-      "url": "https://github.com/VoltAgent/awesome-agent-skills",
-      "description": "A curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-      "summary": "awesome-agent-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+      "url": "https://github.com/VoltAgent/claude-code-skills",
+      "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+      "summary": "claude-code-skills 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
       "category": "技能合集",
-      "categoryConfidence": "人工复核",
+      "categoryConfidence": "高",
       "scenarios": [
-        "跨平台选型",
-        "批量发现技能",
-        "技能生态调研"
+        "发现新技能",
+        "按领域选型",
+        "构建个人技能库"
       ],
       "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-      "installCommand": "git clone https://github.com/VoltAgent/awesome-agent-skills.git",
+      "installCommand": "git clone https://github.com/VoltAgent/claude-code-skills.git",
       "language": "",
       "license": "MIT",
-      "stars": 37340,
-      "score": 163.7,
+      "stars": 38551,
+      "score": 164.1,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-15T18:23:24Z",
+      "pushedAt": "2026-12-21T15:06:08Z",
       "sourceTopics": [
         "skills",
         "agent-skills",
@@ -673,15 +691,15 @@
       "skillCount": 280,
       "isCollection": true,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/VoltAgent/awesome-agent-skills",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/VoltAgent/claude-code-skills",
         "videoUrl": ""
       },
-      "detailPath": "data/details/voltagent__awesome__agent__skills.json",
+      "detailPath": "data/details/voltagent__claude__code__skills.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 21,
+      "rank": 52,
       "id": 1079084637,
       "name": "claude-skills",
       "fullName": "alirezarezvani/claude-skills",
@@ -701,10 +719,10 @@
       "installCommand": "npx skills add alirezarezvani/claude-skills",
       "language": "Python",
       "license": "MIT",
-      "stars": 30089,
-      "score": 161.5,
-      "activity": "本周活跃",
-      "pushedAt": "2026-11-19T07:26:37Z",
+      "stars": 31619,
+      "score": 155,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-05T05:05:04Z",
       "sourceTopics": [
         "agent-skills",
         "claude-skills",
@@ -733,53 +751,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 569,
-      "id": 1212718768,
-      "name": "agent-rules-books",
-      "fullName": "ciembor/agent-rules-books",
-      "owner": "ciembor",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/702108?v=4",
-      "url": "https://github.com/ciembor/agent-rules-books",
-      "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
-      "summary": "agent-rules-books：AGENTS.md 规则与 AI 编程代理技能：Codex、Cursor 及 Claude Code。灵感源自《Clean Code》、重构、DDD、Clean Architecture 及 DDIA 编程书籍。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "编程开发",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "软件开发",
-        "代码质量",
-        "工程自动化"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx skills add ciembor/agent-rules-books --all",
-      "language": "",
-      "license": "MIT",
-      "stars": 3312,
-      "score": 123.5,
-      "activity": "近期活跃",
-      "pushedAt": "2026-09-10T11:21:47Z",
-      "sourceTopics": [
-        "ai-skills",
-        "claude-code-skills",
-        "codex-skills",
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/ciembor/agent-rules-books",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/ciembor__agent__rules__books.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 708,
+      "rank": 735,
       "id": 1147757151,
       "name": "ok-skills",
       "fullName": "mxyhi/ok-skills",
@@ -797,12 +769,12 @@
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
       "installCommand": "mkdir -p ~/.agents/skills\ncd ~/.agents/skills\ngit clone https://github.com/mxyhi/ok-skills.git ok-skills",
-      "language": "HTML",
+      "language": "Shell",
       "license": "Apache-2.0",
-      "stars": 516,
-      "score": 119.3,
+      "stars": 521,
+      "score": 119.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-18T19:59:44Z",
+      "pushedAt": "2026-12-22T13:21:45Z",
       "sourceTopics": [
         "claude-code-skills",
         "codex-skills",
@@ -826,7 +798,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 745,
+      "rank": 761,
       "id": 929599382,
       "name": "plinth",
       "fullName": "jabrena/plinth",
@@ -846,10 +818,10 @@
       "installCommand": "npx skills add jabrena/plinth --skill '*' --agent cursor -y\nnpx skills add jabrena/plinth --skill '*' --agent claude-code -y\nnpx skills add jabrena/plinth --skill '*' --agent codex -y",
       "language": "Java",
       "license": "Apache-2.0",
-      "stars": 462,
-      "score": 118.2,
+      "stars": 472,
+      "score": 118.4,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-18T15:14:37Z",
+      "pushedAt": "2026-12-25T05:07:32Z",
       "sourceTopics": [
         "ai-skills",
         "claude-code-skills",
@@ -873,7 +845,144 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 797,
+      "rank": 914,
+      "id": 1212718768,
+      "name": "agent-rules-books",
+      "fullName": "ciembor/agent-rules-books",
+      "owner": "ciembor",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/702108?v=4",
+      "url": "https://github.com/ciembor/agent-rules-books",
+      "description": "AGENTS.md rules / skills for AI coding agents: Codex, Cursor & Claude Code. Inspired by Clean Code, Refactoring, DDD, Clean Architecture and DDIA programming books.",
+      "summary": "agent-rules-books：AGENTS.md 规则与 AI 编程代理技能：Codex、Cursor 及 Claude Code。灵感源自《Clean Code》、重构、DDD、Clean Architecture 及 DDIA 编程书籍。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "编程开发",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "软件开发",
+        "代码质量",
+        "工程自动化"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/ciembor/agent-rules-books.git",
+      "language": "",
+      "license": "MIT",
+      "stars": 3566,
+      "score": 116.3,
+      "activity": "活跃",
+      "pushedAt": "2026-09-10T11:21:47Z",
+      "sourceTopics": [
+        "ai-skills",
+        "claude-code-skills",
+        "codex-skills",
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/ciembor/agent-rules-books",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/ciembor__agent__rules__books.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1006,
+      "id": 1171184177,
+      "name": "swift-ios-skills",
+      "fullName": "dpearson2699/swift-ios-skills",
+      "owner": "dpearson2699",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/32114370?v=4",
+      "url": "https://github.com/dpearson2699/swift-ios-skills",
+      "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks",
+      "summary": "swift-ios-skills：面向 Swift、SwiftUI 与现代 Apple 框架的 Agent Skills。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "编程开发",
+      "categoryConfidence": "人工复核",
+      "scenarios": [
+        "iOS 开发",
+        "SwiftUI",
+        "Apple 平台"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "npx skills add dpearson2699/swift-ios-skills",
+      "language": "Python",
+      "license": "NOASSERTION",
+      "stars": 1378,
+      "score": 114.4,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-14T20:55:00Z",
+      "sourceTopics": [
+        "codex-skills",
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "skillCount": 98,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/dpearson2699/swift-ios-skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/dpearson2699__swift__ios__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1038,
+      "id": 1154446066,
+      "name": "rosetta",
+      "fullName": "griddynamics/rosetta",
+      "owner": "griddynamics",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/54911?v=4",
+      "url": "https://github.com/griddynamics/rosetta",
+      "description": "Open-source engineering governance and context framework for AI coding agents. Shared instructions, skills, workflows and guardrails that work with Claude Code, Cursor, GitHub Copilot, Codex and more. Teach agents how to think, not what to do.",
+      "summary": "rosetta：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "编程开发",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "软件开发",
+        "代码质量",
+        "工程自动化"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/griddynamics/rosetta.git",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 387,
+      "score": 112.4,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-25T01:22:55Z",
+      "sourceTopics": [
+        "claude-code-skill",
+        "codex-skills",
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/griddynamics/rosetta",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/griddynamics__rosetta.json",
+      "catalogStatus": "active",
+      "catalogDelta": "stable"
+    },
+    {
+      "rank": 1081,
       "id": 1157070830,
       "name": "playwright-skill",
       "fullName": "testdino-hq/playwright-skill",
@@ -890,13 +999,13 @@
         "工程自动化"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx skills add testdino-hq/playwright-skill",
-      "language": "",
+      "installCommand": "git clone https://github.com/testdino-hq/playwright-skill.git",
+      "language": "JavaScript",
       "license": "MIT",
-      "stars": 420,
-      "score": 117.2,
-      "activity": "本周活跃",
-      "pushedAt": "2026-11-16T05:35:56Z",
+      "stars": 440,
+      "score": 110.7,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-14T20:00:49Z",
       "sourceTopics": [
         "ai-skills",
         "codex-skills",
@@ -914,59 +1023,14 @@
       "isCollection": false,
       "media": {
         "socialPreview": "https://opengraph.githubassets.com/skillhot/testdino-hq/playwright-skill",
-        "videoUrl": "https://www.youtube.com/watch?v=8dRCJZ_we0s"
+        "videoUrl": ""
       },
       "detailPath": "data/details/testdino__hq__playwright__skill.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 1272,
-      "id": 1189432033,
-      "name": "design-dna",
-      "fullName": "zanwei/design-dna",
-      "owner": "zanwei",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/40333372?v=4",
-      "url": "https://github.com/zanwei/design-dna",
-      "description": "Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.",
-      "summary": "design-dna：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "UI设计",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "界面设计",
-        "设计系统",
-        "体验质量检查"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/zanwei/design-dna.git",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 2141,
-      "score": 107,
-      "activity": "近期活跃",
-      "pushedAt": "2026-08-28T01:58:49Z",
-      "sourceTopics": [
-        "claude-skills",
-        "codex-skills",
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/zanwei/design-dna",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/zanwei__design__dna.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1471,
+      "rank": 1372,
       "id": 1215063486,
       "name": "dembrandt-skills",
       "fullName": "dembrandt/dembrandt-skills",
@@ -986,10 +1050,10 @@
       "installCommand": "git clone https://github.com/dembrandt/dembrandt-skills.git",
       "language": "JavaScript",
       "license": "MIT",
-      "stars": 197,
-      "score": 101.6,
+      "stars": 268,
+      "score": 104.7,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-18T20:09:28Z",
+      "pushedAt": "2026-12-21T20:37:27Z",
       "sourceTopics": [
         "skills-sh",
         "cursor-skills"
@@ -1011,30 +1075,72 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1668,
-      "id": 1171184177,
-      "name": "swift-ios-skills",
-      "fullName": "dpearson2699/swift-ios-skills",
-      "owner": "dpearson2699",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/32114370?v=4",
-      "url": "https://github.com/dpearson2699/swift-ios-skills",
-      "description": "Agent Skills for iOS 26+, Swift 6.3, SwiftUI, and modern Apple frameworks",
-      "summary": "swift-ios-skills：面向 Swift、SwiftUI 与现代 Apple 框架的 Agent Skills。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "编程开发",
-      "categoryConfidence": "人工复核",
+      "rank": 1746,
+      "id": 1183961670,
+      "name": "meshy-3d-agent",
+      "fullName": "meshy-dev/meshy-3d-agent",
+      "owner": "meshy-dev",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/160386200?v=4",
+      "url": "https://github.com/meshy-dev/meshy-3d-agent",
+      "description": "AI agent skills for Meshy AI 3D generation platform",
+      "summary": "meshy-3d-agent：尚未归入主要类别的实用项目。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+      "category": "其他",
+      "categoryConfidence": "待复核",
       "scenarios": [
-        "iOS 开发",
-        "SwiftUI",
-        "Apple 平台"
+        "能力探索",
+        "流程扩展",
+        "开源工具试用"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "npx skills add dpearson2699/swift-ios-skills",
-      "language": "Python",
-      "license": "NOASSERTION",
-      "stars": 1306,
-      "score": 97.9,
+      "installCommand": "git clone https://github.com/meshy-dev/meshy-3d-agent.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 176,
+      "score": 96.5,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-24T07:34:11Z",
+      "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/meshy-dev/meshy-3d-agent",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/meshy__dev__meshy__3d__agent.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 1755,
+      "id": 1189432033,
+      "name": "design-dna",
+      "fullName": "zanwei/design-dna",
+      "owner": "zanwei",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/40333372?v=4",
+      "url": "https://github.com/zanwei/design-dna",
+      "description": "Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate matching UI from your content.",
+      "summary": "design-dna：帮助改进界面设计、用户体验与视觉质量。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "UI设计",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "界面设计",
+        "设计系统",
+        "体验质量检查"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/zanwei/design-dna.git",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 2341,
+      "score": 95.9,
       "activity": "活跃",
-      "pushedAt": "2026-07-31T20:22:45Z",
+      "pushedAt": "2026-08-28T01:58:49Z",
       "sourceTopics": [
         "codex-skills",
         "cursor-skills"
@@ -1042,21 +1148,62 @@
       "platforms": [
         "Claude",
         "Codex",
-        "Cursor",
-        "GitHub Copilot"
+        "Cursor"
       ],
-      "skillCount": 86,
+      "skillCount": 1,
       "isCollection": false,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/dpearson2699/swift-ios-skills",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/zanwei/design-dna",
         "videoUrl": ""
       },
-      "detailPath": "data/details/dpearson2699__swift__ios__skills.json",
+      "detailPath": "data/details/zanwei__design__dna.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 1753,
+      "rank": 1923,
+      "id": 1507838439,
+      "name": "cursor-project-rules",
+      "fullName": "Chauhanfatih/cursor-project-rules",
+      "owner": "Chauhanfatih",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/371992726?v=4",
+      "url": "https://github.com/Chauhanfatih/cursor-project-rules",
+      "description": "Cursor Project Rules; reusable AI coding rule sets for Cursor; project scoping, rule versioning, team sharing across workspaces.",
+      "summary": "cursor-project-rules：聚焦软件开发、代码质量与工程交付。适合在 Cursor、GitHub Copilot 相关工作流里先做选型判断。",
+      "category": "编程开发",
+      "categoryConfidence": "中",
+      "scenarios": [
+        "软件开发",
+        "代码质量",
+        "工程自动化"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/Chauhanfatih/cursor-project-rules.git",
+      "language": "Rust",
+      "license": "NOASSERTION",
+      "stars": 239,
+      "score": 91.5,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-24T14:15:40Z",
+      "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Cursor",
+        "GitHub Copilot"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Chauhanfatih/cursor-project-rules",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/chauhanfatih__cursor__project__rules.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 1940,
       "id": 1188886556,
       "name": "extract-design-system",
       "fullName": "arvindrk/extract-design-system",
@@ -1076,9 +1223,9 @@
       "installCommand": "git clone https://github.com/arvindrk/extract-design-system.git",
       "language": "TypeScript",
       "license": "MIT",
-      "stars": 291,
-      "score": 94.5,
-      "activity": "近期活跃",
+      "stars": 425,
+      "score": 90.3,
+      "activity": "活跃",
       "pushedAt": "2026-09-05T00:23:05Z",
       "sourceTopics": [
         "claude-code-skills",
@@ -1101,92 +1248,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1842,
-      "id": 1183961670,
-      "name": "meshy-3d-agent",
-      "fullName": "meshy-dev/meshy-3d-agent",
-      "owner": "meshy-dev",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/160386200?v=4",
-      "url": "https://github.com/meshy-dev/meshy-3d-agent",
-      "description": "AI agent skills for Meshy AI 3D generation platform",
-      "summary": "meshy-3d-agent：尚未归入主要类别的实用项目。适合在 Claude、Cursor 相关工作流里先做选型判断。",
-      "category": "其他",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "能力探索",
-        "流程扩展",
-        "开源工具试用"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/meshy-dev/meshy-3d-agent.git",
-      "language": "JavaScript",
-      "license": "MIT",
-      "stars": 116,
-      "score": 92.4,
-      "activity": "本周活跃",
-      "pushedAt": "2026-11-18T16:24:36Z",
-      "sourceTopics": [
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/meshy-dev/meshy-3d-agent",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/meshy__dev__meshy__3d__agent.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1878,
-      "id": 1142323725,
-      "name": "AI-Skills",
-      "fullName": "MarcoNasi/AI-Skills",
-      "owner": "MarcoNasi",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/150486881?v=4",
-      "url": "https://github.com/MarcoNasi/AI-Skills",
-      "description": "A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.",
-      "summary": "AI-Skills 是一个面向 Claude、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-      "category": "技能合集",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "发现新技能",
-        "按领域选型",
-        "构建个人技能库"
-      ],
-      "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-      "installCommand": "git clone https://github.com/MarcoNasi/AI-Skills.git",
-      "language": "",
-      "license": "NOASSERTION",
-      "stars": 292,
-      "score": 90.5,
-      "activity": "近期活跃",
-      "pushedAt": "2026-09-25T06:19:08Z",
-      "sourceTopics": [
-        "ai-skills",
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": true,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/MarcoNasi/AI-Skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/marconasi__ai__skills.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 1895,
+      "rank": 1943,
       "id": 1155566591,
       "name": "awesome-ai-agent-skills",
       "fullName": "seb1n/awesome-ai-agent-skills",
@@ -1206,8 +1268,8 @@
       "installCommand": "git clone https://github.com/seb1n/awesome-ai-agent-skills.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 259,
-      "score": 89.3,
+      "stars": 284,
+      "score": 90.2,
       "activity": "活跃",
       "pushedAt": "2026-08-09T22:29:16Z",
       "sourceTopics": [
@@ -1234,7 +1296,7 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 1908,
+      "rank": 1965,
       "id": 1169533019,
       "name": "cursor-1c-skills",
       "fullName": "Desko77/cursor-1c-skills",
@@ -1254,10 +1316,10 @@
       "installCommand": "git clone https://github.com/Desko77/cursor-1c-skills.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 76,
-      "score": 88.4,
+      "stars": 80,
+      "score": 88.9,
       "activity": "本周活跃",
-      "pushedAt": "2026-11-18T16:29:51Z",
+      "pushedAt": "2026-12-24T02:13:37Z",
       "sourceTopics": [
         "cursor-skills"
       ],
@@ -1272,10 +1334,10 @@
       },
       "detailPath": "data/details/desko77__cursor__1c__skills.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 1999,
+      "rank": 2053,
       "id": 1329643274,
       "name": "nie-grassroots-logic",
       "fullName": "ayi-ai/nie-grassroots-logic",
@@ -1295,8 +1357,8 @@
       "installCommand": "git clone https://github.com/ayi-ai/nie-grassroots-logic.git",
       "language": "HTML",
       "license": "MIT",
-      "stars": 580,
-      "score": 85.5,
+      "stars": 592,
+      "score": 85.7,
       "activity": "活跃",
       "pushedAt": "2026-08-10T13:45:22Z",
       "sourceTopics": [
@@ -1313,10 +1375,10 @@
       },
       "detailPath": "data/details/ayi__ai__nie__grassroots__logic.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2003,
+      "rank": 2061,
       "id": 1198155461,
       "name": "claude-code-prompts",
       "fullName": "repowise-dev/claude-code-prompts",
@@ -1336,8 +1398,8 @@
       "installCommand": "git clone https://github.com/repowise-dev/claude-code-prompts.git",
       "language": "",
       "license": "MIT",
-      "stars": 1234,
-      "score": 85.3,
+      "stars": 1254,
+      "score": 85.4,
       "activity": "活跃",
       "pushedAt": "2026-05-11T16:20:18Z",
       "sourceTopics": [
@@ -1355,10 +1417,10 @@
       },
       "detailPath": "data/details/repowise__dev__claude__code__prompts.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2034,
+      "rank": 2064,
       "id": 1322626388,
       "name": "game-ui-design-workflow",
       "fullName": "guiguiyan930-source/game-ui-design-workflow",
@@ -1378,8 +1440,8 @@
       "installCommand": "git clone https://github.com/guiguiyan930-source/game-ui-design-workflow.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 458,
-      "score": 83.1,
+      "stars": 570,
+      "score": 85.3,
       "activity": "活跃",
       "pushedAt": "2026-08-05T02:53:33Z",
       "sourceTopics": [
@@ -1396,18 +1458,18 @@
       },
       "detailPath": "data/details/guiguiyan930__source__game__ui__design__workflow.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2090,
-      "id": 1286981493,
-      "name": "arvancloud-agent-skill",
-      "fullName": "erfnzdeh/arvancloud-agent-skill",
-      "owner": "erfnzdeh",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/94605698?v=4",
-      "url": "https://github.com/erfnzdeh/arvancloud-agent-skill",
-      "description": "Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.",
-      "summary": "arvancloud-agent-skill：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+      "rank": 2078,
+      "id": 1468228090,
+      "name": "roblox-style-video",
+      "fullName": "yuzhang-zhong/roblox-style-video",
+      "owner": "yuzhang-zhong",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/154724006?v=4",
+      "url": "https://github.com/yuzhang-zhong/roblox-style-video",
+      "description": "Make Roblox-style videos from a script. Free local MP4 rendering, R6/R15 character direction, storyboards, optional AI video prompts and clip editing. Agent Skill for Claude Code and Codex.",
+      "summary": "roblox-style-video：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
       "category": "内容创作",
       "categoryConfidence": "中",
       "scenarios": [
@@ -1416,14 +1478,60 @@
         "多媒体工作流"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/erfnzdeh/arvancloud-agent-skill.git",
-      "language": "Shell",
+      "installCommand": "git clone https://github.com/yuzhang-zhong/roblox-style-video.git",
+      "language": "JavaScript",
       "license": "MIT",
-      "stars": 135,
-      "score": 78.9,
-      "activity": "近期活跃",
-      "pushedAt": "2026-09-28T13:35:13Z",
+      "stars": 52,
+      "score": 85,
+      "activity": "本周活跃",
+      "pushedAt": "2026-12-25T02:08:16Z",
       "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "GitHub Copilot",
+        "OpenClaw"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/yuzhang-zhong/roblox-style-video",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/yuzhang__zhong__roblox__style__video.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2101,
+      "id": 1142323725,
+      "name": "AI-Skills",
+      "fullName": "MarcoNasi/AI-Skills",
+      "owner": "MarcoNasi",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/150486881?v=4",
+      "url": "https://github.com/MarcoNasi/AI-Skills",
+      "description": "A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.",
+      "summary": "AI-Skills 是一个面向 Claude、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+      "category": "技能合集",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "发现新技能",
+        "按领域选型",
+        "构建个人技能库"
+      ],
+      "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
+      "installCommand": "git clone https://github.com/MarcoNasi/AI-Skills.git",
+      "language": "",
+      "license": "NOASSERTION",
+      "stars": 293,
+      "score": 82.6,
+      "activity": "活跃",
+      "pushedAt": "2026-09-25T06:19:08Z",
+      "sourceTopics": [
+        "ai-skills",
         "cursor-skills"
       ],
       "platforms": [
@@ -1431,17 +1539,60 @@
         "Cursor"
       ],
       "skillCount": 1,
-      "isCollection": false,
+      "isCollection": true,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/erfnzdeh/arvancloud-agent-skill",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/MarcoNasi/AI-Skills",
         "videoUrl": ""
       },
-      "detailPath": "data/details/erfnzdeh__arvancloud__agent__skill.json",
+      "detailPath": "data/details/marconasi__ai__skills.json",
       "catalogStatus": "active",
       "catalogDelta": "stable"
     },
     {
-      "rank": 2094,
+      "rank": 2117,
+      "id": 1473178181,
+      "name": "ThsFund-Skill",
+      "fullName": "Hithink-Tech-Org/ThsFund-Skill",
+      "owner": "Hithink-Tech-Org",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/355607642?v=4",
+      "url": "https://github.com/Hithink-Tech-Org/ThsFund-Skill",
+      "description": "同花顺爱基金交易Skill",
+      "summary": "ThsFund-Skill：同花顺爱基金交易Skill。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "产品与商业",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "产品管理",
+        "营销增长",
+        "商业决策"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/Hithink-Tech-Org/ThsFund-Skill.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 72,
+      "score": 80.9,
+      "activity": "本月活跃",
+      "pushedAt": "2026-12-16T03:12:49Z",
+      "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Hithink-Tech-Org/ThsFund-Skill",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/hithink__tech__org__thsfund__skill.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2144,
       "id": 1196007932,
       "name": "skill-optimizer",
       "fullName": "hqhq1025/skill-optimizer",
@@ -1461,8 +1612,8 @@
       "installCommand": "git clone https://github.com/hqhq1025/skill-optimizer.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 194,
-      "score": 78.4,
+      "stars": 206,
+      "score": 79,
       "activity": "活跃",
       "pushedAt": "2026-05-14T07:25:31Z",
       "sourceTopics": [
@@ -1487,52 +1638,49 @@
       "catalogDelta": "stable"
     },
     {
-      "rank": 2142,
-      "id": 1340492162,
-      "name": "jiaojie-skill",
-      "fullName": "Jordanwei1/jiaojie-skill",
-      "owner": "Jordanwei1",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/87682056?v=4",
-      "url": "https://github.com/Jordanwei1/jiaojie-skill",
-      "description": "交接 Skill（Jiaojie）：跨窗口、跨模型、跨设备、跨语言的 AI 上下文交接工具。换窗口，不失忆；换模型，不重来。Open-source AI context handoff.",
-      "summary": "jiaojie-skill：交接 Skill（Jiaojie）：跨窗口、跨模型、跨设备、跨语言的 AI 上下文交接工具。换窗口，不失忆；换模型，不重来。Open-source AI context handoff。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "编程开发",
-      "categoryConfidence": "待复核",
+      "rank": 2146,
+      "id": 1286981493,
+      "name": "arvancloud-agent-skill",
+      "fullName": "erfnzdeh/arvancloud-agent-skill",
+      "owner": "erfnzdeh",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/94605698?v=4",
+      "url": "https://github.com/erfnzdeh/arvancloud-agent-skill",
+      "description": "Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.",
+      "summary": "arvancloud-agent-skill：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+      "category": "内容创作",
+      "categoryConfidence": "中",
       "scenarios": [
-        "软件开发",
-        "代码质量",
-        "工程自动化"
+        "内容生产",
+        "视觉创作",
+        "多媒体工作流"
       ],
       "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/Jordanwei1/jiaojie-skill.git",
-      "language": "Python",
+      "installCommand": "git clone https://github.com/erfnzdeh/arvancloud-agent-skill.git",
+      "language": "Shell",
       "license": "MIT",
-      "stars": 92,
-      "score": 75.2,
+      "stars": 137,
+      "score": 79,
       "activity": "近期活跃",
-      "pushedAt": "2026-08-20T13:47:18Z",
+      "pushedAt": "2026-09-28T13:35:13Z",
       "sourceTopics": [
         "cursor-skills"
       ],
       "platforms": [
         "Claude",
-        "Codex",
-        "Cursor",
-        "Gemini CLI",
-        "OpenClaw"
+        "Cursor"
       ],
       "skillCount": 1,
       "isCollection": false,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/Jordanwei1/jiaojie-skill",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/erfnzdeh/arvancloud-agent-skill",
         "videoUrl": ""
       },
-      "detailPath": "data/details/jordanwei1__jiaojie__skill.json",
+      "detailPath": "data/details/erfnzdeh__arvancloud__agent__skill.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2163,
+      "rank": 2166,
       "id": 1387344556,
       "name": "paint-mv-skills",
       "fullName": "lintsinghua/paint-mv-skills",
@@ -1552,8 +1700,8 @@
       "installCommand": "git clone https://github.com/lintsinghua/paint-mv-skills.git",
       "language": "JavaScript",
       "license": "NOASSERTION",
-      "stars": 77,
-      "score": 73.5,
+      "stars": 117,
+      "score": 77.5,
       "activity": "近期活跃",
       "pushedAt": "2026-09-29T08:30:01Z",
       "sourceTopics": [
@@ -1571,10 +1719,10 @@
       },
       "detailPath": "data/details/lintsinghua__paint__mv__skills.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2180,
+      "rank": 2213,
       "id": 1250337793,
       "name": "ai-research-writing-skill",
       "fullName": "jin-s13/ai-research-writing-skill",
@@ -1594,8 +1742,8 @@
       "installCommand": "git clone https://github.com/jin-s13/ai-research-writing-skill.git",
       "language": "Python",
       "license": "MIT",
-      "stars": 66,
-      "score": 72.1,
+      "stars": 82,
+      "score": 74.1,
       "activity": "近期活跃",
       "pushedAt": "2026-10-18T18:26:20Z",
       "sourceTopics": [
@@ -1615,77 +1763,33 @@
       },
       "detailPath": "data/details/jin__s13__ai__research__writing__skill.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2209,
-      "id": 1175189346,
-      "name": "agent-skills-wordpress",
-      "fullName": "respira-press/agent-skills-wordpress",
-      "owner": "respira-press",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/277439547?v=4",
-      "url": "https://github.com/respira-press/agent-skills-wordpress",
-      "description": "Agent skills for WordPress — works in Claude Code, Codex, Antigravity, Cursor, and any agent supporting Skills + MCP. Audit, optimize, fix, and migrate WordPress sites.",
-      "summary": "agent-skills-wordpress：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-      "category": "办公效率",
+      "rank": 2266,
+      "id": 1411165874,
+      "name": "adm-google-ads-skill",
+      "fullName": "ownway18/adm-google-ads-skill",
+      "owner": "ownway18",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/338368524?v=4",
+      "url": "https://github.com/ownway18/adm-google-ads-skill",
+      "description": "Agent Skill and remote MCP server for Google Ads: reports, search terms and AI campaign drafts in Claude Code, Codex, Cursor and Windsurf.",
+      "summary": "adm-google-ads-skill：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "Agent工具与平台",
       "categoryConfidence": "中",
       "scenarios": [
-        "文档与表格",
-        "邮件与日历",
-        "个人生产力"
+        "模型与客户端管理",
+        "Agent 编排",
+        "多平台协作"
       ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/respira-press/agent-skills-wordpress.git",
-      "language": "JavaScript",
+      "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
+      "installCommand": "git clone https://github.com/ownway18/adm-google-ads-skill.git",
+      "language": "",
       "license": "MIT",
-      "stars": 51,
-      "score": 69.8,
+      "stars": 52,
+      "score": 70,
       "activity": "近期活跃",
-      "pushedAt": "2026-10-18T09:22:25Z",
-      "sourceTopics": [
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Codex",
-        "Cursor",
-        "Antigravity"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/respira-press/agent-skills-wordpress",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/respira__press__agent__skills__wordpress.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2242,
-      "id": 1148388979,
-      "name": "sherlock-ai-plugin",
-      "fullName": "proyecto26/sherlock-ai-plugin",
-      "owner": "proyecto26",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/28855608?v=4",
-      "url": "https://github.com/proyecto26/sherlock-ai-plugin",
-      "description": "Sherlock AI plugin; Research & Implementation Supercharged with a curated list of AI skills",
-      "summary": "sherlock-ai-plugin 是一个面向 Claude、Codex、Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
-      "category": "技能合集",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "发现新技能",
-        "按领域选型",
-        "构建个人技能库"
-      ],
-      "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-      "installCommand": "git clone https://github.com/proyecto26/sherlock-ai-plugin.git",
-      "language": "TypeScript",
-      "license": "MIT",
-      "stars": 39,
-      "score": 67.6,
-      "activity": "近期活跃",
-      "pushedAt": "2026-08-31T18:27:19Z",
+      "pushedAt": "2026-10-12T06:49:01Z",
       "sourceTopics": [
         "cursor-skills"
       ],
@@ -1695,100 +1799,17 @@
         "Cursor"
       ],
       "skillCount": 1,
-      "isCollection": true,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/proyecto26/sherlock-ai-plugin",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/proyecto26__sherlock__ai__plugin.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2254,
-      "id": 1175333084,
-      "name": "cursor-handbook",
-      "fullName": "girijashankarj/cursor-handbook",
-      "owner": "girijashankarj",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/38050722?v=4",
-      "url": "https://github.com/girijashankarj/cursor-handbook",
-      "description": "Open-source rules engine for Cursor IDE — 110 rules, agents, skills, commands that give AI permanent memory of your standards. Demo: 30%+ token savings, blocks hardcoded secrets, type-check instead of 100K-token test runs, consistent code across team.",
-      "summary": "cursor-handbook：提供记忆、上下文管理或知识检索能力。适合在 Claude、Cursor 相关工作流里先做选型判断。",
-      "category": "记忆与上下文",
-      "categoryConfidence": "待复核",
-      "scenarios": [
-        "长期任务",
-        "跨会话续接",
-        "上下文管理"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/girijashankarj/cursor-handbook.git",
-      "language": "Shell",
-      "license": "MIT",
-      "stars": 33,
-      "score": 66.2,
-      "activity": "近期活跃",
-      "pushedAt": "2026-08-30T21:52:53Z",
-      "sourceTopics": [
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Claude",
-        "Cursor"
-      ],
-      "skillCount": 1,
       "isCollection": false,
       "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/girijashankarj/cursor-handbook",
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/ownway18/adm-google-ads-skill",
         "videoUrl": ""
       },
-      "detailPath": "data/details/girijashankarj__cursor__handbook.json",
+      "detailPath": "data/details/ownway18__adm__google__ads__skill.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
     },
     {
-      "rank": 2269,
-      "id": 1160933829,
-      "name": "video_skills",
-      "fullName": "xuliang2024/video_skills",
-      "owner": "xuliang2024",
-      "avatarUrl": "https://avatars.githubusercontent.com/u/3852922?v=4",
-      "url": "https://github.com/xuliang2024/video_skills",
-      "description": "Cursor Skills 合集：一句话生成短视频。包含 Tumblr 风格视频、知识讲解视频、Lottie 动画视频等多种 AI 视频制作技能。",
-      "summary": "video_skills：Cursor Skills 合集：一句话生成短视频。包含 Tumblr 风格视频、知识讲解视频、Lottie 动画视频等多种 AI 视频制作技能。适合在 Cursor 相关工作流里先做选型判断。",
-      "category": "内容创作",
-      "categoryConfidence": "高",
-      "scenarios": [
-        "内容生产",
-        "视觉创作",
-        "多媒体工作流"
-      ],
-      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-      "installCommand": "git clone https://github.com/xuliang2024/video_skills.git",
-      "language": "Python",
-      "license": "",
-      "stars": 73,
-      "score": 65.1,
-      "activity": "活跃",
-      "pushedAt": "2026-02-23T03:03:40Z",
-      "sourceTopics": [
-        "cursor-skills"
-      ],
-      "platforms": [
-        "Cursor"
-      ],
-      "skillCount": 1,
-      "isCollection": false,
-      "media": {
-        "socialPreview": "https://opengraph.githubassets.com/skillhot/xuliang2024/video_skills",
-        "videoUrl": ""
-      },
-      "detailPath": "data/details/xuliang2024__video__skills.json",
-      "catalogStatus": "active",
-      "catalogDelta": "stable"
-    },
-    {
-      "rank": 2274,
+      "rank": 2309,
       "id": 1319995142,
       "name": "Skills",
       "fullName": "UseOSINT/Skills",
@@ -1808,8 +1829,8 @@
       "installCommand": "git clone https://github.com/UseOSINT/Skills.git",
       "language": "Shell",
       "license": "MIT",
-      "stars": 64,
-      "score": 63.9,
+      "stars": 84,
+      "score": 66.4,
       "activity": "活跃",
       "pushedAt": "2026-08-03T00:38:10Z",
       "sourceTopics": [
@@ -1827,7 +1848,93 @@
       },
       "detailPath": "data/details/useosint__skills.json",
       "catalogStatus": "active",
-      "catalogDelta": "stable"
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2311,
+      "id": 1160933829,
+      "name": "video_skills",
+      "fullName": "xuliang2024/video_skills",
+      "owner": "xuliang2024",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/3852922?v=4",
+      "url": "https://github.com/xuliang2024/video_skills",
+      "description": "Cursor Skills 合集：一句话生成短视频。包含 Tumblr 风格视频、知识讲解视频、Lottie 动画视频等多种 AI 视频制作技能。",
+      "summary": "video_skills：Cursor Skills 合集：一句话生成短视频。包含 Tumblr 风格视频、知识讲解视频、Lottie 动画视频等多种 AI 视频制作技能。适合在 Cursor 相关工作流里先做选型判断。",
+      "category": "内容创作",
+      "categoryConfidence": "高",
+      "scenarios": [
+        "内容生产",
+        "视觉创作",
+        "多媒体工作流"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/xuliang2024/video_skills.git",
+      "language": "Python",
+      "license": "",
+      "stars": 81,
+      "score": 66,
+      "activity": "活跃",
+      "pushedAt": "2026-02-23T03:03:40Z",
+      "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Cursor"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/xuliang2024/video_skills",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/xuliang2024__video__skills.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
+    },
+    {
+      "rank": 2350,
+      "id": 1340492162,
+      "name": "jiaojie-skill",
+      "fullName": "Jordanwei1/jiaojie-skill",
+      "owner": "Jordanwei1",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/87682056?v=4",
+      "url": "https://github.com/Jordanwei1/jiaojie-skill",
+      "description": "交接 Skill（Jiaojie）：跨窗口、跨模型、跨设备、跨语言的 AI 上下文交接工具。换窗口，不失忆；换模型，不重来。Open-source AI context handoff.",
+      "summary": "jiaojie-skill：交接 Skill（Jiaojie）：跨窗口、跨模型、跨设备、跨语言的 AI 上下文交接工具。换窗口，不失忆；换模型，不重来。Open-source AI context handoff。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+      "category": "编程开发",
+      "categoryConfidence": "待复核",
+      "scenarios": [
+        "软件开发",
+        "代码质量",
+        "工程自动化"
+      ],
+      "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
+      "installCommand": "git clone https://github.com/Jordanwei1/jiaojie-skill.git",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 56,
+      "score": 62.7,
+      "activity": "活跃",
+      "pushedAt": "2026-08-20T13:47:18Z",
+      "sourceTopics": [
+        "cursor-skills"
+      ],
+      "platforms": [
+        "Claude",
+        "Codex",
+        "Cursor",
+        "Gemini CLI",
+        "OpenClaw"
+      ],
+      "skillCount": 1,
+      "isCollection": false,
+      "media": {
+        "socialPreview": "https://opengraph.githubassets.com/skillhot/Jordanwei1/jiaojie-skill",
+        "videoUrl": ""
+      },
+      "detailPath": "data/details/jordanwei1__jiaojie__skill.json",
+      "catalogStatus": "active",
+      "catalogDelta": "new"
     }
   ]
 }

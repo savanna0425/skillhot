@@ -1,5 +1,5 @@
 {
-  "rank": 111,
+  "rank": 48,
   "id": 805155266,
   "name": "cherry-studio",
   "fullName": "CherryHQ/cherry-studio",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/187777663?v=4",
   "url": "https://github.com/CherryHQ/cherry-studio",
   "homepage": "https://cherryai.com",
-  "description": "Your AI workspace for models, agents, and productivity.",
+  "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
   "summary": "cherry-studio：集成智能对话、自治 Agent 与 300+ 助手的生产力工作台。适合在 Claude、Gemini CLI 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/CherryHQ/cherry-studio.git",
   "language": "TypeScript",
   "license": "AGPL-3.0",
-  "stars": 54757,
-  "forks": 5441,
-  "openIssues": 4180,
-  "score": 147.7,
+  "stars": 54799,
+  "forks": 5448,
+  "openIssues": 4219,
+  "score": 155.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-24T06:15:34Z",
-  "updatedAt": "2026-12-24T06:16:00Z",
+  "pushedAt": "2026-12-25T06:13:59Z",
+  "updatedAt": "2026-12-25T05:13:06Z",
   "createdAt": "2024-05-24T01:56:26Z",
   "sourceTopics": [
     "agent-skills"
@@ -40,17 +40,17 @@
   "repoTopics": [
     "agent-skills",
     "agent-workspace",
-    "agentic-workspace",
-    "ai-agents",
-    "ai-models",
-    "ai-productivity",
+    "ai-assistant",
+    "ai-automation",
+    "ai-chat",
     "ai-workspace",
+    "browser-use",
     "computer-use",
-    "llm",
+    "llm-client",
+    "local-ai",
     "mcp",
     "mcp-client",
-    "ollama",
-    "rag"
+    "workflow-automation"
   ],
   "platforms": [
     "Claude",
@@ -86,8 +86,8 @@
       "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-24T06:19:31.760Z",
-    "sourceHash": "f9760999c082c327",
+    "generatedAt": "2026-12-25T06:20:06.507Z",
+    "sourceHash": "3fae753368cf709b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
