@@ -1,5 +1,5 @@
 {
-  "rank": 785,
+  "rank": 783,
   "id": 1134819911,
   "name": "claude-octopus",
   "fullName": "nyldn/claude-octopus",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npm install -g @nyldn/octopus && octopus install --host auto --apply && octopus setup\nclaude plugin marketplace add https://github.com/nyldn/plugins.git && claude plugin install octo@nyldn-plugins",
+  "installCommand": "claude plugin marketplace add https://github.com/nyldn/plugins.git && claude plugin install octo@nyldn-plugins\nnpm install -g \"github:nyldn/claude-octopus#semver:*\" && octopus install --host auto --apply && octopus setup",
   "language": "Shell",
   "license": "MIT",
-  "stars": 4613,
-  "forks": 427,
+  "stars": 4616,
+  "forks": 428,
   "openIssues": 12,
   "score": 118,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-25T05:41:25Z",
-  "updatedAt": "2026-12-24T18:52:52Z",
+  "pushedAt": "2026-12-26T05:48:24Z",
+  "updatedAt": "2026-12-25T17:30:30Z",
   "createdAt": "2026-01-15T08:49:38Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -86,8 +86,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-25T06:20:06.507Z",
-    "sourceHash": "a23e7c1d06fa6df1",
+    "generatedAt": "2026-12-26T06:07:58.449Z",
+    "sourceHash": "c330a3e7dd82515e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

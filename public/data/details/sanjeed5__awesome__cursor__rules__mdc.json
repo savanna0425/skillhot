@@ -1,66 +1,72 @@
 {
-  "rank": 1099,
-  "id": 1489759997,
-  "name": "pdd-kit",
-  "fullName": "githubnext/pdd-kit",
-  "owner": "githubnext",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/89615882?v=4",
-  "url": "https://github.com/githubnext/pdd-kit",
-  "homepage": "",
-  "description": "PDD Kit makes formal verification practical for software engineers by giving coding agents the skills and tools to specify, prove, and ship verified software.",
-  "summary": "pdd-kit：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 975,
+  "id": 934159469,
+  "name": "awesome-cursor-rules-mdc",
+  "fullName": "sanjeed5/awesome-cursor-rules-mdc",
+  "owner": "sanjeed5",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/40694326?v=4",
+  "url": "https://github.com/sanjeed5/awesome-cursor-rules-mdc",
+  "homepage": "https://sanjeedm.com/awesome-cursor-rules-mdc",
+  "description": "Curated list of awesome Cursor Rules .mdc files",
+  "summary": "awesome-cursor-rules-mdc 是一个面向 Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "高",
-  "categoryReason": "software development|coding|codebase|developer|enginee",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/githubnext/pdd-kit.git",
-  "language": "TypeScript",
+  "installCommand": "git clone https://github.com/sanjeed5/awesome-cursor-rules-mdc.git",
+  "language": "Python",
   "license": "MIT",
-  "stars": 991,
-  "forks": 53,
-  "openIssues": 23,
-  "score": 110,
+  "stars": 3587,
+  "forks": 457,
+  "openIssues": 3,
+  "score": 115.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-23T21:56:51Z",
-  "updatedAt": "2026-12-25T05:37:05Z",
-  "createdAt": "2026-12-09T10:53:56Z",
+  "pushedAt": "2026-12-25T21:04:53Z",
+  "updatedAt": "2026-12-26T05:40:41Z",
+  "createdAt": "2025-02-17T11:23:04Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "ai-coding",
+    "awesome-list",
+    "cursor",
+    "cursor-rules",
+    "mdc"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Cursor"
   ],
   "skillCount": 1,
-  "isCollection": false,
+  "isCollection": true,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/githubnext/pdd-kit",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/sanjeed5/awesome-cursor-rules-mdc",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/githubnext/pdd-kit#readme",
-  "detailPath": "data/details/githubnext__pdd__kit.json",
+  "readmeUrl": "https://github.com/sanjeed5/awesome-cursor-rules-mdc#readme",
+  "detailPath": "data/details/sanjeed5__awesome__cursor__rules__mdc.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "pdd-kit 聚焦软件开发、代码质量与工程交付。",
+    "summary": "awesome-cursor-rules-mdc 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
       "工程自动化"
     ],
     "expectedEffects": [
-      "把重复工作沉淀成可复用能力",
+      "减少逐个搜索同类项目的时间",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要开发、调试、评审、测试、架构与工程交付能力的用户",
+      "想集中发现和比较 Skills 的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
@@ -68,14 +74,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-25T06:20:06.507Z",
-    "sourceHash": "1185b1dab8bb8fc6",
+    "generatedAt": "2026-12-26T06:07:58.449Z",
+    "sourceHash": "94e852ba70890e5d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "pdd-kit：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "pdd-kit 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "awesome-cursor-rules-mdc 是一个面向 Cursor 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "awesome-cursor-rules-mdc 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -92,7 +98,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",

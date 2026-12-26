@@ -1,5 +1,5 @@
 {
-  "rank": 712,
+  "rank": 694,
   "id": 1497571407,
   "name": "DeskDive",
   "fullName": "lymvista/DeskDive",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/198450792?v=4",
   "url": "https://github.com/lymvista/DeskDive",
   "homepage": "https://deskdive.dev/",
-  "description": "Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+  "description": "Native Rust alternative to OpenAI Skydive (<= 21 MiB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, any model + MCP.",
   "summary": "DeskDive：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/lymvista/DeskDive.git",
   "language": "Rust",
   "license": "Apache-2.0",
-  "stars": 6182,
-  "forks": 704,
-  "openIssues": 59,
-  "score": 121,
+  "stars": 6392,
+  "forks": 731,
+  "openIssues": 51,
+  "score": 121.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-25T04:35:49Z",
-  "updatedAt": "2026-12-25T06:10:13Z",
+  "pushedAt": "2026-12-25T19:14:22Z",
+  "updatedAt": "2026-12-26T05:49:13Z",
   "createdAt": "2026-12-15T09:45:49Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -73,7 +73,7 @@
   "readmeUrl": "https://github.com/lymvista/DeskDive#readme",
   "detailPath": "data/details/lymvista__deskdive.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "DeskDive 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
@@ -94,8 +94,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-25T06:20:06.507Z",
-    "sourceHash": "e362a6d791854fee",
+    "generatedAt": "2026-12-26T06:07:58.449Z",
+    "sourceHash": "03d22999ac78c58d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

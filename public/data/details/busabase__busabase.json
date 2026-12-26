@@ -1,5 +1,5 @@
 {
-  "rank": 1137,
+  "rank": 1139,
   "id": 1277613476,
   "name": "busabase",
   "fullName": "busabase/busabase",
@@ -7,11 +7,11 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/296038685?v=4",
   "url": "https://github.com/busabase/busabase",
   "homepage": "https://busabase.com",
-  "description": "Open-source database & workspace for AI agents — structured data, durable knowledge, reusable skills, runnable apps, and human review on the writes that matter. Local-first and self-hostable.",
-  "summary": "busabase：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "description": "Open-source database & workspace for AI agents: a database, knowledge base, apps library and skills hub your team and its agents share. Track customers and tasks, keep decisions and research, share how-to skills, have agents build internal tools, with human review on the writes that matter. Local-first and self-hostable.",
+  "summary": "busabase 是一个面向 Claude、Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "office|productivity|workspace|obsidian|notion|calendar",
   "scenarios": [
     "文档与表格",
@@ -27,8 +27,8 @@
   "openIssues": 1,
   "score": 109.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-24T15:19:28Z",
-  "updatedAt": "2026-12-21T05:08:21Z",
+  "pushedAt": "2026-12-26T03:01:45Z",
+  "updatedAt": "2026-12-25T06:44:41Z",
   "createdAt": "2026-06-23T03:35:31Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -61,7 +61,7 @@
     "Codex"
   ],
   "skillCount": 1,
-  "isCollection": false,
+  "isCollection": true,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/busabase/busabase",
     "videoUrl": ""
@@ -78,11 +78,11 @@
       "个人生产力"
     ],
     "expectedEffects": [
-      "把重复工作沉淀成可复用能力",
+      "减少逐个搜索同类项目的时间",
       "帮助用户更快判断项目是否值得进一步阅读 README"
     ],
     "targetUsers": [
-      "需要文档、表格、邮件、日历、笔记与个人生产力能力的用户",
+      "想集中发现和比较 Skills 的用户",
       "开发者和 AI 工具使用者"
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
@@ -90,14 +90,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-25T06:20:06.507Z",
-    "sourceHash": "60eb22ecd0946657",
+    "generatedAt": "2026-12-26T06:07:58.449Z",
+    "sourceHash": "017867397f0666a6",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "busabase：文档、表格、邮件、日历、笔记与个人生产力。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "busabase 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "busabase 是一个面向 Claude、Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
+    "whatItIs": "busabase 可以先理解为一个选型入口：它把分散的 Skills、插件、示例或社区资源放到一起。你可以先判断它是否适合你的当前任务，再决定打开哪些具体仓库继续阅读 README。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",

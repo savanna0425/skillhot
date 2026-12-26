@@ -1,5 +1,5 @@
 {
-  "rank": 1069,
+  "rank": 1067,
   "id": 1450091974,
   "name": "article2media",
   "fullName": "threerocks/article2media",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/16551316?v=4",
   "url": "https://github.com/threerocks/article2media",
   "homepage": "",
-  "description": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
-  "summary": "article2media：把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "description": "把一篇文章或一条视频，做成手机长图、X 长图、知识卡片和图文海报的 Claude Code / Codex Skill",
+  "summary": "article2media：把一篇文章或一条视频，做成手机长图、X 长图、知识卡片和图文海报的 Claude Code / Codex Skill。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/threerocks/article2media.git",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 741,
-  "forks": 115,
+  "stars": 744,
+  "forks": 114,
   "openIssues": 3,
-  "score": 111,
+  "score": 111.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-23T11:51:36Z",
-  "updatedAt": "2026-12-25T02:09:59Z",
+  "pushedAt": "2026-12-25T18:34:47Z",
+  "updatedAt": "2026-12-25T23:05:12Z",
   "createdAt": "2026-11-08T08:07:28Z",
   "sourceTopics": [
     "claude-code-skill"
@@ -48,11 +48,11 @@
     "content-repurposing",
     "douyin",
     "infographic",
+    "knowledge-cards",
+    "long-image",
+    "poster",
     "rednote",
-    "short-video",
-    "text-to-video",
     "transcript",
-    "tts",
     "video-to-text",
     "wechat",
     "whisper",
@@ -73,7 +73,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。",
+    "summary": "把一篇文章或一条视频，做成手机长图、X 长图、知识卡片和图文海报的 Claude Code / Codex Skill",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -92,13 +92,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-25T06:20:06.507Z",
-    "sourceHash": "1df3155f66203e88",
+    "generatedAt": "2026-12-26T06:07:58.449Z",
+    "sourceHash": "18e4aab104a89cda",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "article2media：把一篇文章或一条视频（抖音、B 站、YouTube，先转逐字稿）一键做成小红书图文、杂志长图、公众号排版和 AI 配音口播短视频的开源 Claude Code / Codex Skill。21 套主题，自动验收，零 npm 依赖。适合在 Claude、Codex 相关工作流里先做选型判断。",
+    "plainIntro": "article2media：把一篇文章或一条视频，做成手机长图、X 长图、知识卡片和图文海报的 Claude Code / Codex Skill。适合在 Claude、Codex 相关工作流里先做选型判断。",
     "whatItIs": "article2media 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
