@@ -19,16 +19,16 @@
     "端到端发布"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && ./setup",
+  "installCommand": "git clone --branch stable --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/.claude/skills/gstack && cd ~/.claude/skills/gstack && GSTACK_UPDATE_CHANNEL=stable ./setup\ngit clone --branch stable --single-branch --depth 1 https://github.com/garrytan/gstack.git ~/gstack && cd ~/gstack && GSTACK_UPDATE_CHANNEL=stable ./setup --host codex\ngit clo",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 145832,
-  "forks": 21529,
-  "openIssues": 82,
+  "stars": 145961,
+  "forks": 21545,
+  "openIssues": 73,
   "score": 157.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-26T06:02:09Z",
-  "updatedAt": "2026-12-26T06:04:51Z",
+  "pushedAt": "2026-12-27T04:33:56Z",
+  "updatedAt": "2026-12-27T05:34:49Z",
   "createdAt": "2026-03-11T21:22:45Z",
   "sourceTopics": [
     "agent-skills"
@@ -80,8 +80,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-26T06:07:58.449Z",
-    "sourceHash": "6fadf96fa27b2dec",
+    "generatedAt": "2026-12-27T05:57:13.185Z",
+    "sourceHash": "7cbfd50395e5cd68",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

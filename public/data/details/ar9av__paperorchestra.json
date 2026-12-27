@@ -1,70 +1,77 @@
 {
-  "rank": 1993,
-  "id": 1248585001,
-  "name": "super-board",
-  "fullName": "EricTechPro/super-board",
-  "owner": "EricTechPro",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/146783360?v=4",
-  "url": "https://github.com/EricTechPro/super-board",
-  "homepage": "https://erictechpro.github.io/super-board/",
-  "description": "Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install.",
-  "summary": "super-board：聚焦软件开发、代码质量与工程交付。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 1544,
+  "id": 1206101159,
+  "name": "PaperOrchestra",
+  "fullName": "Ar9av/PaperOrchestra",
+  "owner": "Ar9av",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/29639685?v=4",
+  "url": "https://github.com/Ar9av/PaperOrchestra",
+  "homepage": "https://arxiv.org/pdf/2604.05018",
+  "description": "An automated AI research-paper writer based off Google's PaperOrchestra paper's implementation through a skills -  benchmark + autoraters using any coding agent (Claude Code, Cursor, Antigravity, Cline, Aider). No API keys, no LLM SDKs.",
+  "summary": "PaperOrchestra：面向资料检索、科研分析与知识整理，帮助 Agent 完成研究型任务。适合在 Claude、Cursor、Antigravity 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "高",
+  "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/EricTechPro/super-board.git",
-  "language": "HTML",
-  "license": "MIT",
-  "stars": 994,
-  "forks": 245,
-  "openIssues": 44,
-  "score": 87,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-29T20:57:37Z",
-  "updatedAt": "2026-12-26T05:10:57Z",
-  "createdAt": "2026-05-24T20:45:07Z",
+  "installCommand": "git clone https://github.com/Ar9av/PaperOrchestra.git",
+  "language": "Python",
+  "license": "NOASSERTION",
+  "stars": 856,
+  "forks": 134,
+  "openIssues": 6,
+  "score": 101.5,
+  "activity": "本月活跃",
+  "pushedAt": "2026-12-15T13:26:29Z",
+  "updatedAt": "2026-12-26T22:25:53Z",
+  "createdAt": "2026-04-09T15:20:37Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "agentic-coding",
-    "ai",
-    "ai-agents",
-    "automation",
-    "claude",
+    "agentic-ai",
+    "ai-research",
+    "anthropic",
+    "antigravity",
+    "arxiv",
+    "automated-paper-writing",
     "claude-code",
     "claude-skills",
-    "coding-assistant",
-    "developer-tools",
-    "git-worktree",
-    "github-projects",
-    "kanban",
-    "playwright",
-    "workflow-engine"
+    "coding-agents",
+    "cursor",
+    "latex",
+    "literature-review",
+    "llm-agents",
+    "multi-agent",
+    "paper-orchestra",
+    "paperorchestra",
+    "research-paper",
+    "semantic-scholar",
+    "skill-pack"
   ],
   "platforms": [
-    "Claude"
+    "Claude",
+    "Cursor",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/EricTechPro/super-board",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/Ar9av/PaperOrchestra",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/EricTechPro/super-board#readme",
-  "detailPath": "data/details/erictechpro__super__board.json",
+  "readmeUrl": "https://github.com/Ar9av/PaperOrchestra#readme",
+  "detailPath": "data/details/ar9av__paperorchestra.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "super-board 聚焦软件开发、代码质量与工程交付。",
+    "summary": "PaperOrchestra 面向资料检索、科研分析与知识整理，帮助 Agent 完成研究型任务",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -80,17 +87,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-26T06:07:58.449Z",
-    "sourceHash": "1af9dcee98d92d74",
+    "generatedAt": "2026-12-27T05:57:13.185Z",
+    "sourceHash": "73e23f07bf625855",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "super-board：聚焦软件开发、代码质量与工程交付。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "super-board 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "PaperOrchestra：面向资料检索、科研分析与知识整理，帮助 Agent 完成研究型任务。适合在 Claude、Cursor、Antigravity 相关工作流里先做选型判断。",
+    "whatItIs": "PaperOrchestra 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -107,7 +114,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Claude、Cursor、Antigravity 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -130,7 +137,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 NOASSERTION，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

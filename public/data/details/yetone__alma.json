@@ -1,53 +1,40 @@
 {
-  "rank": 2298,
-  "id": 1313130747,
-  "name": "agent-skills",
-  "fullName": "ValentinNikolaev/agent-skills",
-  "owner": "ValentinNikolaev",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/435393?v=4",
-  "url": "https://github.com/ValentinNikolaev/agent-skills",
-  "homepage": "",
-  "description": "Cross-platform agent skills and plugin distributions for OpenAI Codex and Claude Code.",
-  "summary": "agent-skills：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
+  "rank": 704,
+  "id": 1510069953,
+  "name": "alma",
+  "fullName": "yetone/alma",
+  "owner": "yetone",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/1206493?v=4",
+  "url": "https://github.com/yetone/alma",
+  "homepage": "https://alma.now",
+  "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+  "summary": "alma：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "Agent工具与平台",
   "categoryDescription": "Agent 客户端、模型切换、网关、运行环境与编排平台",
-  "categoryConfidence": "中",
-  "categoryReason": "claude[-\\s]?code.*codex|codex.*claude[-\\s]?code|codex[",
+  "categoryConfidence": "高",
+  "categoryReason": "agent platform|agent framework|agent harness|agent wor",
   "scenarios": [
     "模型与客户端管理",
     "Agent 编排",
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/ValentinNikolaev/agent-skills.git",
-  "language": "Python",
+  "installCommand": "pnpm install\npnpm build:server              # bin/server.mjs, the alma-server bundle\ncd desktop-native && go run .  # the desktop app; it starts alma-server on 23001+",
+  "language": "Go",
   "license": "MIT",
-  "stars": 2,
-  "forks": 0,
-  "openIssues": 0,
-  "score": 67.9,
+  "stars": 6291,
+  "forks": 1000,
+  "openIssues": 335,
+  "score": 121.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-25T23:07:18Z",
-  "updatedAt": "2026-12-24T03:54:31Z",
-  "createdAt": "2026-07-26T20:15:05Z",
-  "sourceTopics": [
-    "ai-agent-skills"
-  ],
+  "pushedAt": "2026-12-27T05:49:40Z",
+  "updatedAt": "2026-12-27T05:55:13Z",
+  "createdAt": "2026-12-24T12:09:19Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "agent-skills",
-    "ai-agent-skills",
-    "ai-agents",
-    "claude-code",
-    "claude-skills",
-    "codex-skills",
-    "developer-tools",
-    "openai-codex",
-    "plugins",
-    "workflow-automation"
-  ],
+  "repoTopics": [],
   "platforms": [
     "Claude",
     "Codex"
@@ -55,15 +42,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/ValentinNikolaev/agent-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/yetone/alma",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/ValentinNikolaev/agent-skills#readme",
-  "detailPath": "data/details/valentinnikolaev__agent__skills.json",
+  "readmeUrl": "https://github.com/yetone/alma#readme",
+  "detailPath": "data/details/yetone__alma.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "agent-skills 是用于运行、管理或编排 AI Agent 的开源工具。",
+    "summary": "alma 是用于运行、管理或编排 AI Agent 的开源工具。",
     "useCases": [
       "模型与客户端管理",
       "Agent 编排",
@@ -82,14 +69,14 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-26T06:07:58.449Z",
-    "sourceHash": "7f8b1264031ac559",
+    "generatedAt": "2026-12-27T05:57:13.185Z",
+    "sourceHash": "70497c1a9c9785ee",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agent-skills：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
-    "whatItIs": "agent-skills 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "alma：是用于运行、管理或编排 AI Agent 的开源工具。适合在 Claude、Codex 相关工作流里先做选型判断。",
+    "whatItIs": "alma 可以先理解为一个「Agent 工具或运行平台」。它围绕「模型与客户端管理」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "多个 Agent、模型、工具和配置之间切换成本高。",
       "想让 Agent 执行真实任务，但缺少统一运行环境或编排方式。",

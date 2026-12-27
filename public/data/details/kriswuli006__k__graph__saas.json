@@ -1,5 +1,5 @@
 {
-  "rank": 1522,
+  "rank": 1531,
   "id": 1490630298,
   "name": "k-graph-saas",
   "fullName": "KrisWuli006/k-graph-saas",
@@ -7,11 +7,11 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/145995558?v=4",
   "url": "https://github.com/KrisWuli006/k-graph-saas",
   "homepage": "",
-  "description": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
-  "summary": "k-graph-saas：上传文档自动构建知识图谱。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&A with source citations. Includes an MCP server.",
+  "summary": "k-graph-saas：GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge grap。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
-  "categoryConfidence": "中",
+  "categoryConfidence": "高",
   "categoryReason": "long.?term memory|persistent memory|agent memory|conte",
   "scenarios": [
     "长期任务",
@@ -22,19 +22,37 @@
   "installCommand": "git clone https://github.com/KrisWuli006/k-graph-saas.git",
   "language": "Python",
   "license": "MIT",
-  "stars": 947,
-  "forks": 38,
+  "stars": 946,
+  "forks": 39,
   "openIssues": 2,
   "score": 101.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-20T03:57:12Z",
-  "updatedAt": "2026-12-26T04:57:43Z",
+  "pushedAt": "2026-12-26T13:38:47Z",
+  "updatedAt": "2026-12-26T13:36:05Z",
   "createdAt": "2026-12-10T00:58:14Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "document-qa",
+    "entity-extraction",
+    "graph-visualization",
+    "graphrag",
+    "hybrid-search",
+    "knowledge-base",
+    "knowledge-graph",
+    "llm",
+    "mcp-server",
+    "milvus",
+    "multi-tenant",
+    "neo4j",
+    "rag",
+    "retrieval-augmented-generation",
+    "saas",
+    "self-hosted",
+    "vector-search"
+  ],
   "platforms": [
     "Agent Skills"
   ],
@@ -49,7 +67,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "上传文档自动构建知识图谱。",
+    "summary": "GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge grap",
     "useCases": [
       "长期任务",
       "跨会话续接",
@@ -68,13 +86,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-26T06:07:58.449Z",
-    "sourceHash": "8b821ee5d87787a4",
+    "generatedAt": "2026-12-27T05:57:13.185Z",
+    "sourceHash": "ec78e29b3b828ee1",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "k-graph-saas：上传文档自动构建知识图谱。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "k-graph-saas：GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge grap。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "k-graph-saas 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",
