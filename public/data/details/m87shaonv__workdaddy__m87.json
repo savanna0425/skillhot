@@ -1,5 +1,5 @@
 {
-  "rank": 1754,
+  "rank": 1753,
   "id": 1482984277,
   "name": "workdaddy-M87",
   "fullName": "M87shaonv/workdaddy-M87",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/146730837?v=4",
   "url": "https://github.com/M87shaonv/workdaddy-M87",
   "homepage": "",
-  "description": "WorkBuddy系列与CodeBuddy系列产品桌面端增强助手workdaddy与codedaddy修复更新分支，含WorkBuddyCLI插件：多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；会话指标与用量计算配额等等更多持续更新实用功能，账号与配置全部留在本机。 本机回环 CDP 注入",
-  "summary": "workdaddy-M87：WorkBuddy系列与CodeBuddy系列产品桌面端增强助手workdaddy与codedaddy修复更新分支，含WorkBuddyCLI插件：多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkDaddy 与 CodeDaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkBuddy Code 四个产品：多账号独立备份与点切即用、扫码登录、会话同步与共享会话池、会话连接图、静默签到与定时自动化、主题外观、积分汇总、存储管理与双源更新，另含官方 CLI 插件。面板由本机守护进程经回环地址提供，不向官方客户端注入脚本，不修改官方安装包；账号、会话与配置全部留在本机，支持 Windows、macOS 与 Linux",
+  "summary": "workdaddy-M87：WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkDaddy 与 CodeDaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/M87shaonv/workdaddy-M87.git",
   "language": "JavaScript",
   "license": "AGPL-3.0",
-  "stars": 373,
-  "forks": 84,
-  "openIssues": 4,
-  "score": 96,
+  "stars": 379,
+  "forks": 85,
+  "openIssues": 9,
+  "score": 96.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-26T02:39:29Z",
-  "updatedAt": "2026-12-27T02:30:43Z",
+  "pushedAt": "2026-12-27T13:31:30Z",
+  "updatedAt": "2026-12-28T05:52:51Z",
   "createdAt": "2026-12-04T03:43:56Z",
   "sourceTopics": [
     "workbuddy-skills"
@@ -71,7 +71,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "WorkBuddy系列与CodeBuddy系列产品桌面端增强助手workdaddy与codedaddy修复更新分支，含WorkBuddyCLI插件：多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动",
+    "summary": "WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkDaddy 与 CodeDaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -90,13 +90,13 @@
       "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-27T05:57:13.185Z",
-    "sourceHash": "f4e036990e9cdf6f",
+    "generatedAt": "2026-12-28T06:52:28.279Z",
+    "sourceHash": "cbd8f5868293c597",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "workdaddy-M87：WorkBuddy系列与CodeBuddy系列产品桌面端增强助手workdaddy与codedaddy修复更新分支，含WorkBuddyCLI插件：多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "workdaddy-M87：WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkDaddy 与 CodeDaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "workdaddy-M87 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",

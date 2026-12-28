@@ -1,5 +1,5 @@
 {
-  "rank": 1491,
+  "rank": 1456,
   "id": 1447030107,
   "name": "cad-operations-skill",
   "fullName": "XiaoGuai23/cad-operations-skill",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/352748622?v=4",
   "url": "https://github.com/XiaoGuai23/cad-operations-skill",
   "homepage": "https://github.com/XiaoGuai23/cad-operations-skill#readme",
-  "description": "Zero-Hallucination Mechanical 2D/3D CAD, Coupled Fixture Change DAG, Civil Bridge 22-Sheet Suite, Environmental WWTP, Electrical SLD, HVAC & Surgical Vector Diff (42 MCP Tools + Studio) | 面向AI智能体的机械建模与工程变更联动、桥梁全套施工图与论文、水厂/主接线/暖通与红绿矢量精改平台 | ⬇️ Windows 一键整合包 / Download",
-  "summary": "cad-operations-skill：面向AI智能体的机械建模与工程变更联动、桥梁全套施工图与论文、水厂/主接线/暖通与红绿矢量精改平台 | ⬇️ Windows 一键整合包 / Download。适合在 Claude 相关工作流里先做选型判断。",
+  "description": "Windows 一键整合包 / Download ↓ | 支持识别 AutoCAD 2021–2026、中望 ZWCAD、浩辰 GstarCAD、CAXA 电子图板，按需核验厂商签名，支持离线 DXF/DWG 转换。机械制图、齿轮剖视检查、SOLIDWORKS 工作树与夹具联动、桥梁施工图、水厂、电气、暖通和局部改图 | 2D/3D CAD, fixture changes, civil bridges, WWTP, electrical SLD, HVAC & vector revision · 42 MCP tools + Studio",
+  "summary": "cad-operations-skill：Windows 一键整合包 / Download ↓ | 支持识别 AutoCAD 2021–2026、中望 ZWCAD、浩辰 GstarCAD、CAXA 电子图板，按需核验厂商签名，支持离线 DXF/DWG 转换。机械制图、齿轮剖视检查。适合在 Claude 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "待复核",
@@ -22,13 +22,13 @@
   "installCommand": "git clone https://github.com/XiaoGuai23/cad-operations-skill.git",
   "language": "Python",
   "license": "MIT",
-  "stars": 299,
-  "forks": 35,
-  "openIssues": 1,
-  "score": 101.8,
+  "stars": 310,
+  "forks": 36,
+  "openIssues": 2,
+  "score": 102.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-27T05:40:16Z",
-  "updatedAt": "2026-12-27T03:23:25Z",
+  "pushedAt": "2026-12-28T05:52:53Z",
+  "updatedAt": "2026-12-28T05:04:12Z",
   "createdAt": "2026-11-05T13:23:25Z",
   "sourceTopics": [
     "claude-code-skill"
@@ -66,7 +66,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "面向AI智能体的机械建模与工程变更联动、桥梁全套施工图与论文、水厂/主接线/暖通与红绿矢量精改平台 | ⬇️ Windows 一键整合包 / Download",
+    "summary": "Windows 一键整合包 / Download ↓ | 支持识别 AutoCAD 2021–2026、中望 ZWCAD、浩辰 GstarCAD、CAXA 电子图板，按需核验厂商签名，支持离线 DXF/DWG 转换。机械制图、齿轮剖视检查、",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -85,13 +85,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-27T05:57:13.185Z",
-    "sourceHash": "57925e6cd1d9e8d9",
+    "generatedAt": "2026-12-28T06:52:28.279Z",
+    "sourceHash": "d8a62e1774fb7db8",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "cad-operations-skill：面向AI智能体的机械建模与工程变更联动、桥梁全套施工图与论文、水厂/主接线/暖通与红绿矢量精改平台 | ⬇️ Windows 一键整合包 / Download。适合在 Claude 相关工作流里先做选型判断。",
+    "plainIntro": "cad-operations-skill：Windows 一键整合包 / Download ↓ | 支持识别 AutoCAD 2021–2026、中望 ZWCAD、浩辰 GstarCAD、CAXA 电子图板，按需核验厂商签名，支持离线 DXF/DWG 转换。机械制图、齿轮剖视检查。适合在 Claude 相关工作流里先做选型判断。",
     "whatItIs": "cad-operations-skill 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",

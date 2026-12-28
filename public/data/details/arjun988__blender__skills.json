@@ -1,5 +1,5 @@
 {
-  "rank": 185,
+  "rank": 184,
   "id": 1289817225,
   "name": "blender-skills",
   "fullName": "arjun988/blender-skills",
@@ -19,16 +19,16 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "git clone https://github.com/arjun988/blender-skills.git\ncp -r blender-skills/.claude/skills /path/to/your/project/.claude/skills/",
+  "installCommand": "npx --yes github:arjun988/blender-skills -- --agent cursor\nnpx --yes github:arjun988/blender-skills -- --agent cursor --pack lite",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 9814,
-  "forks": 810,
-  "openIssues": 4,
-  "score": 141.8,
+  "stars": 9976,
+  "forks": 815,
+  "openIssues": 5,
+  "score": 142,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-26T21:02:00Z",
-  "updatedAt": "2026-12-27T05:48:33Z",
+  "pushedAt": "2026-12-27T15:13:13Z",
+  "updatedAt": "2026-12-28T06:36:11Z",
   "createdAt": "2026-07-05T08:36:06Z",
   "sourceTopics": [
     "agent-skills",
@@ -88,8 +88,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-27T05:57:13.185Z",
-    "sourceHash": "69d44c78d9fc1c93",
+    "generatedAt": "2026-12-28T06:52:28.279Z",
+    "sourceHash": "32e732cc6487ac25",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

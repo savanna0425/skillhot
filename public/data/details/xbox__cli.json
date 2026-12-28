@@ -1,14 +1,14 @@
 {
-  "rank": 1135,
-  "id": 1217128906,
-  "name": "agentmesh",
-  "fullName": "google/agentmesh",
-  "owner": "google",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/1342004?v=4",
-  "url": "https://github.com/google/agentmesh",
-  "homepage": "https://google.github.io/agentmesh/",
-  "description": "Agent Mesh",
-  "summary": "agentmesh：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1860,
+  "id": 1428752627,
+  "name": "cli",
+  "fullName": "xbox/cli",
+  "owner": "xbox",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/351274672?v=4",
+  "url": "https://github.com/xbox/cli",
+  "homepage": "https://go.xbox/cli/docs",
+  "description": "Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
+  "summary": "cli：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,33 +19,29 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/google/agentmesh.git",
-  "language": "Go",
-  "license": "Apache-2.0",
-  "stars": 1999,
-  "forks": 279,
-  "openIssues": 40,
-  "score": 109.3,
-  "activity": "本周活跃",
-  "pushedAt": "2026-12-26T10:19:39Z",
-  "updatedAt": "2026-12-26T22:26:05Z",
-  "createdAt": "2026-04-21T15:15:58Z",
+  "installCommand": "git clone https://github.com/xbox/cli.git",
+  "language": "C#",
+  "license": "MIT",
+  "stars": 856,
+  "forks": 45,
+  "openIssues": 3,
+  "score": 93.5,
+  "activity": "本月活跃",
+  "pushedAt": "2026-12-09T07:04:47Z",
+  "updatedAt": "2026-12-28T03:16:19Z",
+  "createdAt": "2026-10-21T18:05:35Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "a2a",
-    "a2a-protocol",
-    "agent-mesh",
-    "agentic-ai",
-    "inference",
-    "mcp",
-    "mesh",
-    "mesh-network",
-    "network-security",
-    "networking-ai",
-    "p2p-network"
+    "cli",
+    "game-development",
+    "gamedev",
+    "partner-center",
+    "playfab",
+    "winget",
+    "xbox"
   ],
   "platforms": [
     "Agent Skills"
@@ -53,15 +49,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/google/agentmesh",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/xbox/cli",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/google/agentmesh#readme",
-  "detailPath": "data/details/google__agentmesh.json",
+  "readmeUrl": "https://github.com/xbox/cli#readme",
+  "detailPath": "data/details/xbox__cli.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "agentmesh：尚未归入主要类别的实用项目。",
+    "summary": "cli：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -77,17 +73,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-27T05:57:13.185Z",
-    "sourceHash": "23ec4ca73b8353df",
+    "generatedAt": "2026-12-28T06:52:28.279Z",
+    "sourceHash": "325ed779203cc54a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "agentmesh：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "agentmesh 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "cli：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "cli 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -127,7 +123,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,14 +1,14 @@
 {
-  "rank": 1472,
-  "id": 1485579153,
-  "name": "claude-watch-video",
-  "fullName": "clipy-recorder/claude-watch-video",
-  "owner": "clipy-recorder",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/350477596?v=4",
-  "url": "https://github.com/clipy-recorder/claude-watch-video",
-  "homepage": "https://clipy.online/ai-watch-videos",
-  "description": "Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account.",
-  "summary": "claude-watch-video：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "rank": 854,
+  "id": 856689379,
+  "name": "WritingAIPaper",
+  "fullName": "hzwer/WritingAIPaper",
+  "owner": "hzwer",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/10103856?v=4",
+  "url": "https://github.com/hzwer/WritingAIPaper",
+  "homepage": "",
+  "description": "Writing AI Conference Papers: A Handbook for Beginners",
+  "summary": "WritingAIPaper：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
   "categoryConfidence": "中",
@@ -19,60 +19,41 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/clipy-recorder/claude-watch-video.git",
-  "language": "PowerShell",
-  "license": "Apache-2.0",
-  "stars": 984,
-  "forks": 3,
+  "installCommand": "git clone https://github.com/hzwer/WritingAIPaper.git",
+  "language": "",
+  "license": "",
+  "stars": 4210,
+  "forks": 151,
   "openIssues": 0,
-  "score": 101.9,
+  "score": 117,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-25T05:28:31Z",
-  "updatedAt": "2026-12-27T04:17:38Z",
-  "createdAt": "2026-12-06T09:08:40Z",
+  "pushedAt": "2026-12-28T06:36:40Z",
+  "updatedAt": "2026-12-25T10:16:02Z",
+  "createdAt": "2024-09-13T02:45:06Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "ai-agents",
-    "anthropic",
-    "arec",
-    "claude",
-    "claude-code",
-    "claude-code-plugin",
-    "clipy",
-    "codex",
-    "cursor",
-    "llm",
-    "loom",
-    "plugin-marketplace",
-    "speech-to-text",
-    "transcription",
-    "video",
-    "video-analysis",
-    "video-to-markdown",
-    "video-to-text",
-    "youtube",
-    "youtube-transcript"
+    "ai",
+    "paper",
+    "writing"
   ],
   "platforms": [
-    "Claude",
-    "Codex",
-    "Cursor"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/clipy-recorder/claude-watch-video",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/hzwer/WritingAIPaper",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/clipy-recorder/claude-watch-video#readme",
-  "detailPath": "data/details/clipy__recorder__claude__watch__video.json",
+  "readmeUrl": "https://github.com/hzwer/WritingAIPaper#readme",
+  "detailPath": "data/details/hzwer__writingaipaper.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "claude-watch-video：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "WritingAIPaper：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -88,17 +69,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-27T05:57:13.185Z",
-    "sourceHash": "8888568542daf682",
+    "generatedAt": "2026-12-28T06:52:28.279Z",
+    "sourceHash": "4854bb407cb0c4e9",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "claude-watch-video：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
-    "whatItIs": "claude-watch-video 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "WritingAIPaper：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "WritingAIPaper 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -115,7 +96,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -138,7 +119,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
