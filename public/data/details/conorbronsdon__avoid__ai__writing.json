@@ -1,5 +1,5 @@
 {
-  "rank": 351,
+  "rank": 353,
   "id": 1174224707,
   "name": "avoid-ai-writing",
   "fullName": "conorbronsdon/avoid-ai-writing",
@@ -11,7 +11,7 @@
   "summary": "avoid-ai-writing：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "image generation|video|slides?|ppt|presentation|writin",
   "scenarios": [
     "内容生产",
@@ -22,36 +22,50 @@
   "installCommand": "git clone https://github.com/conorbronsdon/avoid-ai-writing ~/.claude/skills/avoid-ai-writing",
   "language": "JavaScript",
   "license": "MIT",
-  "stars": 7079,
-  "forks": 608,
-  "openIssues": 16,
+  "stars": 7099,
+  "forks": 613,
+  "openIssues": 17,
   "score": 134.4,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-28T05:01:19Z",
-  "updatedAt": "2026-12-28T06:47:16Z",
+  "pushedAt": "2026-12-29T00:56:12Z",
+  "updatedAt": "2026-12-29T07:12:08Z",
   "createdAt": "2026-03-06T07:47:40Z",
   "sourceTopics": [
-    "skill"
+    "claude-skills"
   ],
   "discoveredBy": [
     "GitHub Topics",
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
+    "agent-skills",
+    "ai-detection",
     "ai-writing",
+    "antigravity",
+    "chatgpt",
     "claude",
     "claude-code",
+    "claude-code-plugin",
+    "claude-skills",
+    "cline",
+    "codex",
+    "codex-plugin",
+    "cursor",
+    "github-copilot",
+    "hermes-agent",
     "llm",
+    "openclaw",
     "prompt-engineering",
-    "skill",
+    "windsurf",
     "writing"
   ],
   "platforms": [
     "Claude",
     "Codex",
     "Cursor",
-    "OpenClaw",
-    "Antigravity"
+    "Gemini CLI",
+    "GitHub Copilot",
+    "OpenClaw"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -83,8 +97,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "c2a9d57a84d68388",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "3636e2c2671f93e9",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

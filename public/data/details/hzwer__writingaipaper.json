@@ -1,5 +1,5 @@
 {
-  "rank": 854,
+  "rank": 513,
   "id": 856689379,
   "name": "WritingAIPaper",
   "fullName": "hzwer/WritingAIPaper",
@@ -7,7 +7,7 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/10103856?v=4",
   "url": "https://github.com/hzwer/WritingAIPaper",
   "homepage": "",
-  "description": "Writing AI Conference Papers: A Handbook for Beginners",
+  "description": "AutoResearch Skills",
   "summary": "WritingAIPaper：图片、视频、演示、写作、音频与社交内容生产。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
@@ -21,14 +21,14 @@
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
   "installCommand": "git clone https://github.com/hzwer/WritingAIPaper.git",
   "language": "",
-  "license": "",
-  "stars": 4210,
-  "forks": 151,
+  "license": "MIT",
+  "stars": 4256,
+  "forks": 153,
   "openIssues": 0,
-  "score": 117,
+  "score": 125.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-28T06:36:40Z",
-  "updatedAt": "2026-12-25T10:16:02Z",
+  "pushedAt": "2026-12-29T05:22:59Z",
+  "updatedAt": "2026-12-29T06:58:01Z",
   "createdAt": "2024-09-13T02:45:06Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -42,7 +42,7 @@
   "platforms": [
     "Agent Skills"
   ],
-  "skillCount": 1,
+  "skillCount": 17,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/hzwer/WritingAIPaper",
@@ -51,7 +51,7 @@
   "readmeUrl": "https://github.com/hzwer/WritingAIPaper#readme",
   "detailPath": "data/details/hzwer__writingaipaper.json",
   "catalogStatus": "active",
-  "catalogDelta": "new",
+  "catalogDelta": "stable",
   "projectInsight": {
     "summary": "WritingAIPaper：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
@@ -69,11 +69,11 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "4854bb407cb0c4e9",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "bd75b7228027821b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -106,7 +106,7 @@
       "通常通过模板、提示词、脚本、Skill 或生成工具串联创作流程。",
       "用户提供主题、素材或目标平台后，让 Agent 生成初稿或半成品。",
       "最终发布前仍需要人工审稿、校对和版权检查。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 17+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先看 README 里的输入格式和示例输出。",
@@ -119,7 +119,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

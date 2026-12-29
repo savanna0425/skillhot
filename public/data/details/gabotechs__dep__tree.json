@@ -1,14 +1,14 @@
 {
-  "rank": 660,
-  "id": 1300902838,
-  "name": "grok-build",
-  "fullName": "xai-org/grok-build",
-  "owner": "xai-org",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/130314967?v=4",
-  "url": "https://github.com/xai-org/grok-build",
-  "homepage": "",
-  "description": "SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.",
-  "summary": "grok-build：聚焦软件开发、代码质量与工程交付。适合在 Codex、OpenCode 相关工作流里先做选型判断。",
+  "rank": 1304,
+  "id": 576596218,
+  "name": "dep-tree",
+  "fullName": "gabotechs/dep-tree",
+  "owner": "gabotechs",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/45515538?v=4",
+  "url": "https://github.com/gabotechs/dep-tree",
+  "homepage": "https://dep-tree.s3.amazonaws.com/%5E0.28.0/facebook/react/packages/react-dom/index.js.html",
+  "description": "Formal architecture specs, deterministic CI & LLM-agent guardrails, and 3D dependency graphs for TypeScript/JS, Python, Rust, and Go.",
+  "summary": "dep-tree：聚焦软件开发、代码质量与工程交付。适合在 Claude 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
   "categoryConfidence": "高",
@@ -19,38 +19,50 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/xai-org/grok-build.git",
-  "language": "Rust",
-  "license": "Apache-2.0",
-  "stars": 28448,
-  "forks": 5332,
-  "openIssues": 0,
-  "score": 121.9,
-  "activity": "近期活跃",
-  "pushedAt": "2026-09-29T16:57:13Z",
-  "updatedAt": "2026-12-28T06:44:54Z",
-  "createdAt": "2026-07-14T20:04:23Z",
+  "installCommand": "git clone https://github.com/gabotechs/dep-tree.git",
+  "language": "Go",
+  "license": "MIT",
+  "stars": 1728,
+  "forks": 59,
+  "openIssues": 11,
+  "score": 107.8,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-28T16:53:05Z",
+  "updatedAt": "2026-12-28T16:39:47Z",
+  "createdAt": "2022-12-10T10:58:43Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "3d-visualizatio",
+    "architecture",
+    "claude-code",
+    "cli",
+    "coding-agents",
+    "dependency-graph",
+    "golang",
+    "linter",
+    "python",
+    "rust",
+    "static-analysis",
+    "typescript"
+  ],
   "platforms": [
-    "Codex",
-    "OpenCode"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/xai-org/grok-build",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/gabotechs/dep-tree",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/xai-org/grok-build#readme",
-  "detailPath": "data/details/xai__org__grok__build.json",
+  "readmeUrl": "https://github.com/gabotechs/dep-tree#readme",
+  "detailPath": "data/details/gabotechs__dep__tree.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "grok-build 聚焦软件开发、代码质量与工程交付。",
+    "summary": "dep-tree 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -66,17 +78,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "b2c2b4b64510158c",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "dfe24bf02f8ab6c0",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "grok-build：聚焦软件开发、代码质量与工程交付。适合在 Codex、OpenCode 相关工作流里先做选型判断。",
-    "whatItIs": "grok-build 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "dep-tree：聚焦软件开发、代码质量与工程交付。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "dep-tree 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -93,7 +105,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Codex、OpenCode 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
@@ -116,7 +128,7 @@
       "你能更快判断一个仓库是否值得投入时间试用。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

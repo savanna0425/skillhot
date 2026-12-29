@@ -1,5 +1,5 @@
 {
-  "rank": 204,
+  "rank": 200,
   "id": 1481116531,
   "name": "sculta",
   "fullName": "wrong-nebula/sculta",
@@ -19,16 +19,16 @@
     "多平台协作"
   ],
   "howToUse": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
-  "installCommand": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg <<'EOF'\nflange = box(4, 2, 0.4)\n| mat(\"brushed_steel\", color=(0.55, 0.68, 0.85), metallic=0.9, roughness=0.25)",
+  "installCommand": "npx -y sculta-3d eval --out flange.glb --render flange.png <<'EOF'\nflange = box(4, 2, 0.4)\n| mat(\"steel\", color=(0.55, 0.68, 0.85), metallic=0.9)",
   "language": "Rust",
-  "license": "GPL-3.0",
-  "stars": 40689,
-  "forks": 3119,
-  "openIssues": 271,
-  "score": 140.6,
+  "license": "MIT",
+  "stars": 41434,
+  "forks": 3171,
+  "openIssues": 275,
+  "score": 140.8,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-28T04:42:27Z",
-  "updatedAt": "2026-12-28T06:49:20Z",
+  "pushedAt": "2026-12-29T04:18:26Z",
+  "updatedAt": "2026-12-29T07:18:09Z",
   "createdAt": "2026-12-02T18:09:07Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -48,8 +48,7 @@
   "platforms": [
     "Claude",
     "Codex",
-    "Cursor",
-    "Antigravity"
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -78,11 +77,11 @@
     ],
     "gettingStarted": "按 README 安装客户端或服务，配置模型提供商与凭据后，在对应界面或命令行使用。",
     "limitations": [
-      "许可证为 GPL-3.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "537a922f3bfe8b7a",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "7b79b86f7686e3d2",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -128,7 +127,7 @@
       "个人 Agent 工作流更容易长期维护。"
     ],
     "caveats": [
-      "许可证为 GPL-3.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

@@ -1,13 +1,13 @@
 {
-  "rank": 444,
+  "rank": 445,
   "id": 1200204014,
   "name": "Auto-Empirical-Research-Skills",
   "fullName": "brycewang-stanford/Auto-Empirical-Research-Skills",
   "owner": "brycewang-stanford",
   "avatarUrl": "https://avatars.githubusercontent.com/u/199214463?v=4",
   "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
-  "homepage": "https://copaper.ai",
-  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team behind StatsPAI.",
+  "homepage": "https://github.com/brycewang-stanford/StatsPAI",
+  "description": "🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 79 audited collections, plus a map of 23,000+ skills in 119 repos. | 实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
   "summary": "Auto-Empirical-Research-Skills 是一个面向 Claude、Codex 的 Skills 目录或资源合集，用来帮你集中发现、比较和筛选相关项目。",
   "category": "技能合集",
   "categoryDescription": "官方或社区维护的 Skills、插件与资源目录",
@@ -19,16 +19,16 @@
     "构建个人技能库"
   ],
   "howToUse": "先在仓库目录中选择目标 Skill，再按 README 将对应目录复制或安装到你的 Agent Skills 目录。",
-  "installCommand": "git clone https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills.git",
+  "installCommand": "`statspai` 插件需要先在项目的 Python 环境里 `pip install -U statspai`，其中的 MCP 服务器还需要 [uv](https://docs.astral.sh/uv/)。添加市场时若提示 `Invalid schema`，请先运行 `claude update`（2.1.74 及以上可用）。\n**方法 B：仅复制单个 skill 文件夹**",
   "language": "Stata",
   "license": "NOASSERTION",
-  "stars": 5709,
-  "forks": 631,
+  "stars": 5718,
+  "forks": 632,
   "openIssues": 2,
   "score": 128.2,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-27T06:39:40Z",
-  "updatedAt": "2026-12-28T06:39:30Z",
+  "pushedAt": "2026-12-29T02:18:56Z",
+  "updatedAt": "2026-12-29T07:13:36Z",
   "createdAt": "2026-04-03T06:31:20Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -69,7 +69,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "实证研究 AI Agent 技能库：78 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By CoPaper.AI from Stanford REAP, the team beh",
+    "summary": "实证研究 AI Agent 技能库：79 个合集、1,100+ 个 skill，另附 119 个仓库、23,000+ skill 的生态地图。-- By Stanford REAP × StatsPAI.",
     "useCases": [
       "发现新技能",
       "按领域选型",
@@ -88,8 +88,8 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "45d2a6a25deae7c3",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "9ba579b2e003178e",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

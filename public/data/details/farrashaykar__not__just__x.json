@@ -1,68 +1,74 @@
 {
-  "rank": 2290,
-  "id": 1484621820,
-  "name": "motionai",
-  "fullName": "code-Sangam/motionai",
-  "owner": "code-Sangam",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/364860288?v=4",
-  "url": "https://github.com/code-Sangam/motionai",
+  "rank": 1133,
+  "id": 1514758103,
+  "name": "not-just-x",
+  "fullName": "farrashaykar/not-just-x",
+  "owner": "farrashaykar",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/278965131?v=4",
+  "url": "https://github.com/farrashaykar/not-just-x",
   "homepage": "",
-  "description": "This is a skill to make professional motion graphics with any Ai like Claude, Gemini, Antigravity, etc.  ",
-  "summary": "motionai：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Gemini CLI、Antigravity 相关工作流里先做选型判断。",
+  "description": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+  "summary": "not-just-x：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
-  "categoryConfidence": "待复核",
-  "categoryReason": "仓库 Topic 弱信号",
+  "categoryConfidence": "中",
+  "categoryReason": "illustration|storytelling|subtitle|voice|music|photogr",
   "scenarios": [
     "内容生产",
     "视觉创作",
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/code-Sangam/motionai.git",
+  "installCommand": "git clone https://github.com/farrashaykar/not-just-x.git",
   "language": "JavaScript",
-  "license": "",
-  "stars": 3,
+  "license": "MIT",
+  "stars": 640,
   "forks": 1,
   "openIssues": 0,
-  "score": 68.7,
+  "score": 109.5,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-27T13:46:33Z",
-  "updatedAt": "2026-12-26T15:19:26Z",
-  "createdAt": "2026-12-05T11:48:03Z",
+  "pushedAt": "2026-12-29T06:26:07Z",
+  "updatedAt": "2026-12-29T05:55:18Z",
+  "createdAt": "2026-12-28T07:09:24Z",
   "sourceTopics": [
-    "antigravity-skill"
+    "skill"
   ],
   "discoveredBy": [
     "GitHub Topics"
   ],
   "repoTopics": [
-    "aivideoeditor",
-    "antigravity-skill",
-    "claude",
+    "agent-skills",
+    "ai-writing",
+    "anti-slop",
+    "chinese",
+    "claude-code-plugin",
     "claude-skills",
-    "gemini",
-    "motion-graphics",
-    "motionai",
-    "viral"
+    "developer-tools",
+    "humanizer",
+    "indonesian",
+    "mandarin",
+    "mcp",
+    "multilingual",
+    "nlp",
+    "prompt-engineering",
+    "skill",
+    "ux-writing"
   ],
   "platforms": [
-    "Claude",
-    "Gemini CLI",
-    "Antigravity"
+    "Claude"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/code-Sangam/motionai",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/farrashaykar/not-just-x",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/code-Sangam/motionai#readme",
-  "detailPath": "data/details/code__sangam__motionai.json",
+  "readmeUrl": "https://github.com/farrashaykar/not-just-x#readme",
+  "detailPath": "data/details/farrashaykar__not__just__x.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "motionai：图片、视频、演示、写作、音频与社交内容生产。",
+    "summary": "not-just-x：图片、视频、演示、写作、音频与社交内容生产。",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -78,17 +84,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-28T06:52:28.279Z",
-    "sourceHash": "def1e20934880e6a",
+    "generatedAt": "2026-12-29T07:20:20.313Z",
+    "sourceHash": "80e978b11cf02e66",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "motionai：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude、Gemini CLI、Antigravity 相关工作流里先做选型判断。",
-    "whatItIs": "motionai 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "not-just-x：图片、视频、演示、写作、音频与社交内容生产。适合在 Claude 相关工作流里先做选型判断。",
+    "whatItIs": "not-just-x 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -105,7 +111,7 @@
       "内容创作者、运营、设计师和需要频繁产出素材的人。",
       "用 Agent 做短视频、PPT、封面、文案或图文的人。",
       "想把固定内容流程模板化的小团队。",
-      "正在使用 Claude、Gemini CLI、Antigravity 等 Agent 工具链的人。"
+      "正在使用 Claude 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要专业版权、品牌法务或成片质检但尚未人工复核的场景。",
@@ -128,7 +134,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
