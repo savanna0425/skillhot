@@ -1,5 +1,5 @@
 {
-  "rank": 538,
+  "rank": 534,
   "id": 1212241202,
   "name": "UZI-Skill",
   "fullName": "wbh604/UZI-Skill",
@@ -22,13 +22,13 @@
   "installCommand": "若某些字段脚本拿不到（网络限制 / 新股 / 停牌），pipeline **不会塞默认值糊弄**：\n1. 生成 `_data_gaps.json` 列出每个缺口的建议恢复动作（浏览器 / MX / WebSearch / 推导）\n2. Agent 按 [HARD-GATE-DATAGAPS](skills/deep-analysis/SKILL.md) 逐条尝试补齐",
   "language": "Python",
   "license": "MIT",
-  "stars": 7888,
+  "stars": 7889,
   "forks": 1094,
-  "openIssues": 0,
+  "openIssues": 2,
   "score": 124.5,
   "activity": "本月活跃",
   "pushedAt": "2026-12-21T06:14:46Z",
-  "updatedAt": "2026-12-29T05:58:34Z",
+  "updatedAt": "2026-12-30T02:32:12Z",
   "createdAt": "2026-04-16T07:36:06Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -73,8 +73,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-29T07:20:20.313Z",
-    "sourceHash": "02aa51d1be127f6f",
+    "generatedAt": "2026-12-30T06:44:50.426Z",
+    "sourceHash": "d130fb0a9baf0b3a",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

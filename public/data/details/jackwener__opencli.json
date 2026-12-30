@@ -6,9 +6,9 @@
   "owner": "jackwener",
   "avatarUrl": "https://avatars.githubusercontent.com/u/30525741?v=4",
   "url": "https://github.com/jackwener/OpenCLI",
-  "homepage": "https://opencli.info/",
+  "homepage": "https://opencli.build/",
   "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-  "summary": "OpenCLI：用于自动化浏览器、工具集成或重复流程。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+  "summary": "OpenCLI：用于自动化浏览器、工具集成或重复流程。适合在 Claude、Cursor、Gemini CLI 相关工作流里先做选型判断。",
   "category": "自动化",
   "categoryDescription": "浏览器、网页抓取、工具集成与重复流程自动化",
   "categoryConfidence": "中",
@@ -22,13 +22,13 @@
   "installCommand": "node --version\nnpm install -g @jackwener/opencli",
   "language": "JavaScript",
   "license": "Apache-2.0",
-  "stars": 33911,
-  "forks": 3312,
-  "openIssues": 191,
+  "stars": 33959,
+  "forks": 3320,
+  "openIssues": 197,
   "score": 138.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-23T12:17:29Z",
-  "updatedAt": "2026-12-29T07:05:42Z",
+  "pushedAt": "2026-12-29T12:05:59Z",
+  "updatedAt": "2026-12-30T06:33:48Z",
   "createdAt": "2026-03-14T22:10:23Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -55,7 +55,6 @@
   ],
   "platforms": [
     "Claude",
-    "Codex",
     "Cursor",
     "Gemini CLI"
   ],
@@ -89,13 +88,13 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-29T07:20:20.313Z",
-    "sourceHash": "d31ea6e90f0f2813",
+    "generatedAt": "2026-12-30T06:44:50.426Z",
+    "sourceHash": "41f746e069aacd31",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "OpenCLI：用于自动化浏览器、工具集成或重复流程。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "OpenCLI：用于自动化浏览器、工具集成或重复流程。适合在 Claude、Cursor、Gemini CLI 相关工作流里先做选型判断。",
     "whatItIs": "OpenCLI 可以先理解为一个「流程自动化项目」。它围绕「重复任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "网页操作、工具集成和重复流程经常需要人工一步步处理。",
@@ -113,7 +112,7 @@
       "经常处理重复网页操作、数据搬运或工具联动的人。",
       "想让 Agent 执行半自动流程的开发者和运营人员。",
       "需要把日常任务脚本化的小团队。",
-      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
+      "正在使用 Claude、Cursor、Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "涉及账号风控、违规抓取或平台禁止自动化的场景。",

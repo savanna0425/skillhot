@@ -1,5 +1,5 @@
 {
-  "rank": 1698,
+  "rank": 1018,
   "id": 1131970897,
   "name": "tickdb-unified-realtime-marketdata-api",
   "fullName": "TickDB/tickdb-unified-realtime-marketdata-api",
@@ -7,8 +7,8 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/252287337?v=4",
   "url": "https://github.com/TickDB/tickdb-unified-realtime-marketdata-api",
   "homepage": "https://tickdb.ai",
-  "description": "TickDB: AI-native real time stock API and market data API for US/HK/CN stocks, forex, futures, crypto, indices and commodities. Skill, CLI, MCP, REST API and WebSocket. AI 原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A股、外汇、期货、指数、大宗商品、加密货币。",
-  "summary": "tickdb-unified-realtime-marketdata-api：原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A股、外汇、期货、指数、大宗商品、加密货币。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "TickDB — AI-native real-time stock API and market data API for US/HK/CN stocks, US options, futures, forex, precious metals, indices and crypto. Skill, CLI, MCP, REST API and WebSocket. AI 原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A 股、美股期权、期货、外汇、贵金属、指数、加密货币。",
+  "summary": "tickdb-unified-realtime-marketdata-api：原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A 股、美股期权、期货、外汇、贵金属、指数、加密货币。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -22,20 +22,19 @@
   "installCommand": "git clone https://github.com/TickDB/tickdb-unified-realtime-marketdata-api.git",
   "language": "Python",
   "license": "MIT",
-  "stars": 998,
+  "stars": 1000,
   "forks": 19,
   "openIssues": 2,
-  "score": 99.1,
-  "activity": "近期活跃",
-  "pushedAt": "2026-11-06T08:47:36Z",
-  "updatedAt": "2026-12-29T03:04:45Z",
+  "score": 114.1,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-29T07:56:54Z",
+  "updatedAt": "2026-12-29T12:29:10Z",
   "createdAt": "2026-01-11T03:48:10Z",
   "sourceTopics": [
     "skill"
   ],
   "discoveredBy": [
-    "GitHub Topics",
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
     "ai-agents",
@@ -48,15 +47,15 @@
     "indices",
     "market-data",
     "mcp",
+    "options",
+    "options-api",
     "order-book",
     "real-time",
     "rest-api",
     "skill",
     "stock-api",
-    "stock-data",
-    "stock-market",
     "stocks",
-    "tick-data",
+    "tick-by-tick",
     "websocket"
   ],
   "platforms": [
@@ -73,7 +72,7 @@
   "catalogStatus": "active",
   "catalogDelta": "stable",
   "projectInsight": {
-    "summary": "原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A股、外汇、期货、指数、大宗商品、加密货币。",
+    "summary": "原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A 股、美股期权、期货、外汇、贵金属、指数、加密货币。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -92,13 +91,13 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-29T07:20:20.313Z",
-    "sourceHash": "293d5ffd224a627b",
+    "generatedAt": "2026-12-30T06:44:50.426Z",
+    "sourceHash": "a0dec5d81e2dfc2b",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "tickdb-unified-realtime-marketdata-api：原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A股、外汇、期货、指数、大宗商品、加密货币。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "plainIntro": "tickdb-unified-realtime-marketdata-api：原生实时股票 API 与金融行情数据 API，覆盖美股、港股、A 股、美股期权、期货、外汇、贵金属、指数、加密货币。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "tickdb-unified-realtime-marketdata-api 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",

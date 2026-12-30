@@ -1,55 +1,72 @@
 {
-  "rank": 1451,
-  "id": 1278536566,
-  "name": "evals-skills",
-  "fullName": "ai-evals-course/evals-skills",
-  "owner": "ai-evals-course",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/212179421?v=4",
-  "url": "https://github.com/ai-evals-course/evals-skills",
-  "homepage": "",
-  "description": "Skills that guide AI coding agents to help you build product-specific AI evals.",
-  "summary": "evals-skills：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 441,
+  "id": 1293238217,
+  "name": "thinkrail",
+  "fullName": "thinkrail/thinkrail",
+  "owner": "thinkrail",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/348825974?v=4",
+  "url": "https://github.com/thinkrail/thinkrail",
+  "homepage": "https://thinkrail.ai/",
+  "description": "ThinkRail is the agentic IDE that gets better every time you use it",
+  "summary": "thinkrail：聚焦软件开发、代码质量与工程交付。适合在 Cursor 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "高",
-  "categoryReason": "software development|coding|codebase|developer|enginee",
+  "categoryConfidence": "待复核",
+  "categoryReason": "仓库 Topic 弱信号",
   "scenarios": [
     "软件开发",
     "代码质量",
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/ai-evals-course/evals-skills.git",
-  "language": "",
+  "installCommand": "git clone https://github.com/thinkrail/thinkrail.git\ncd thinkrail\nbun install",
+  "language": "TypeScript",
   "license": "Apache-2.0",
-  "stars": 1996,
-  "forks": 151,
-  "openIssues": 3,
-  "score": 102.3,
-  "activity": "近期活跃",
-  "pushedAt": "2026-10-24T19:45:19Z",
-  "updatedAt": "2026-12-29T06:40:35Z",
-  "createdAt": "2026-06-23T22:23:15Z",
-  "sourceTopics": [],
+  "stars": 8660,
+  "forks": 574,
+  "openIssues": 343,
+  "score": 128.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-29T20:33:35Z",
+  "updatedAt": "2026-12-30T03:21:53Z",
+  "createdAt": "2026-07-08T07:40:43Z",
+  "sourceTopics": [
+    "agent-skills"
+  ],
   "discoveredBy": [
+    "GitHub Topics",
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "agent",
+    "agent-skills",
+    "agentic-ai",
+    "agentic-workflow",
+    "ai-coding",
+    "ai-tools",
+    "pi-agent",
+    "pi-agent-extension",
+    "spec-driven",
+    "spec-driven-coding",
+    "spec-driven-development",
+    "vibe-coding",
+    "vibecoding"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Cursor"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/ai-evals-course/evals-skills",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/thinkrail/thinkrail",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/ai-evals-course/evals-skills#readme",
-  "detailPath": "data/details/ai__evals__course__evals__skills.json",
+  "readmeUrl": "https://github.com/thinkrail/thinkrail#readme",
+  "detailPath": "data/details/thinkrail__thinkrail.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "evals-skills 聚焦软件开发、代码质量与工程交付。",
+    "summary": "thinkrail 聚焦软件开发、代码质量与工程交付。",
     "useCases": [
       "软件开发",
       "代码质量",
@@ -68,14 +85,14 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-29T07:20:20.313Z",
-    "sourceHash": "f39ad47fb75edc34",
+    "generatedAt": "2026-12-30T06:44:50.426Z",
+    "sourceHash": "ffcf444c5add8dd3",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "evals-skills：聚焦软件开发、代码质量与工程交付。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "evals-skills 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "thinkrail：聚焦软件开发、代码质量与工程交付。适合在 Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "thinkrail 可以先理解为一个「软件开发辅助项目」。它围绕「软件开发」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "Agent 写代码时容易跳过规划、测试、评审或上下文整理。",
       "复杂代码任务需要更明确的工程流程，而不是只靠一句提示。",
@@ -92,7 +109,7 @@
       "经常用 Claude Code、Codex、Cursor 或类似工具写代码的开发者。",
       "需要让 Agent 参与真实工程任务的团队。",
       "想把开发流程标准化、可复盘的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只想找一个无需配置的成品 SaaS 工具的人。",
