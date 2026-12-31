@@ -1,5 +1,5 @@
 {
-  "rank": 759,
+  "rank": 1088,
   "id": 359839626,
   "name": "codefather",
   "fullName": "liyupi/codefather",
@@ -8,7 +8,7 @@
   "url": "https://github.com/liyupi/codefather",
   "homepage": "https://codefather.cn",
   "description": "程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、AI大模型应用开发教程、RAG开发实战、MCP开发教程、Prompt工程指南、LLM应用开发、技术知识分享、学习资源推荐、项目实战教程、热门面试题、求职经验、简历优化、编程自学指南等内容，适用于所有零基础学编程、学习AI开发、转行程序员、计算机专业学生、求职找工作的同学 💎 编程学习，就来编程导航！",
-  "summary": "codefather：程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、A。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+  "summary": "codefather：程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、A。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "记忆与上下文",
   "categoryDescription": "长期记忆、RAG、上下文压缩、知识图谱与检索",
   "categoryConfidence": "高",
@@ -19,16 +19,16 @@
     "上下文管理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone -b template https://github.com/liyupi/codefather.git my-docs\ncd my-docs\nnpm install",
+  "installCommand": "git clone https://github.com/liyupi/codefather.git",
   "language": "TypeScript",
   "license": "",
-  "stars": 9332,
+  "stars": 9333,
   "forks": 1376,
   "openIssues": 23,
-  "score": 118.3,
-  "activity": "本月活跃",
+  "score": 110.3,
+  "activity": "近期活跃",
   "pushedAt": "2026-11-29T15:25:48Z",
-  "updatedAt": "2026-12-30T06:28:02Z",
+  "updatedAt": "2026-12-31T05:08:40Z",
   "createdAt": "2021-04-20T14:12:13Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -57,8 +57,7 @@
     "vuepress"
   ],
   "platforms": [
-    "Claude",
-    "Cursor"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
@@ -90,13 +89,13 @@
       "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "21c5e8c634bad816",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "9cf8de8f0ca10016",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "codefather：程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、A。适合在 Claude、Cursor 相关工作流里先做选型判断。",
+    "plainIntro": "codefather：程序员鱼皮的编程宝典 ⭐️ 2026年最全编程学习路线图！包含Java学习路线、前端学习路线、Python学习路线、C++学习路线、算法学习路线、计算机基础学习路线、AI应用开发学习路线、AI Agent开发学习路线等。提供编程入门教程、A。适合在 Agent Skills 相关工作流里先做选型判断。",
     "whatItIs": "codefather 可以先理解为一个「记忆与上下文管理项目」。它围绕「长期任务」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "长任务容易丢上下文，Agent 记不住项目历史。",
@@ -114,7 +113,7 @@
       "长期使用 Agent 做项目的人。",
       "需要跨会话续接、知识库检索或团队记忆的人。",
       "代码库、文档库或资料库较大的团队。",
-      "正在使用 Claude、Cursor 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "只做一次性短任务、不需要保存上下文的人。",

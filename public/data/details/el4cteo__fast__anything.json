@@ -1,5 +1,5 @@
 {
-  "rank": 442,
+  "rank": 444,
   "id": 1466635339,
   "name": "fast-anything",
   "fullName": "EL4CTEO/fast-anything",
@@ -19,22 +19,23 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npm install -g @el4cteo/fast-anything\nfast-anything doctor\nfast-anything demo memory",
+  "installCommand": "npm install --global @el4cteo/fast-anything\nfast-anything",
   "language": "Rust",
   "license": "Apache-2.0",
-  "stars": 8596,
-  "forks": 686,
+  "stars": 8719,
+  "forks": 695,
   "openIssues": 5,
-  "score": 128.4,
+  "score": 128.6,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-24T12:33:42Z",
-  "updatedAt": "2026-12-30T06:40:48Z",
+  "pushedAt": "2026-12-30T21:03:41Z",
+  "updatedAt": "2026-12-31T06:27:50Z",
   "createdAt": "2026-11-21T14:40:27Z",
   "sourceTopics": [
     "agent-skills"
   ],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub Topics",
+    "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
     "agent-skills",
@@ -62,7 +63,7 @@
     "Claude",
     "Codex"
   ],
-  "skillCount": 1,
+  "skillCount": 5,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/EL4CTEO/fast-anything",
@@ -92,8 +93,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "5e080b0f79d17269",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "5f85199f21596bbb",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -126,7 +127,7 @@
       "通常通过 Skill、脚本、CLI、模板或工作流说明接入开发环境。",
       "Agent 会根据仓库提供的方法处理具体开发任务。",
       "最终质量仍需要你用测试、构建和代码评审来确认。",
-      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
+      "仓库信息显示它包含 5+ 项能力或技能线索，适合先按目录筛选。"
     ],
     "gettingStarted": [
       "先读 README 的安装步骤和示例任务。",

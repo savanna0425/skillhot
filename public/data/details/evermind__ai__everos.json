@@ -1,5 +1,5 @@
 {
-  "rank": 357,
+  "rank": 269,
   "id": 1085086903,
   "name": "EverOS",
   "fullName": "EverMind-AI/EverOS",
@@ -19,19 +19,20 @@
     "上下文管理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pip install everos && everos init   # add your api_key under [llm] in ~/.everos/everos.toml\neveros server start                 # listens on http://127.0.0.1:8000 (/health)",
+  "installCommand": "git clone https://github.com/EverMind-AI/EverOS.git",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 14234,
-  "forks": 1025,
-  "openIssues": 117,
-  "score": 133.7,
+  "stars": 14242,
+  "forks": 1030,
+  "openIssues": 129,
+  "score": 137.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-29T22:27:07Z",
-  "updatedAt": "2026-12-30T06:31:08Z",
+  "pushedAt": "2026-12-31T03:56:38Z",
+  "updatedAt": "2026-12-31T05:17:34Z",
   "createdAt": "2025-10-28T15:09:32Z",
   "sourceTopics": [
-    "skills"
+    "skills",
+    "openclaw"
   ],
   "discoveredBy": [
     "GitHub Topics"
@@ -96,8 +97,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "8a66ecc5d0bfe28e",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "b411177c631e2ac6",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

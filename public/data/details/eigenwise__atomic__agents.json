@@ -1,5 +1,5 @@
 {
-  "rank": 687,
+  "rank": 691,
   "id": 809673506,
   "name": "atomic-agents",
   "fullName": "Eigenwise/atomic-agents",
@@ -19,29 +19,34 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pip install atomic-agents",
+  "installCommand": "pip install \"atomic-agents>=2\"    # Python 3.12 or newer\nexport OPENAI_API_KEY=\"sk-...\"    # PowerShell: $env:OPENAI_API_KEY = \"sk-...\"",
   "language": "Python",
   "license": "MIT",
-  "stars": 6379,
-  "forks": 593,
-  "openIssues": 38,
+  "stars": 6382,
+  "forks": 598,
+  "openIssues": 29,
   "score": 121.3,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-26T13:55:16Z",
-  "updatedAt": "2026-12-28T22:34:57Z",
+  "pushedAt": "2026-12-31T03:01:16Z",
+  "updatedAt": "2026-12-31T06:02:25Z",
   "createdAt": "2024-06-03T08:24:07Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
+    "agent-framework",
     "ai",
+    "ai-agent-framework",
     "artificial-intelligence",
+    "instructor",
     "large-language-model",
     "large-language-models",
     "llms",
     "openai",
-    "openai-api"
+    "openai-api",
+    "pydantic",
+    "structured-outputs"
   ],
   "platforms": [
     "Claude",
@@ -54,7 +59,7 @@
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/Eigenwise/atomic-agents",
-    "videoUrl": "https://www.youtube.com/watch?v=Sp30YsjGUW0"
+    "videoUrl": ""
   },
   "readmeUrl": "https://github.com/Eigenwise/atomic-agents#readme",
   "detailPath": "data/details/eigenwise__atomic__agents.json",
@@ -80,8 +85,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "e2256c775f43c59e",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "1728d895d5b7554d",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

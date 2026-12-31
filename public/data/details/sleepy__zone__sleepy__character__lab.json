@@ -1,14 +1,14 @@
 {
-  "rank": 1101,
-  "id": 1434156379,
-  "name": "story-studio",
-  "fullName": "konlu/story-studio",
-  "owner": "konlu",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/198685879?v=4",
-  "url": "https://github.com/konlu/story-studio",
+  "rank": 1636,
+  "id": 1479417650,
+  "name": "sleepy-character-lab",
+  "fullName": "sleepy-zone/sleepy-character-lab",
+  "owner": "sleepy-zone",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/131369648?v=4",
+  "url": "https://github.com/sleepy-zone/sleepy-character-lab",
   "homepage": "",
-  "description": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
-  "summary": "story-studio：从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "description": "Local-first character design studio for DeepSeek Harness: character cards, hair/outfit/shoe/pose asset libraries, and character renders.",
+  "summary": "sleepy-character-lab：尚未归入主要类别的实用项目。适合在 Codex 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,37 +19,44 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/konlu/story-studio.git",
-  "language": "Python",
+  "installCommand": "git clone https://github.com/sleepy-zone/sleepy-character-lab.git",
+  "language": "HTML",
   "license": "NOASSERTION",
-  "stars": 1969,
-  "forks": 391,
-  "openIssues": 1,
-  "score": 110.1,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-15T14:50:28Z",
-  "updatedAt": "2026-12-30T06:43:20Z",
-  "createdAt": "2026-10-26T09:20:06Z",
+  "stars": 875,
+  "forks": 135,
+  "openIssues": 0,
+  "score": 100.7,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-30T08:22:12Z",
+  "updatedAt": "2026-12-31T06:10:35Z",
+  "createdAt": "2026-12-01T14:21:28Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [],
+  "repoTopics": [
+    "ai-art",
+    "character-design",
+    "codex",
+    "deepseek-harness",
+    "dsh-plugin",
+    "source-available"
+  ],
   "platforms": [
-    "Agent Skills"
+    "Codex"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/konlu/story-studio",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/sleepy-zone/sleepy-character-lab",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/konlu/story-studio#readme",
-  "detailPath": "data/details/konlu__story__studio.json",
+  "readmeUrl": "https://github.com/sleepy-zone/sleepy-character-lab#readme",
+  "detailPath": "data/details/sleepy__zone__sleepy__character__lab.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill",
+    "summary": "sleepy-character-lab：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -68,14 +75,14 @@
       "许可证为 NOASSERTION，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "a335a67e0f322637",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "62ee2a0c29d95349",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "story-studio：从选题到剪映草稿的一站式 AI 短视频内容创作 Agent Skill。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "story-studio 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "sleepy-character-lab：尚未归入主要类别的实用项目。适合在 Codex 相关工作流里先做选型判断。",
+    "whatItIs": "sleepy-character-lab 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -92,7 +99,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Codex 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",

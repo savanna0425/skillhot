@@ -1,14 +1,14 @@
 {
-  "rank": 1146,
-  "id": 980905149,
-  "name": "voiden",
-  "fullName": "VoidenHQ/voiden",
-  "owner": "VoidenHQ",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/207947048?v=4",
-  "url": "https://github.com/VoidenHQ/voiden",
-  "homepage": "https://voiden.md",
-  "description": "Design, Test and Document APIs in plain Markdown. Compose Requests with API blocks. Reuse, Replace & Version everything just like code. Offline, Truly Git Native, No Lock-in.",
-  "summary": "voiden：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2313,
+  "id": 1516464076,
+  "name": "enterprise-agent-skills",
+  "fullName": "littleshell112/enterprise-agent-skills",
+  "owner": "littleshell112",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/47550241?v=4",
+  "url": "https://github.com/littleshell112/enterprise-agent-skills",
+  "homepage": "",
+  "description": "面向国内政企售前、招投标与项目交付的 14 个开箱即用 Agent Skills：覆盖招标参数去品牌化/防废标审查、政企方案与申报书撰写、标准 Word 排版与自动目录、PPT 策划、测试验收报告与钉钉 CLI，适配 WorkBuddy / Claude Code / Cursor / Codex",
+  "summary": "enterprise-agent-skills：面向国内政企售前、招投标与项目交付的 14 个开箱即用 Agent Skills：覆盖招标参数去品牌化/防废标审查、政企方案与申报书撰写、标准 Word 排版与自动目录、PPT 策划、测试验收报告与钉钉 CLI，适配 WorkBuddy /。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
   "category": "办公效率",
   "categoryDescription": "文档、表格、邮件、日历、笔记与个人生产力",
   "categoryConfidence": "中",
@@ -19,58 +19,63 @@
     "个人生产力"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/VoidenHQ/voiden.git",
-  "language": "TypeScript",
-  "license": "Apache-2.0",
-  "stars": 1994,
-  "forks": 111,
-  "openIssues": 33,
-  "score": 109.2,
+  "installCommand": "git clone https://github.com/littleshell112/enterprise-agent-skills.git",
+  "language": "Python",
+  "license": "MIT",
+  "stars": 2,
+  "forks": 1,
+  "openIssues": 0,
+  "score": 67.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-29T10:05:00Z",
-  "updatedAt": "2026-12-30T04:32:18Z",
-  "createdAt": "2025-05-09T23:35:11Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-30T11:12:44Z",
+  "updatedAt": "2026-12-30T11:13:31Z",
+  "createdAt": "2026-12-29T10:41:47Z",
+  "sourceTopics": [
+    "workbuddy-skills"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "api-client",
-    "automation",
-    "bruno-alternative",
-    "cli",
-    "curl-alternative",
-    "graphql",
-    "http-client",
-    "insomnia-alternative",
-    "markdown",
-    "mcp-client",
-    "mcp-tools",
-    "offline-first",
-    "openapi",
-    "openapi3",
-    "opensource",
-    "postman-alternative",
-    "rest-api",
-    "scripting",
-    "testing",
-    "websocket"
+    "agent-skills",
+    "ai-agents",
+    "antigravity",
+    "bidding",
+    "chinese",
+    "claude-code",
+    "codex",
+    "cursor",
+    "dingtalk",
+    "docx",
+    "enterprise-ai",
+    "mcp",
+    "office-automation",
+    "pmbok",
+    "presales",
+    "procurement",
+    "python",
+    "workbuddy",
+    "workbuddy-skills",
+    "workflow-automation"
   ],
   "platforms": [
-    "Agent Skills"
+    "Claude",
+    "Codex",
+    "Cursor",
+    "Antigravity"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/VoidenHQ/voiden",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/littleshell112/enterprise-agent-skills",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/VoidenHQ/voiden#readme",
-  "detailPath": "data/details/voidenhq__voiden.json",
+  "readmeUrl": "https://github.com/littleshell112/enterprise-agent-skills#readme",
+  "detailPath": "data/details/littleshell112__enterprise__agent__skills.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "voiden：文档、表格、邮件、日历、笔记与个人生产力。",
+    "summary": "面向国内政企售前、招投标与项目交付的 14 个开箱即用 Agent Skills：覆盖招标参数去品牌化/防废标审查、政企方案与申报书撰写、标准 Word 排版与自动目录、PPT 策划、测试验收报告与钉钉 CLI，适配 WorkBuddy /",
     "useCases": [
       "文档与表格",
       "邮件与日历",
@@ -86,17 +91,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
+      "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-30T06:44:50.426Z",
-    "sourceHash": "a0073ef5a3650f20",
+    "generatedAt": "2026-12-31T06:40:59.922Z",
+    "sourceHash": "b9bb6883c25ce136",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "voiden：文档、表格、邮件、日历、笔记与个人生产力。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "voiden 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "enterprise-agent-skills：面向国内政企售前、招投标与项目交付的 14 个开箱即用 Agent Skills：覆盖招标参数去品牌化/防废标审查、政企方案与申报书撰写、标准 Word 排版与自动目录、PPT 策划、测试验收报告与钉钉 CLI，适配 WorkBuddy /。适合在 Claude、Codex、Cursor 相关工作流里先做选型判断。",
+    "whatItIs": "enterprise-agent-skills 可以先理解为一个「办公与个人效率工具」。它围绕「文档与表格」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "文档、邮件、日程、笔记或资料整理经常占用大量重复时间。",
       "不同办公工具之间的信息流转需要手动复制、整理和检查。",
@@ -113,7 +118,7 @@
       "经常处理文档、知识库、邮件或会议资料的人。",
       "希望用 Agent 降低重复办公成本的个人或团队。",
       "需要把资料整理流程标准化的人。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Claude、Codex、Cursor 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要严格企业级权限审计但尚未核对安全边界的场景。",
@@ -136,7 +141,7 @@
       "个人工作流更容易被 Agent 接住。"
     ],
     "caveats": [
-      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
+      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
