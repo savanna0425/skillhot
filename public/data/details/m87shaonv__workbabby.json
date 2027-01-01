@@ -1,14 +1,14 @@
 {
-  "rank": 333,
-  "id": 1421822085,
-  "name": "dsh-purge",
-  "fullName": "kingcharleslzy-ai/dsh-purge",
-  "owner": "kingcharleslzy-ai",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/260348840?v=4",
-  "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-  "homepage": "https://github.com/kingcharleslzy-ai/dsh-purge/releases",
-  "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
-  "summary": "dsh-purge：Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1728,
+  "id": 1482984277,
+  "name": "WorkBabby",
+  "fullName": "M87shaonv/WorkBabby",
+  "owner": "M87shaonv",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/146730837?v=4",
+  "url": "https://github.com/M87shaonv/WorkBabby",
+  "homepage": "",
+  "description": "WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkBuddy Code 四个产品：多账号独立备份与点切即用、多设备迁移账号、会话同步与共享会话池、会话连接图、静默签到与各类自动化、主题外观、积分汇总、存储管理与双源更新，另含官方 CLI 插件。面板由本机守护进程经回环地址提供，不向官方客户端注入脚本，不修改官方安装包；账号、会话与配置全部留在本机，支持 Windows、macOS 与 Linux",
+  "summary": "WorkBabby：WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,34 +19,41 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "3. 核对仓库为 `kingcharleslzy-ai/dsh-purge`，点「安装」。完成后，到已安装插件列表查看 `dsh-purge-community` 的版本。\n**「安装源」通常保持原值即可。** 这个字段用来下载 `yaml` 等 npm 依赖。若详情里出现 `GET https://github.com/…/yaml` 和 404，请在「插件 → 添加插件 → 安装源」选择「npm 官方源」或你平时可用的私有 npm 源，然后重试。[查看三个地址各填哪里](docs/INSTALLATION.md#install-addresses)\n**已经装过旧版 Purge 或独立面板？** 直接用下方方式三备份并原地迁移。手动下载了源码 ZIP 的用户请看[从源码目录安装](docs/INSTALLA",
+  "installCommand": "git clone https://github.com/M87shaonv/WorkBabby.git",
   "language": "JavaScript",
-  "license": "MIT",
-  "stars": 23501,
-  "forks": 6599,
-  "openIssues": 57,
-  "score": 134.9,
+  "license": "AGPL-3.0",
+  "stars": 407,
+  "forks": 83,
+  "openIssues": 10,
+  "score": 96.9,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-31T05:20:28Z",
-  "updatedAt": "2026-12-31T06:37:44Z",
-  "createdAt": "2026-10-16T07:44:27Z",
-  "sourceTopics": [],
+  "pushedAt": "2026-12-31T07:38:37Z",
+  "updatedAt": "2027-01-01T02:19:22Z",
+  "createdAt": "2026-12-04T03:43:56Z",
+  "sourceTopics": [
+    "workbuddy-skills"
+  ],
   "discoveredBy": [
-    "GitHub 搜索",
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent-tools",
-    "backup",
-    "deepseek",
-    "deepseek-harness",
-    "dsh",
-    "dsh-plugin",
-    "jailbreak",
-    "prompt-injection",
-    "prompt-management",
-    "purge-community",
-    "rollback"
+    "account-switcher-best-tool",
+    "ai-agents",
+    "codebuddy-plugins",
+    "electron",
+    "linux",
+    "macos",
+    "multi-account-management",
+    "session-sync",
+    "usage-tracker",
+    "windows",
+    "workbabby",
+    "workbuddy",
+    "workbuddy-ai",
+    "workbuddy-code",
+    "workbuddy-plugin",
+    "workbuddy-skills",
+    "workbuddy-tools"
   ],
   "platforms": [
     "Agent Skills"
@@ -54,15 +61,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/kingcharleslzy-ai/dsh-purge",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/M87shaonv/WorkBabby",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/kingcharleslzy-ai/dsh-purge#readme",
-  "detailPath": "data/details/kingcharleslzy__ai__dsh__purge.json",
+  "readmeUrl": "https://github.com/M87shaonv/WorkBabby#readme",
+  "detailPath": "data/details/m87shaonv__workbabby.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+    "summary": "WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -78,17 +85,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 AGPL-3.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-31T06:40:59.922Z",
-    "sourceHash": "644b647a4951234e",
+    "generatedAt": "2027-01-01T07:08:22.074Z",
+    "sourceHash": "2d66172aaf9386a1",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "dsh-purge：Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "dsh-purge 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "WorkBabby：WorkBuddy 与 CodeBuddy 系列桌面端的非官方开源增强工具，WorkBaddy 与 CodeBaddy 独立桌面应用面板，覆盖 WorkBuddy、WorkBuddy AI、WorkBuddy Code CN 与 WorkB。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "WorkBabby 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -128,7 +135,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 AGPL-3.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

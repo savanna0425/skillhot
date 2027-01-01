@@ -1,14 +1,14 @@
 {
-  "rank": 346,
-  "id": 132754148,
-  "name": "machine-learning-for-trading",
-  "fullName": "stefan-jansen/machine-learning-for-trading",
-  "owner": "stefan-jansen",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/4275885?v=4",
-  "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-  "homepage": "https://ml4trading.io",
-  "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.",
-  "summary": "machine-learning-for-trading：交易机器学习代码（第 3 版）——从数据获取到实时执行。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 1005,
+  "id": 1224715013,
+  "name": "gemini-api-cli",
+  "fullName": "google-gemini/gemini-api-cli",
+  "owner": "google-gemini",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?v=4",
+  "url": "https://github.com/google-gemini/gemini-api-cli",
+  "homepage": "https://ai.google.dev/gemini-api/docs",
+  "description": "An (experimental) CLI for the Gemini API",
+  "summary": "gemini-api-cli：支持资料研究、知识检索或学习任务。适合在 Gemini CLI 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "中",
@@ -19,56 +19,40 @@
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "pip install ml4t-data ml4t-engineer ml4t-models ml4t-diagnostic ml4t-backtest ml4t-live",
-  "language": "Jupyter Notebook",
-  "license": "MIT",
-  "stars": 22845,
-  "forks": 5930,
-  "openIssues": 3,
-  "score": 134.6,
-  "activity": "本周活跃",
-  "pushedAt": "2026-12-31T02:03:43Z",
-  "updatedAt": "2026-12-31T05:10:29Z",
-  "createdAt": "2018-05-09T12:33:08Z",
+  "installCommand": "git clone https://github.com/google-gemini/gemini-api-cli.git",
+  "language": "Go",
+  "license": "Apache-2.0",
+  "stars": 6350,
+  "forks": 470,
+  "openIssues": 72,
+  "score": 114.3,
+  "activity": "本月活跃",
+  "pushedAt": "2026-12-23T20:38:21Z",
+  "updatedAt": "2027-01-01T07:00:17Z",
+  "createdAt": "2026-04-29T14:54:25Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "algorithmic-trading",
-    "artificial-intelligence",
-    "backtesting",
-    "data-science",
-    "deep-learning",
-    "finance",
-    "investment",
-    "investment-strategies",
-    "large-language-models",
-    "machine-learning",
-    "ml4t-workflow",
-    "polars",
-    "quantitative-finance",
-    "reinforcement-learning",
-    "synthetic-data",
-    "trading",
-    "trading-agent",
-    "trading-strategies"
+    "gemini",
+    "gemini-api"
   ],
   "platforms": [
-    "Agent Skills"
+    "Gemini CLI"
   ],
-  "skillCount": 61,
+  "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/stefan-jansen/machine-learning-for-trading",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/google-gemini/gemini-api-cli",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/stefan-jansen/machine-learning-for-trading#readme",
-  "detailPath": "data/details/stefan__jansen__machine__learning__for__trading.json",
+  "readmeUrl": "https://github.com/google-gemini/gemini-api-cli#readme",
+  "detailPath": "data/details/google__gemini__gemini__api__cli.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "交易机器学习代码（第 3 版）——从数据获取到实时执行",
+    "summary": "gemini-api-cli 支持资料研究、知识检索或学习任务。",
     "useCases": [
       "资料调研",
       "知识检索",
@@ -84,17 +68,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2026-12-31T06:40:59.922Z",
-    "sourceHash": "1f7ff4eab3d57d54",
+    "generatedAt": "2027-01-01T07:08:22.074Z",
+    "sourceHash": "5aa65e7ad0a1fa02",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "machine-learning-for-trading：交易机器学习代码（第 3 版）——从数据获取到实时执行。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "machine-learning-for-trading 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "gemini-api-cli：支持资料研究、知识检索或学习任务。适合在 Gemini CLI 相关工作流里先做选型判断。",
+    "whatItIs": "gemini-api-cli 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
       "Agent 做研究任务时容易缺少来源意识和结构化步骤。",
@@ -111,7 +95,7 @@
       "学生、研究者、知识工作者和需要快速调研的人。",
       "想让 Agent 帮忙读论文、整理资料或建立学习路线的人。",
       "需要把研究过程沉淀成固定流程的团队。",
-      "正在使用 Agent Skills 等 Agent 工具链的人。"
+      "正在使用 Gemini CLI 等 Agent 工具链的人。"
     ],
     "notFor": [
       "把输出直接当作学术结论、医疗建议或投资建议的人。",
@@ -121,7 +105,7 @@
       "通常通过资料检索、阅读模板、引用整理或 Skill 流程辅助研究。",
       "用户给出主题后，Agent 会按仓库说明收集、归纳或生成结构化内容。",
       "可信度取决于来源质量和你的人工复核。",
-      "仓库信息显示它包含 61+ 项能力或技能线索，适合先按目录筛选。"
+      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
       "先用一个小主题测试它的资料组织方式。",
@@ -134,7 +118,7 @@
       "学习或研究过程更容易复盘。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
