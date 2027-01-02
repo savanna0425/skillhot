@@ -1,5 +1,5 @@
 {
-  "rank": 845,
+  "rank": 848,
   "id": 1095948794,
   "name": "playwriter",
   "fullName": "remorses/playwriter",
@@ -19,16 +19,16 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npm i -g playwriter\nplaywriter -s 1 -e 'state.page = await context.newPage(); await state.page.goto(\"https://example.com\")'",
+  "installCommand": "git clone https://github.com/remorses/playwriter.git",
   "language": "TypeScript",
   "license": "MIT",
-  "stars": 4239,
-  "forks": 224,
-  "openIssues": 40,
+  "stars": 4241,
+  "forks": 226,
+  "openIssues": 41,
   "score": 117.1,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-29T12:04:49Z",
-  "updatedAt": "2026-12-31T19:13:33Z",
+  "pushedAt": "2027-01-01T12:34:06Z",
+  "updatedAt": "2027-01-01T21:48:15Z",
   "createdAt": "2025-11-13T18:23:26Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -71,8 +71,8 @@
       "许可证为 MIT，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "eb417c6fc562113c",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "2e8519e3a3e885bf",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

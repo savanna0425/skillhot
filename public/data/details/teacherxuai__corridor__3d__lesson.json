@@ -1,14 +1,14 @@
 {
-  "rank": 1101,
-  "id": 1318382587,
-  "name": "video-director",
-  "fullName": "s1dashu/video-director",
-  "owner": "s1dashu",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/129982137?v=4",
-  "url": "https://github.com/s1dashu/video-director",
+  "rank": 2131,
+  "id": 1505884362,
+  "name": "corridor-3d-lesson",
+  "fullName": "TeacherXuAI/corridor-3d-lesson",
+  "owner": "TeacherXuAI",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/281852404?v=4",
+  "url": "https://github.com/TeacherXuAI/corridor-3d-lesson",
   "homepage": "",
-  "description": "An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Agent 给你的软件拍宣传片",
-  "summary": "video-director：An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Age。适合在 Codex 相关工作流里先做选型判断。",
+  "description": "corridor-3d-lesson（SlideCraft 3D-PPT）· 一句话生成可交互 3D 立体 PPT（离线 HTML）与可编辑 PPTX 的通用 AI 技能。内置 12 组立体配色与 35 张精品版式参考，豆包工作打磨，兼容 WorkBuddy、Codex 等全平台，由徐老师AI维护。",
+  "summary": "corridor-3d-lesson：corridor-3d-lesson（SlideCraft 3D-PPT）· 一句话生成可交互 3D 立体 PPT（离线 HTML）与可编辑 PPTX 的通用 AI 技能。内置 12 组立体配色与 35 张精品版式参考，豆包工作打磨，兼容。适合在 Codex 相关工作流里先做选型判断。",
   "category": "内容创作",
   "categoryDescription": "图片、视频、演示、写作、音频与社交内容生产",
   "categoryConfidence": "高",
@@ -19,29 +19,36 @@
     "多媒体工作流"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/s1dashu/video-director.git",
-  "language": "Python",
-  "license": "MIT",
-  "stars": 989,
-  "forks": 120,
-  "openIssues": 2,
-  "score": 110,
-  "activity": "本周活跃",
-  "pushedAt": "2026-12-31T16:59:24Z",
-  "updatedAt": "2027-01-01T07:05:00Z",
-  "createdAt": "2026-07-31T13:32:12Z",
-  "sourceTopics": [],
+  "installCommand": "git clone https://github.com/TeacherXuAI/corridor-3d-lesson.git",
+  "language": "HTML",
+  "license": "",
+  "stars": 164,
+  "forks": 0,
+  "openIssues": 0,
+  "score": 80.8,
+  "activity": "本月活跃",
+  "pushedAt": "2026-12-22T15:36:06Z",
+  "updatedAt": "2027-01-02T06:07:42Z",
+  "createdAt": "2026-12-21T16:09:54Z",
+  "sourceTopics": [
+    "ai-skill"
+  ],
   "discoveredBy": [
-    "GitHub 高星活跃搜索"
+    "GitHub Topics"
   ],
   "repoTopics": [
-    "agent-skill",
-    "animated-video",
-    "codex-skill",
-    "storytelling",
-    "video-director",
-    "video-production",
-    "visual-journalism"
+    "3d-ppt",
+    "agent-skills",
+    "ai-skill",
+    "codex",
+    "corridor-3d-lesson",
+    "doubao",
+    "interactive-presentations",
+    "powerpoint",
+    "ppt",
+    "pptx",
+    "slidecraft-3d-ppt",
+    "threejs"
   ],
   "platforms": [
     "Codex"
@@ -49,15 +56,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/s1dashu/video-director",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/TeacherXuAI/corridor-3d-lesson",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/s1dashu/video-director#readme",
-  "detailPath": "data/details/s1dashu__video__director.json",
+  "readmeUrl": "https://github.com/TeacherXuAI/corridor-3d-lesson#readme",
+  "detailPath": "data/details/teacherxuai__corridor__3d__lesson.json",
   "catalogStatus": "active",
   "catalogDelta": "new",
   "projectInsight": {
-    "summary": "An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Age",
+    "summary": "corridor-3d-lesson（SlideCraft 3D-PPT）· 一句话生成可交互 3D 立体 PPT（离线 HTML）与可编辑 PPTX 的通用 AI 技能。内置 12 组立体配色与 35 张精品版式参考，豆包工作打磨，兼容 ",
     "useCases": [
       "内容生产",
       "视觉创作",
@@ -73,17 +80,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "仓库未声明许可证，商用前需要谨慎核对。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "7f5ef59e1ffe7dd1",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "94f2d2de2780290f",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "video-director：An agent skill that makes product films for your software: real UI shot in 3D, with voice-over, music and editing. 让 Age。适合在 Codex 相关工作流里先做选型判断。",
-    "whatItIs": "video-director 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "corridor-3d-lesson：corridor-3d-lesson（SlideCraft 3D-PPT）· 一句话生成可交互 3D 立体 PPT（离线 HTML）与可编辑 PPTX 的通用 AI 技能。内置 12 组立体配色与 35 张精品版式参考，豆包工作打磨，兼容。适合在 Codex 相关工作流里先做选型判断。",
+    "whatItIs": "corridor-3d-lesson 可以先理解为一个「内容生产辅助项目」。它围绕「内容生产」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "图片、视频、演示、文案或社交内容制作流程容易碎片化。",
       "同一套内容风格难以稳定复用。",
@@ -123,7 +130,7 @@
       "重复性创作流程可以被复用。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

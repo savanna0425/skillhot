@@ -1,5 +1,5 @@
 {
-  "rank": 246,
+  "rank": 234,
   "id": 997390194,
   "name": "Decepticon",
   "fullName": "BitterSecurity/Decepticon",
@@ -19,16 +19,16 @@
     "安全合规"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/BitterSecurity/Decepticon.git\ncd Decepticon\nmake dogfood  # Full OSS UX (launcher → onboard → CLI) on local code",
+  "installCommand": "pip install decepticon              # core SDK\npip install \"decepticon[neo4j]\"     # + the knowledge-graph attack-chain tools",
   "language": "Python",
   "license": "Apache-2.0",
-  "stars": 33372,
-  "forks": 5901,
-  "openIssues": 65,
-  "score": 138.6,
+  "stars": 34483,
+  "forks": 6102,
+  "openIssues": 51,
+  "score": 138.9,
   "activity": "本周活跃",
-  "pushedAt": "2027-01-01T07:07:42Z",
-  "updatedAt": "2027-01-01T07:07:48Z",
+  "pushedAt": "2027-01-02T06:39:49Z",
+  "updatedAt": "2027-01-02T06:35:49Z",
   "createdAt": "2025-06-06T12:55:02Z",
   "sourceTopics": [],
   "discoveredBy": [
@@ -84,8 +84,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "58b9762b04636803",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "ceddc90c34e02c91",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },

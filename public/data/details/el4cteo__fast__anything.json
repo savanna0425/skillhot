@@ -1,5 +1,5 @@
 {
-  "rank": 440,
+  "rank": 438,
   "id": 1466635339,
   "name": "fast-anything",
   "fullName": "EL4CTEO/fast-anything",
@@ -7,11 +7,11 @@
   "avatarUrl": "https://avatars.githubusercontent.com/u/215285446?v=4",
   "url": "https://github.com/EL4CTEO/fast-anything",
   "homepage": "https://fastanything.com",
-  "description": "Fast Anything is an open-source profiler and code optimizer for developers and AI coding agents.",
+  "description": "Know why your code is slow, and whether your fix worked. Performance analysis for developers and AI agents.",
   "summary": "fast-anything：聚焦软件开发、代码质量与工程交付。适合在 Claude、Codex 相关工作流里先做选型判断。",
   "category": "编程开发",
   "categoryDescription": "开发、调试、评审、测试、架构与工程交付",
-  "categoryConfidence": "高",
+  "categoryConfidence": "中",
   "categoryReason": "software development|coding|codebase|developer|enginee",
   "scenarios": [
     "软件开发",
@@ -19,16 +19,16 @@
     "工程自动化"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "npm install --global @el4cteo/fast-anything\nfast-anything",
+  "installCommand": "npm i -g @el4cteo/fast-anything\nfast doctor",
   "language": "Rust",
   "license": "Apache-2.0",
-  "stars": 8777,
-  "forks": 703,
-  "openIssues": 5,
+  "stars": 8849,
+  "forks": 712,
+  "openIssues": 8,
   "score": 128.7,
   "activity": "本周活跃",
-  "pushedAt": "2026-12-31T18:20:41Z",
-  "updatedAt": "2027-01-01T06:21:34Z",
+  "pushedAt": "2027-01-01T21:17:24Z",
+  "updatedAt": "2027-01-02T06:34:29Z",
   "createdAt": "2026-11-21T14:40:27Z",
   "sourceTopics": [
     "agent-skills"
@@ -42,28 +42,28 @@
     "ai-agents",
     "benchmark",
     "claude-code",
-    "claude-code-plugin",
     "cli",
     "codex",
     "developer-tools",
+    "golang",
+    "javascript",
     "mcp",
     "mcp-server",
-    "memory-leak",
-    "optimization",
     "performance",
+    "performance-analysis",
+    "performance-optimization",
     "performance-testing",
     "profiler",
     "profiling",
     "python",
-    "regression-testing",
     "rust",
-    "typescript"
+    "tyescript"
   ],
   "platforms": [
     "Claude",
     "Codex"
   ],
-  "skillCount": 5,
+  "skillCount": 1,
   "isCollection": false,
   "media": {
     "socialPreview": "https://opengraph.githubassets.com/skillhot/EL4CTEO/fast-anything",
@@ -93,8 +93,8 @@
       "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "7de2dab7651db851",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "3d4f443aba481897",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
@@ -127,7 +127,7 @@
       "通常通过 Skill、脚本、CLI、模板或工作流说明接入开发环境。",
       "Agent 会根据仓库提供的方法处理具体开发任务。",
       "最终质量仍需要你用测试、构建和代码评审来确认。",
-      "仓库信息显示它包含 5+ 项能力或技能线索，适合先按目录筛选。"
+      "它更像一个单项工具或单一方向项目，适合先用小任务验证。"
     ],
     "gettingStarted": [
       "先读 README 的安装步骤和示例任务。",

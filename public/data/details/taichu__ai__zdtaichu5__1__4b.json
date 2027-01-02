@@ -1,14 +1,14 @@
 {
-  "rank": 2335,
-  "id": 1426260587,
-  "name": "Claude-auto-pause",
-  "fullName": "k45sle/Claude-auto-pause",
-  "owner": "k45sle",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/204438717?v=4",
-  "url": "https://github.com/k45sle/Claude-auto-pause",
-  "homepage": "",
-  "description": "Claude Code plugin: stops Claude before your usage limit and saves a checked handoff note, so a new chat picks up where it left off.",
-  "summary": "Claude-auto-pause：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
+  "rank": 962,
+  "id": 1502197773,
+  "name": "ZDTaichu5.1-4B",
+  "fullName": "Taichu-AI/ZDTaichu5.1-4B",
+  "owner": "Taichu-AI",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/324729787?v=4",
+  "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+  "homepage": "https://taichu-ai.github.io/ZDTaichu5.1-4B/",
+  "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+  "summary": "ZDTaichu5.1-4B：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "其他",
   "categoryDescription": "尚未归入主要类别的实用项目",
   "categoryConfidence": "待复核",
@@ -19,60 +19,37 @@
     "开源工具试用"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/k45sle/Claude-auto-pause.git",
-  "language": "TypeScript",
-  "license": "MIT",
-  "stars": 27,
+  "installCommand": "git clone https://github.com/Taichu-AI/ZDTaichu5.1-4B.git",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "stars": 3631,
   "forks": 5,
-  "openIssues": 0,
-  "score": 64.6,
-  "activity": "本月活跃",
-  "pushedAt": "2026-12-01T15:21:02Z",
-  "updatedAt": "2026-12-11T11:08:27Z",
-  "createdAt": "2026-10-19T22:50:27Z",
-  "sourceTopics": [
-    "anthropic-skills"
-  ],
+  "openIssues": 1,
+  "score": 115.5,
+  "activity": "本周活跃",
+  "pushedAt": "2026-12-25T16:03:26Z",
+  "updatedAt": "2027-01-01T19:55:28Z",
+  "createdAt": "2026-12-18T15:11:56Z",
+  "sourceTopics": [],
   "discoveredBy": [
-    "GitHub Topics"
+    "GitHub 高星活跃搜索"
   ],
-  "repoTopics": [
-    "anthropic",
-    "anthropic-ai",
-    "anthropic-claude",
-    "anthropic-compatible",
-    "anthropic-skills",
-    "anthropics",
-    "claude",
-    "claude-ai",
-    "claude-code",
-    "claude-code-plugin",
-    "claude-code-skill",
-    "claude-code-skills",
-    "claude-desktop",
-    "claude-plugin",
-    "claude-skills",
-    "handoff",
-    "handoffs",
-    "usage-limits",
-    "usage-monitor",
-    "usage-tracking"
-  ],
+  "repoTopics": [],
   "platforms": [
-    "Claude"
+    "Agent Skills"
   ],
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/k45sle/Claude-auto-pause",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/Taichu-AI/ZDTaichu5.1-4B",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/k45sle/Claude-auto-pause#readme",
-  "detailPath": "data/details/k45sle__claude__auto__pause.json",
+  "readmeUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B#readme",
+  "detailPath": "data/details/taichu__ai__zdtaichu5__1__4b.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "Claude-auto-pause：尚未归入主要类别的实用项目。",
+    "summary": "ZDTaichu5.1-4B：尚未归入主要类别的实用项目。",
     "useCases": [
       "能力探索",
       "流程扩展",
@@ -88,17 +65,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "许可证为 MIT，商用前仍建议核对仓库条款。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "1b50b376c462a426",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "abee3b1179cedadc",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "Claude-auto-pause：尚未归入主要类别的实用项目。适合在 Claude 相关工作流里先做选型判断。",
-    "whatItIs": "Claude-auto-pause 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "ZDTaichu5.1-4B：尚未归入主要类别的实用项目。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "ZDTaichu5.1-4B 可以先理解为一个「开源 Agent 相关项目」。它围绕「能力探索」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "项目用途可能比较垂直，单看仓库名不容易判断是否相关。",
       "用户需要先快速判断它和自己的任务有没有关系。",
@@ -115,7 +92,7 @@
       "愿意探索垂直开源项目的人。",
       "需要快速筛选 GitHub 项目的开发者和 Agent 用户。",
       "想发现非典型但可能有用工具的人。",
-      "正在使用 Claude 等 Agent 工具链的人。"
+      "正在使用 Agent Skills 等 Agent 工具链的人。"
     ],
     "notFor": [
       "需要成熟商业产品和完整售后的人。",
@@ -138,7 +115,7 @@
       "为后续选型留下一个清晰起点。"
     ],
     "caveats": [
-      "许可证为 MIT，商用或二次分发前仍建议核对条款。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }

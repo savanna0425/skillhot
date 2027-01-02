@@ -1,14 +1,14 @@
 {
-  "rank": 1851,
-  "id": 368956146,
-  "name": "learn-ruby",
-  "fullName": "fpsvogel/learn-ruby",
-  "owner": "fpsvogel",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/9300391?v=4",
-  "url": "https://github.com/fpsvogel/learn-ruby",
-  "homepage": "",
-  "description": "Learning resources for Ruby, Rails, and related skills.",
-  "summary": "learn-ruby：Ruby、Rails 及相关技能的学习资源。适合在 Agent Skills 相关工作流里先做选型判断。",
+  "rank": 2068,
+  "id": 1056943759,
+  "name": "Trading-R1",
+  "fullName": "TauricResearch/Trading-R1",
+  "owner": "TauricResearch",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/192884433?v=4",
+  "url": "https://github.com/TauricResearch/Trading-R1",
+  "homepage": "https://arxiv.org/pdf/2509.11420",
+  "description": "Trading-R1 by Tauric Research",
+  "summary": "Trading-R1：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
   "category": "研究学习",
   "categoryDescription": "科研、知识检索、文献、教学、学习与推理工作流",
   "categoryConfidence": "中",
@@ -19,28 +19,26 @@
     "学习与推理"
   ],
   "howToUse": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
-  "installCommand": "git clone https://github.com/fpsvogel/learn-ruby.git",
-  "language": "Ruby",
-  "license": "",
-  "stars": 856,
-  "forks": 82,
-  "openIssues": 0,
-  "score": 93.5,
+  "installCommand": "git clone https://github.com/TauricResearch/Trading-R1.git",
+  "language": "Python",
+  "license": "Apache-2.0",
+  "stars": 858,
+  "forks": 134,
+  "openIssues": 1,
+  "score": 85.5,
   "activity": "近期活跃",
-  "pushedAt": "2026-11-12T18:11:04Z",
-  "updatedAt": "2026-12-25T20:29:06Z",
-  "createdAt": "2021-05-19T17:53:36Z",
+  "pushedAt": "2026-11-25T07:23:38Z",
+  "updatedAt": "2027-01-02T02:07:00Z",
+  "createdAt": "2025-09-15T04:22:20Z",
   "sourceTopics": [],
   "discoveredBy": [
     "GitHub 高星活跃搜索"
   ],
   "repoTopics": [
-    "curriculum",
-    "learning-resources",
-    "learning-roadmap",
-    "rails",
-    "ruby",
-    "ruby-on-rails"
+    "agent",
+    "finance",
+    "harness",
+    "llm"
   ],
   "platforms": [
     "Agent Skills"
@@ -48,15 +46,15 @@
   "skillCount": 1,
   "isCollection": false,
   "media": {
-    "socialPreview": "https://opengraph.githubassets.com/skillhot/fpsvogel/learn-ruby",
+    "socialPreview": "https://opengraph.githubassets.com/skillhot/TauricResearch/Trading-R1",
     "videoUrl": ""
   },
-  "readmeUrl": "https://github.com/fpsvogel/learn-ruby#readme",
-  "detailPath": "data/details/fpsvogel__learn__ruby.json",
+  "readmeUrl": "https://github.com/TauricResearch/Trading-R1#readme",
+  "detailPath": "data/details/tauricresearch__trading__r1.json",
   "catalogStatus": "active",
-  "catalogDelta": "stable",
+  "catalogDelta": "new",
   "projectInsight": {
-    "summary": "Ruby、Rails 及相关技能的学习资源",
+    "summary": "Trading-R1 支持资料研究、知识检索或学习任务。",
     "useCases": [
       "资料调研",
       "知识检索",
@@ -72,17 +70,17 @@
     ],
     "gettingStarted": "阅读仓库 README 的安装要求，将 Skill、插件或工具接入对应环境，再按文档触发工作流。",
     "limitations": [
-      "仓库未声明许可证，商用前需要谨慎核对。",
+      "许可证为 Apache-2.0，商用前仍建议核对仓库条款。",
       "这份解读根据仓库公开信息整理，仍建议打开 GitHub 核对细节。"
     ],
-    "generatedAt": "2027-01-01T07:08:22.074Z",
-    "sourceHash": "eae6c1299330f98f",
+    "generatedAt": "2027-01-02T06:40:26.947Z",
+    "sourceHash": "72bbea4e7f4d17bb",
     "method": "metadata-derived-v1",
     "sourceNote": "根据仓库公开信息整理，仅供选型参考。"
   },
   "projectProfile": {
-    "plainIntro": "learn-ruby：Ruby、Rails 及相关技能的学习资源。适合在 Agent Skills 相关工作流里先做选型判断。",
-    "whatItIs": "learn-ruby 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
+    "plainIntro": "Trading-R1：支持资料研究、知识检索或学习任务。适合在 Agent Skills 相关工作流里先做选型判断。",
+    "whatItIs": "Trading-R1 可以先理解为一个「研究与学习辅助项目」。它围绕「资料调研」这类任务，把公开仓库里的方法、工具或流程整理成可试用的开源入口。你可以先判断它是否适合你的当前任务，再决定是否打开 README 深入配置。",
     "problemSolved": [
       "资料、论文、课程或知识点太分散，整理成本高。",
       "Agent 做研究任务时容易缺少来源意识和结构化步骤。",
@@ -122,7 +120,7 @@
       "学习或研究过程更容易复盘。"
     ],
     "caveats": [
-      "仓库未声明许可证，商用或二次分发前需要谨慎核对。",
+      "许可证为 Apache-2.0，商用或二次分发前仍建议核对条款。",
       "这份说明来自仓库公开信息和规则整理，关键功能仍建议打开 README 核对。"
     ]
   }
